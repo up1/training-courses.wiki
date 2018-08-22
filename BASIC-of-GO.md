@@ -24,6 +24,15 @@
 * Interface
 * Error handling
 * Working with concurrency and channel
-* Testing with Go
+* Testing and Benchmark with Go
+* Profiling with Go
 * Develop RESTful APIs with Go
+  * Introduction to REST
+  * Basic of HTTP with Go
+  * Testing HTTP with Go
+* Working with Database
+* Logging and Metric
+* Testable application with Go
+
+
 
