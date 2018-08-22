@@ -2,7 +2,7 @@
 
 ## Course outline
 
-* Introduction
+### Day 1 
 * Installation
 * Setup development environment
 * Basic of Go
@@ -15,24 +15,29 @@
   * switch statement
   * for loop
   * Rune
-* Function
-* Data structures
-  * Array
-  * Slice
-  * Map
-  * Struct
-* Interface
-* Error handling
-* Working with concurrency and channel
-* Testing and Benchmark with Go
-* Profiling with Go
-* Develop RESTful APIs with Go
-  * Introduction to REST
-  * Basic of HTTP with Go
-  * Testing HTTP with Go
-* Working with Database
-* Logging and Metric
-* Testable application with Go
+* Project structure with Go
+* Working with useful features of Go
+    * Struct
+    * Interface
+    * Array
+    * Slice
+    * Defer
+    * Error
+
+### Day 2
+* Develop RESTful API with Go
+    * standard package
+    * 3-parties package
+* How to manage dependency of Go project ?
+* Workshop
+
+### Day 3
+* Deploy Go app on production
+* How to create testable application ?
+* How to testing with Go ?
+    * API testing
+    * Unit testing
+* Workshop
 
 
 
