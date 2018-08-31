@@ -42,6 +42,7 @@
         * Working with Apache Maven or Gradle
         * Artifatory management
         * Testing
+### Day 2
 * Automated testing and code coverage
     * Testing process in software development
     * Manual testing vs Automated testing
@@ -54,6 +55,21 @@
     * Static code analysis
     * Definition of Done (DoD)
 * Infrastructure management
-    * TODO
-* Automated Deployment and Continuous Delivery
-    * TODO
+    * Cloud Native Application
+      * DevOps
+      * Continuous Delivery
+      * Microservices
+      * Containerization
+    * Container management with Docker
+      * Docker fundamental
+      * Container vs Virtual Machine (VM)
+      * Architecture of Docker
+      * Basic command with Docker
+      * Improve deployment process with Docker
+      * Infrastructure as a Code
+      * Workshop
+* Automated Deployment and Continuous Delivery/ DevOps
+    * Continuous Delivery concept
+    * DevOps end-to-end process and tool
+    * Continuous Monitoring
+    * Continuous Logging
