@@ -7,7 +7,7 @@ Microservices architecture เป็นอีกแนวคิดหนึ่�
 สามารถ deploy และรองรับการขยายตัวได้อย่างอิสระ
 
 ใน course นี้จะอธิบายให้เข้าใจว่า
-Microserivices คืออะไร
+Microservices คืออะไร
 ทำไม Microservices จึงได้รับความนิยม
 Microservices ช่วยแก้ไขปัญหาและมีประโยชน์อย่างไร
 ตลอดจนข้อเสียต่าง ๆ ที่ต้องรับมือจากการนำ Microservices มาปรับใช้งาน
