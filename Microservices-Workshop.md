@@ -3,10 +3,13 @@
 ### Duration
 2-3 Days
 
+### Tools
+* Docker
+* Kubernetes (optional)
 
 ### Course Outlines
 
-* Design
+* **Design**
     * Evolution of Architecture
       * Monolith
       * Tier/Layer
@@ -25,10 +28,24 @@
       * Asynchronous (Observer/Event)
     * Workshop :: design your services  
 
-* Develop
+* **Develop (Java or Go or NodeJS)**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
+    * Testing Microservices Strategy
+      * Unit testing
+      * Integration testing
+      * Component testing
+      * Contract testing
+      * End-to-End testing
     * Workshop :: Develop your service
 
-* Deploy
+* **Deploy**
     * Deployment strategy
+      * Bigbang deployment
+      * Canary deployment
+      * Blue-green deployment
+    * Concerns
+      * Loggings
+      * Tracings
+      * Metrics
+      * Security
     * Workshop :: Deploy your service
