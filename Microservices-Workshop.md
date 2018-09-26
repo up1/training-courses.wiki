@@ -1,3 +1,6 @@
+### Microservices Workshop (Design -> Develop -> Deploy)
+
+### Duration
 2-3 Days
 
 
