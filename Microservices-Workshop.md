@@ -1,7 +1,19 @@
 ### Microservices Workshop (Design -> Develop -> Deploy)
 
+### เป้าหมาย
+
+### กลุ่มเป้าหมาย
+* Software Developer/Programmer
+* Software Analyst
+* Software Architect
+* Operation/Infrastructure
+
+
 ### Duration
-2-3 Days
+* 2-3 Days
+* 70% Workshop (design + develop + deploy)
+* 30% Theory
+
 
 ### Tools
 * Docker
