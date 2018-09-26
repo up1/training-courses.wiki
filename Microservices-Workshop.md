@@ -1,6 +1,20 @@
 ### Microservices Workshop (Design -> Develop -> Deploy)
 
 ### เป้าหมาย
+Microservices architecture เป็นอีกแนวคิดหนึ่งสำหรับการออกแบบและพัฒนา software
+ซึ่งทำการแบ่งส่วนการทำงานของ software ออกเป็นส่วนการทำงานเล็ก ๆ
+เพื่อช่วยทำให้แต่ละส่วนการทำงานเป็นอิสระต่อกัน 
+สามารถ deploy และรองรับการขยายตัวได้อย่างอิสระ
+
+ใน course นี้จะอธิบายให้เข้าใจว่า
+Microserivices คืออะไร
+ทำไม Microservices จึงได้รับความนิยม
+Microservices ช่วยแก้ไขปัญหาและมีประโยชน์อย่างไร
+ตลอดจนข้อเสียต่าง ๆ ที่ต้องรับมือจากการนำ Microservices มาปรับใช้งาน
+
+จากนั้นใน course จะมีการลงมือทำ workshop 
+เพื่อออกแบบ พัฒนาและ deploy ระบบงาน
+ตลอดจนเรื่องของการ maintain และ monitoring ระบบงาน
 
 ### กลุ่มเป้าหมาย
 * Software Developer/Programmer
