@@ -36,6 +36,11 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 ### Course Outlines
 
 * **Design**
+    * Cloud Native Application
+      * DevOps
+      * Continuous Delivery
+      * Microservices
+      * Containerization
     * Evolution of Architecture
       * Monolith
       * Tier/Layer
@@ -73,12 +78,16 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Bigbang deployment
       * Canary deployment
       * Blue-green deployment
+    * Introduction to [12-factor](https://12factor.net/) (How to develop the Cloud Native Application)
     * Concerns and Issues
       * Loggings
+        * Centralize Logging System :: ELK stack (Elasticsearch, Logstash and Kibana)
       * Tracings
+        * Working with [Zipkin](https://zipkin.io/)
       * Metrics
+        * Working with [Prometheus](https://prometheus.io/) and [Grafana](https://grafana.com/)
       * Security
-    * Introduction to [12-factor](https://12factor.net/) (How to develop the Cloud Native Application)
     * Introduction to Containerization
       * Manage container with Docker
+      * Scale containers with Docker
     * Workshop :: Deploy your service
