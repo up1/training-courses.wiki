@@ -46,7 +46,7 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
     * Basic of Microservices
       * Benefits
       * Charactieristics
-      * Tradeoff
+      * Trade-offs
     * Problem/Challenge of Microservices
     * How to break/isolate services into Microservices ?
     * Communication between services ?
@@ -54,7 +54,7 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Asynchronous (Observer/Event)
     * Workshop :: design your services  
 
-* **Develop (Java or Go or NodeJS)**
+* **Develop (Develop and Testing)**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
     * Testing Microservices Strategy
       * Unit testing
@@ -65,13 +65,20 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
     * Workshop :: Develop your service
 
 * **Deploy**
-    * Deployment strategy
+    * Continuous Integration and Continuous Delivery
+    * Continuous Integration Practices
+    * Continuous Delivery Practices 
+    * Continuous Delivery vs Continuous Deployment 
+    * Deployment strategies
       * Bigbang deployment
       * Canary deployment
       * Blue-green deployment
-    * Concerns
+    * Concerns and Issues
       * Loggings
       * Tracings
       * Metrics
       * Security
+    * Introduction to [12-factor](https://12factor.net/) (How to develop the Cloud Native Application)
+    * Introduction to Containerization
+      * Manage container with Docker
     * Workshop :: Deploy your service
