@@ -50,17 +50,19 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
     * Why we need Microservices ?
     * Basic of Microservices
       * Benefits
-      * Charactieristics
+      * Characteristics
       * Trade-offs
     * Problem/Challenge of Microservices
     * How to break/isolate services into Microservices ?
     * Communication between services ?
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
-    * Workshop :: design your services  
+    * Workshop :: design your services
+      * Use case from E-commerce system
 
 * **Develop (Develop and Testing)**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
+    * Development concern for Microservices
     * Testing Microservices Strategy
       * Unit testing
       * Integration testing
