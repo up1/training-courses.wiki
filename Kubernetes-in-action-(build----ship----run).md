@@ -1,0 +1,43 @@
+## Kubernetes in Practice
+ในปัจจุบัน Kubernetes ได้รัยความนิยมใชง้ านจากบริษัทพัฒนา software ต่าง ๆ ทั้งการ deploy, Scaling
+และจัดการ infrastructure ของ container โดยใน course นีจะเริมตังแตก่ ารติดตังและ configuration จากนัน
+ทาํ การสร้าง Pods, Services และ cluster จากนั้นทำการ deploy container ให้ตรงกับความต้องการของระบบงาน
+
+จำนวน 2 วัน
+
+## Target groups
+● Software Programmer/ Developer/Engineer
+● System Administrator
+
+## Course Outline
+
+### Introduction
+● Introduction to Kubernetes
+● Kubernetes Architecture
+● Introduction to YAML
+Installation and configuration Kubernetes
+● Install Kubernetes on Local machine with minikube (optional)
+● Package and dependencies
+● Install and configuration Master controller
+● Using kubectl
+● Workshop
+Kubernetes :: Pods, Tags and Services
+● Create and deploy Pods definitions
+● Tags, Labels and selectors
+● Deployment stage
+● Create and deploy Services definitions
+● Workshop
+Kubernetes :: Log, Scaling and Recovery
+● Create temporary Pods
+● Working with Pods containers
+● Log
+● Scaling and Auto-Scaling Pods
+● Failing and Recovery ● Workshop
+
+### Kubernetes :: Advance topics
+● Volume management
+● Service discovery
+● ConfigMap and secret
+● Ingress controller
+● Resource usage monitoring
+● Workshop
