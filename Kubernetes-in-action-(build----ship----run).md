@@ -5,8 +5,8 @@
 จำนวน 2 วัน
 
 ## Target groups
-● Software Programmer/ Developer/Engineer
-● System Administrator
+* Software Programmer/ Developer/Engineer
+* System Administrator
 
 ## Course Outline
 
