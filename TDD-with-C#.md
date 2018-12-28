@@ -41,8 +41,8 @@
     * Workshop with pairing programming style
     * Summary result from workshop
 * Mock framework
-    * Introduction to Mock framework => Mockito
-    * Demonstrating how to use Mockito
+    * Introduction to Mock framework 
+    * Demonstrating how to use mock framework
     * Workshop
 * Test Principles
     * Test Principles
