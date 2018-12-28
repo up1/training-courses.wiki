@@ -11,32 +11,30 @@
 ## Course Outline
 
 ### Introduction
-● Introduction to Kubernetes
-● Kubernetes Architecture
-● Introduction to YAML
-Installation and configuration Kubernetes
-● Install Kubernetes on Local machine with minikube (optional)
-● Package and dependencies
-● Install and configuration Master controller
-● Using kubectl
-● Workshop
+* Introduction to Kubernetes
+* Kubernetes Architecture
+* Introduction to YAML Installation and configuration Kubernetes
+* Install Kubernetes on Local machine with minikube (optional)
+* Package and dependencies
+*Install and configuration Master controller
+* Using kubectl
+* Workshop
 Kubernetes :: Pods, Tags and Services
-● Create and deploy Pods definitions
-● Tags, Labels and selectors
-● Deployment stage
-● Create and deploy Services definitions
-● Workshop
+* Create and deploy Pods definitions
+* Tags, Labels, Namespaces and selectors
+* Deployment stage
+* Create and deploy Services definitions
+* Workshop
 Kubernetes :: Log, Scaling and Recovery
-● Create temporary Pods
-● Working with Pods containers
-● Log
-● Scaling and Auto-Scaling Pods
-● Failing and Recovery ● Workshop
+* Create temporary Pods
+* Working with Pods containers
+* Logging, tracing and monitoring
+* Scaling and Auto-Scaling Pods
+* Failing and Recovery 
+* Workshop
 
-### Kubernetes :: Advance topics
-● Volume management
-● Service discovery
-● ConfigMap and secret
-● Ingress controller
-● Resource usage monitoring
-● Workshop
+### Kubernetes :: Advance topics (optional)
+* Volume management
+* Service discovery
+* ConfigMap and secret
+* Ingress controller
