@@ -1,5 +1,11 @@
 ### Course Description
 
+### Learn
+* เรียนรู้แนวคิดและความสำคัญของ Test-Driven Development (TDD)
+* เรียนรู้และใช้งาน JUnit สำหรับการเขียนชุดการทดสอบในภาษา Java
+* เข้าใจการทดสอบในรูปแบบต่าง ๆ ตั้งแต่ Unit, Integration, Component, Contract และ End-to-End testing
+* เข้าใจการทดสอบระบบงานที่พัฒนาด้วย Spring Framework และ Spring Boot
+
 ### Target Groups
 * Java programmer/developer
 * Automation tester/QA (required programming skill)
@@ -33,6 +39,9 @@
     * Repeatable
     * Self-validate
     * Timely
+* Code/Test coverage
+    * Code Coverage คืออะไร มีเป้าหมายเพื่ออะไร
+    * ใช้งาน Code Coverage ในระบบงาน
 * การออกแบบที่ดีด้วย SOLID design principle
     * Single Responsibility Principle
     * Open/Closed Principle
