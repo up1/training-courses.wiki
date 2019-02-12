@@ -1,0 +1,93 @@
+### Course Description
+
+### Target Groups
+* Java programmer/developer
+* Automation tester/QA (required programming skill)
+
+### Software Requirements
+* JDK 1.8+
+* IntelliJ IDE Community Edition (CE)
+
+### Course Outline
+* ความรู้พื้นฐานเกี่ยวกับ Test-Driven Development (TDD)
+    * TDD Life Cycle
+    * TDD vs DLP (Debug Later Programming)
+    * ความสำคัญสำหรับ TDD
+* เริ่มต้นเขียนชุดการทดสอบด้วย JUnit
+    * Structure of good unit test (GUT)
+        * Arrange
+        * Act
+        * Assert
+    * JUnit Life Cycle
+    * Assertion
+    * Data-Driven Test with JUnit
+    * JUnit features
+        * Timeout
+        * Conditional
+        * Category
+        * Suite
+    * Running testing
+* การเขียนชุดการทดสอบที่ดี
+    * Fast
+    * Independent
+    * Repeatable
+    * Self-validate
+    * Timely
+* การออกแบบที่ดีด้วย SOLID design principle
+    * Single Responsibility Principle
+    * Open/Closed Principle
+    * Interface Seggregation Principle
+    * Dependency Inversion Principle
+* Test Double
+    * Dummy
+    * Stub
+    * Spy
+    * Mock
+    * Fake
+* ความรู้พื้นฐานเกี่ยวกับ Spring Framework
+    * Spring Framework
+        * Inversion of Control (IoC)
+        * Dependency Injection (DI)
+        * Contexts
+        * Beans and Scopes
+    * Spring Projects and Modules
+* ความรู้พื้นฐานเกี่ยวกับ Spring Boot 2.x
+    * การทำงานของ Spring Boot
+    * รูปแบบการ deploy ของ Spring Boot
+    * การพัฒนา RESTful API ด้วย Spring Boot
+    * โครงสร้างที่ดีของระบบงาน (Better project structure of project)
+    * การจัดการ dependency ต่าง ๆ ของ Spring Boot
+    * Layers ของระบบงาน
+        * Controller layer
+        * Service layer
+        * Repository layer
+        * Gateway layer
+        * Entity class vs Bean/Response class
+* การพัฒนาและทดสอบ Controller Layer
+    * การพัฒนา controller ด้วย REST Controller
+    * การออกแบบและสร้าง RESTful API
+    * การจัดการข้อมูลทั้ง request และ response
+    * การจัดการ Error handling ด้วย Spring AOP
+    * การทดสอบ controller ในรูปแบบต่าง ๆ
+        * Spring Boot Testing
+        * Spring MVC Test
+        * Unit testing with JUnit and Mockito
+* การพัฒนาและทดสอบ Service Layer
+    * การพัฒนาส่วนการทำงานใน Service Layer (Business process)
+    * การทดสอบ service ในรูปแบบต่าง ๆ
+        * Spring Boot Testing
+        * Spring MVC Test
+        * Unit testing with JUnit and Mockito
+    * การทำงานร่วมกับ Repository layer 
+    * การจัดการ transaction กับ Database/Repository
+* การพัฒนาและทดสอบ Repository Layer
+    * การพัฒนาส่วนการจัดการข้อมูลด้วย Spring Data JPA และ JDBC
+    * Transaction Management
+    * การทดสอบ service ในรูปแบบต่าง ๆ
+        * Spring Boot Testing
+        * JDBC Testing
+        * JPA Testing
+* การพัฒนาและทดสอบ Gateway Layer
+    * การพัฒนาส่วนการดึงข้อมูลผ่าน RESTful API ด้วย REST Template และ Feign
+    * การทดสอบ service ในรูปแบบต่าง ๆ
+        * Contract/Consumer Testing
