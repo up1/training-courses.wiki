@@ -60,15 +60,17 @@
         * การพัฒนาระบบด้วยภาษา PHP/Java/JavaScript/.Net
         * การใช้งานร่วมกับระบบ RDBMS (Relational Database Management System)
 * Scalable Elasticsearch
+    * Indexs
     * Clustering
     * Sharding
-    * Nodes
-    * Running performance
+    * Nodes and Sizing
+    * Tunning performance
 * การใช้งาน Kibana ร่วมกับ Elasticsearch สำหรับแสดงผลข้อมูล
     * การติดตั้ง
     * การ configuration
     * การใช้งานพื้นฐาน
     * การสร้าง graph และ dashboard
+    * Monitoring Elasticsearch with Kibana
     * Workshop
 
 ### Day 3
@@ -76,15 +78,14 @@
     * การติดตั้ง
     * การ configuration
     * การใช้งานพื้นฐาน
+    * การออกแบบ data flow และ data pipeline
     * การจัดการข้อมูลขนาดใหญ่
-    * การออกแบบระบบงาน
     * Workshop
 
 * การใช้งาน Prometheus และ Grafana
     * การติดตั้ง
     * การ configuration
     * การใช้งานพื้นฐาน
-    * การจัดการข้อมูลขนาดใหญ่
     * การออกแบบระบบงาน
     * Workshop
 
