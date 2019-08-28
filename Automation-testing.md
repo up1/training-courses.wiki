@@ -17,7 +17,7 @@
       * Component testing
       * Contract testing
       * End-to-End testing
-* Approach for automation
+* **Approach for automation**
     * The whole team approach
     * Strategy of automation
     * Test design pattern
@@ -27,11 +27,11 @@
       * Assertion library
       * Test results
     * What to test automation
-    * how to adopt the test automation
-      * Continuous integration
-      * Continuous testing
-      * Continuous delivery/deployment
-      * Share automation process
+* **how to adopt the test automation**
+  * Continuous integration
+  * Continuous testing
+  * Continuous delivery/deployment
+  * Share automation process
 
 
 
