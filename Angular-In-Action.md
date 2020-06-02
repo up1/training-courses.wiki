@@ -7,7 +7,7 @@
 
 ### Course Outlines
 
-* พื้นฐาน Angular 6
+* พื้นฐาน Angular
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
     * Architecture และ Components ต่าง ๆ
         * Model-View-*
