@@ -36,11 +36,6 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 ### Course Outlines
 
 * **Design :: การออกแบบ**
-    * Cloud Native Application
-      * DevOps
-      * Continuous Delivery
-      * Microservices
-      * Containerization
     * Evolution of Architecture (วิวัฒนาการของสถาปัตยกรรมของ software)
       * Monolith
       * Tier/Layer
@@ -57,8 +52,6 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
     * Communication between services ? (การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ)
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
-    * Workshop :: design your services
-      * Use case from E-commerce system
 
 * **Develop (Develop and Testing)  :: การพัฒนาและทดสอบระบบ**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
