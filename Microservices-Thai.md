@@ -35,28 +35,28 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 
 ### Course Outlines
 
-* **Design :: การออกแบบ**
-    * Evolution of Architecture (วิวัฒนาการของสถาปัตยกรรมของ software)
+* **การออกแบบ**
+    * วิวัฒนาการของสถาปัตยกรรมของ software
       * Monolith
       * Tier/Layer
       * Service-Oriented Architecture (SOA)
       * Microservices
       * Function-as-a-Service (FaaS)
-    * Why we need Microservices ? (เหตุผลว่าทำไมจึงต้องการ Microservice)
-    * Basic of Microservices (ความรู้พื้นฐานของ Microservice)
-      * Benefits (ประโยชน์ของการออกแบบด้วยแนวคิด Microservice)
-      * Characteristics (คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice)
-      * Trade-offs (ข้อดีและข้อเสียของการออกแบบด้วยแนวคิด Microservice)
-    * Problem/Challenge of Microservices (ปัญหาและความท้าทายของการนำ Microservice มาใช้งาน)
-    * How to break/isolate services into Microservices ? (การแบ่งหรือแยกส่วนการทำงานต่าง ๆ ออกจากกัน เพื่อให้ทำงานได้อย่างมีอิสระต่อกัน)
-    * Communication between services ? (การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ)
+    * เหตุผลว่าทำไมจึงต้องการ Microservice
+    * ความรู้พื้นฐานของ Microservice
+      * ประโยชน์ของการออกแบบด้วยแนวคิด Microservice
+      * คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice
+      * ข้อดีและข้อเสียของการออกแบบด้วยแนวคิด Microservice
+    * ปัญหาและความท้าทายของการนำ Microservice มาใช้งาน
+    * การแบ่งหรือแยกส่วนการทำงานต่าง ๆ ออกจากกัน เพื่อให้ทำงานได้อย่างมีอิสระต่อกัน
+    * การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
 
-* **Develop (Develop and Testing)  :: การพัฒนาและทดสอบระบบ**
+* **การพัฒนาและทดสอบระบบ**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
-    * Development concern for Microservices (แนวทางในการพัฒนาด้วยแนวคิด Microservices)
-    * Testing Microservices Strategy (แนวทางการทดสอบระบบงาน)
+    * แนวทางในการพัฒนาด้วยแนวคิด Microservices
+    * แนวทางการทดสอบระบบงาน
       * Unit testing
       * Integration testing
       * Component testing
