@@ -41,20 +41,20 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Continuous Delivery
       * Microservices
       * Containerization
-    * Evolution of Architecture
+    * Evolution of Architecture (วิวัฒนาการของสถาปัตยกรรมของ software)
       * Monolith
       * Tier/Layer
       * Service-Oriented Architecture (SOA)
       * Microservices
       * Function-as-a-Service (FaaS)
-    * Why we need Microservices ?
-    * Basic of Microservices
+    * Why we need Microservices ? (เหตุผลว่าทำไมจึงต้องการ Microservice)
+    * Basic of Microservices (ความรู้พื้นฐานของ Microservice)
       * Benefits
       * Characteristics
       * Trade-offs
-    * Problem/Challenge of Microservices
-    * How to break/isolate services into Microservices ?
-    * Communication between services ?
+    * Problem/Challenge of Microservices (ปัญหาและความท้าทายของการนำ Microservice มาใช้งาน)
+    * How to break/isolate services into Microservices ? (การแบ่งหรือแยกส่วนการทำงานต่าง ๆ ออกจากกัน เพื่อให้ทำงานได้อย่างมีอิสระต่อกัน)
+    * Communication between services ? (การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ)
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
     * Workshop :: design your services
@@ -62,8 +62,8 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 
 * **Develop (Develop and Testing)**
     * การติดตั้งและ setup เครื่องมือในการพัฒนา
-    * Development concern for Microservices
-    * Testing Microservices Strategy
+    * Development concern for Microservices (แนวทางในการพัฒนาด้วยแนวคิด Microservices)
+    * Testing Microservices Strategy (แนวทางการทดสอบระบบงาน)
       * Unit testing
       * Integration testing
       * Component testing
