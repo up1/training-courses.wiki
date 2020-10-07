@@ -49,9 +49,9 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Function-as-a-Service (FaaS)
     * Why we need Microservices ? (เหตุผลว่าทำไมจึงต้องการ Microservice)
     * Basic of Microservices (ความรู้พื้นฐานของ Microservice)
-      * Benefits
-      * Characteristics
-      * Trade-offs
+      * Benefits (ประโยชน์ของการออกแบบด้วยแนวคิด Microservice)
+      * Characteristics (คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice)
+      * Trade-offs (ข้อดีและข้อเสียของการออกแบบด้วยแนวคิด Microservice)
     * Problem/Challenge of Microservices (ปัญหาและความท้าทายของการนำ Microservice มาใช้งาน)
     * How to break/isolate services into Microservices ? (การแบ่งหรือแยกส่วนการทำงานต่าง ๆ ออกจากกัน เพื่อให้ทำงานได้อย่างมีอิสระต่อกัน)
     * Communication between services ? (การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ)
