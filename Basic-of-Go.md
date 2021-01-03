@@ -9,19 +9,20 @@
   * Data types
   * Scope and Variables
   * Pointer
+  * Function
+  * Error handling
+  * Defer, panic, recover
 * Control Flow
   * if statement
   * switch statement
   * for loop
   * Rune
 * Working with useful features of Go
-    * Struct
-    * Interface
-    * Array
-    * Slice
-    * Defer
-    * Error
-* Workshop
+  * Array
+  * Slice
+  * Map
+  * Struct
+  * Interface
 
 ### Day 2
 * Dependencies management with Go modules
