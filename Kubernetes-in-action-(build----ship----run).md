@@ -14,18 +14,23 @@
 * Introduction to Kubernetes
 * Kubernetes Architecture
 * Introduction to YAML Installation and configuration Kubernetes
-* Install Kubernetes on Local machine with minikube (optional)
+* Install Kubernetes
+  * On premise
+  * On cloud
+  * On Local machine with minikube (optional)
 * Package and dependencies
-*Install and configuration Master controller
+  * Install and configuration Master controller
 * Using kubectl
 * Workshop
-Kubernetes :: Pods, Tags and Services
+
+### Kubernetes :: Pods, Tags and Services
 * Create and deploy Pods definitions
 * Tags, Labels, Namespaces and selectors
 * Deployment stage
 * Create and deploy Services definitions
 * Workshop
-Kubernetes :: Log, Scaling and Recovery
+
+### Kubernetes :: Log, Scaling and Recovery
 * Create temporary Pods
 * Working with Pods containers
 * Logging, tracing and monitoring
