@@ -12,10 +12,6 @@ Microservices คืออะไร
 Microservices ช่วยแก้ไขปัญหาและมีประโยชน์อย่างไร
 ตลอดจนข้อเสียต่าง ๆ ที่ต้องรับมือจากการนำ Microservices มาปรับใช้งาน
 
-จากนั้นใน course จะมีการลงมือทำ workshop 
-เพื่อออกแบบ พัฒนาและ deploy ระบบงาน
-ตลอดจนเรื่องของการ maintain และ monitoring ระบบงาน
-
 ### กลุ่มเป้าหมาย
 * Software Developer/Programmer
 * Software Analyst
