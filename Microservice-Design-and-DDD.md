@@ -41,7 +41,15 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
     * การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
-    * Microservices patterns
+    * Microservices design patterns
+      * Application patterns
+      * Application-Infrastructure patterns
+      * Infrastructure patterns
+    * Domain-Driven Design (DDD)
+      * Goals of DDD
+      * Strategic design
+      * Tactical design
+    * Workshop :: Microservices with DDD concepts
 
 * **การพัฒนาและทดสอบระบบ**
     * แนวทางในการพัฒนาด้วยแนวคิด Microservices
