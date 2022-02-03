@@ -18,12 +18,16 @@
     * Set
     * SortedSet
     * Hash
+    * Design data model
 * **Data persistent of Redis**
     * What is data persistent ?
     * RDB and Snapshot
     * AOF (Appen Only File)
 
 * **Scaling and Monitoring Redis**
+    * Standalone
+    * Master-slave
+    * Cluster
 
 
 
