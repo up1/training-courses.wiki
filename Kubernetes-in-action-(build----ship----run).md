@@ -1,6 +1,7 @@
 ## Kubernetes in Practice
-ในปัจจุบัน Kubernetes ได้รัยความนิยมใช้งานจากบริษัทพัฒนา software ต่าง ๆ ทั้งการ deploy, scale และจัดการ infrastructure ของ container โดยใน course นีจะเริมตังแตก่ ารติดตังและ configuration จากนัน
-ทาํ การสร้าง Pods, Services และ cluster จากนั้นทำการ deploy container ให้ตรงกับความต้องการของระบบงาน
+ในปัจจุบัน Kubernetes ได้รัยความนิยมใช้งานจากบริษัทพัฒนา software ต่าง ๆ ทั้งการ deploy, scale และจัดการ infrastructure ของ container 
+โดยใน course จะเริ่มตั้งแต่การติดตั้งและ configuration 
+จากนั้นทำการสร้าง Pods, Services และ Deployment ให้ตรงกับความต้องการของระบบงาน
 
 จำนวน 2 วัน
 
