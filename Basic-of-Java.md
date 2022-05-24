@@ -1,7 +1,7 @@
 # Day 1 พื้นฐานภาษา Java
 * ติดตั้งและ configuration เครื่องมือต่าง ๆ
     * JDK (Java Development Kit)
-    * Eclipse IDE
+    * IDE
     * Apache Maven
 * ความรู้พื้นฐานเกี่ยวกับภาษา Java
     * Variable และ Data Type
