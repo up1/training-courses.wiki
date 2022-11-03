@@ -19,13 +19,20 @@ This course will provides
 * Product owner
 
 ### Software requirements
-* [Python 2.7.*](http://python.org/)
+* [Python 3.x](http://python.org/)
 * Text Editors
     * [VS Code](https://code.visualstudio.com/)
-    * [Atom](https://atom.io/)
-    * [Sublime](https://www.sublimetext.com/)
-* [Java 1.8 (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-* [Jenkins](http://mirrors.jenkins-ci.org/war/latest/jenkins.war)
+
+### Install python and Robot framework
+```
+pip install robotframework
+pip install robotframework-seleniumlibrary
+robot
+
+[ ERROR ] Expected at least 1 argument, got 0.
+
+Try --help for usage information.
+```
 
 ### Course Outline
 
