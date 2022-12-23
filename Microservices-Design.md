@@ -43,6 +43,22 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Asynchronous (Observer/Event)
     * Microservices patterns
 
+* Domain-Driven Design(DDD) for Microservices
+  * Boundary context
+  * Context map
+  * Strategic phase
+    * Workshop with Event storming 
+    * Types of relationships
+      * Open Host
+      * Published language
+      * Anti-Corruption Layer (ACL)
+      * Separate way
+  * Tactical phase
+    * Entity and Value Object
+    * Aggregation
+    * Domain service
+    * Domain event
+
 * **การพัฒนาและทดสอบระบบ**
     * แนวทางในการพัฒนาด้วยแนวคิด Microservices
     * แนวทางการทดสอบระบบงาน
