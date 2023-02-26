@@ -1,5 +1,5 @@
 
-3-5 Days
+2 Days
 
 **Prerequisite**
 * Basic of HTML และ JavaScript
