@@ -24,7 +24,7 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 
 
 ### Duration
-* 2-3 Days
+* 2-4 Days
 * 70% Workshop (design + develop + deploy)
 * 30% Theory
 
