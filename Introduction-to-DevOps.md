@@ -61,17 +61,3 @@ DevOps outline
     * Practices if Continuous Delivery
     * Build pipeline and demo
 * Workshop :: Develop a build-pipeline process
-
-* Introduction to Microservices
-    * Introduction of Evolution of Architecture
-        * Monolith
-        * Layer/Tier
-        * SOA
-        * Microservice
-        * FaaS/Serverless
-    * Design microservices
-        * Characteristics of Microservice
-        * Patterns of Microservice
-        * Communication patterns between services
-    * Pros and Cons of Microservices
-* Workshop :: Design microservices
