@@ -42,13 +42,11 @@
 		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
 	- Nomalization vs Denomalization
 	- Design for read and Design for write
-- การใช้งาน PostgreSQL Database
+- การใช้งาน Database
 	- Architecture ของ Database
 		- Standalone
 		- Master-slave
 		- Cluster
 	- Design for scaling
-	- Workshop with PostgreSQL
-	- Feature ต่าง ๆ ของ PostgreSQL
-	- การออกแบบ และ ใช้งาน PostgreSQL
+	- การออกแบบ และ ใช้งาน Database
 	- การใช้งาน Index ประเภทต่าง ๆ
