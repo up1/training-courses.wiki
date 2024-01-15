@@ -1,0 +1,54 @@
+## เนื้อหาหลักสูตร
+เป็นหลักสูตรสำหรับปูพื้นฐานของการออกแบบการจัดการข้อมูลในฐานข้อมูล
+ตั้งการการทำ data modeling เพื่อให้ตรงกับปัญหา use case หรือความต้องการ
+รวมทั้งเรื่องของ Data model ที่มีหลากหลายรูปแบบ ทั้ง
+- Relational หรือ เชิงความสัมพันธ์
+- NoSQL ชนิดต่าง ๆ  เช่น Key-value, Document-based เป็นต้น
+
+จากนั้นทำความเข้าใจของ trade-off ของการออกแบบ
+ตามแนวคิดของ Nomalization และ Denomalization ว่าเป็นอย่างไร 
+เมื่อใดควรใช้หรือไม่ควรใช้ รวมทั้งปัญหาที่จะตามมา จากการออกแบบในรูปแบบต่าง ๆ
+
+โดยใน workshop จะใช้งาน PostgreSQL database เพื่อให้เข้าใจและเห็นภาพมากยิ่งขึ้น ทั้ง
+- การสร้าง table และความสัมพันธ์ประเภทต่าง ๆ
+- การใช้งานคำสั่ง CRUD (create, read, update, delete)
+- การสร้าง constraint ต่าง ๆ เพื่อจัดการความถูกต้องของข้อมูล
+- การสร้างและใช้งาน index  ประเภทต่าง ๆ เพื่อปรับปรุงประสิทธิภาพของการดึงข้อมูล
+
+## Pre-Requisite (ความรู้, เครื่องมืออุปกรณ์)
+- Database PosgreSQL
+	- https://www.postgresql.org/
+- Text edittor
+	- https://code.visualstudio.com/
+
+## Course Outline
+- ทำความเข้าใจเกี่ยวกับ Data model ของการจัดการข้อมูล
+	- Relational
+	- NoSQL
+		- Key-value
+		- Document-based
+		- Columnar
+		- Graph
+		- Time-serie
+		- Search
+- หลักการในการออกแบบ Relational Database Model
+	- ชุดคำสั่งของ SQL
+		- การสร้าง table, constraint
+		- การใช้งาน CRUD(Create, READ, Update, Delete) operation
+		- การจัดการความสัมพันธ์ระหว่าง table
+			- One-to-one
+			- One-to-many
+			- Many-to-many
+		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
+	- Nomalization vs Denomalization
+	- Design for read and Design for write
+- การใช้งาน PostgreSQL Database
+	- Architecture ของ Database
+		- Standalone
+		- Master-slave
+		- Cluster
+	- Design for scaling
+	- Workshop with PostgreSQL
+	- Feature ต่าง ๆ ของ PostgreSQL
+	- การออกแบบ และ ใช้งาน PostgreSQL
+	- การใช้งาน Index ประเภทต่าง ๆ
