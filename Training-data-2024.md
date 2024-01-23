@@ -7,9 +7,37 @@
 * [VS Code](https://code.visualstudio.com/)
 
 ### Outline
-* TODO
-* TODO
-
+* ความรู้พื้นฐานเกี่ยวกับ Big Data
+* คุณลักษณะของ Big Data
+* 10V of Big Data
+* ปัญหาและความท้าทายของ Big Data
+  * Data modeling
+  * Processing
+  * Storage
+* Data modeling
+* Modeling
+  * Normalization vs Denormalization
+* Big data analysis and processing
+  * Batching
+  * Realtime
+  * Tools
+* Storage
+  * SQL vs NoSQL
+  * Tools
+* Data pipeline (ETL process)
+  * Data source
+  * Processing
+  * Output
+  * Design data pipelines
+  * Tools
+    * Talend Open Studio
+    * Apache Airflow
+* Workshop with Talend Open Studio
+  * Install and configuration
+  * Create data pipeline
+* Workshop with Apache Airflow
+  * Install and configuration
+  * Create data pipeline
 
 
 ## Course 2 :: การจัดการระบบฐานข้อมูล (RDBMS)
