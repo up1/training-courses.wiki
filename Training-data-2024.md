@@ -35,10 +35,16 @@
 * Workshop with Talend Open Studio
   * Install and configuration
   * Create data pipeline
+  * Data integration
+  * Model design
+  * Create and manage job
 * Workshop with Apache Airflow
   * Install and configuration
   * Create data pipeline
-
+    * Load data from data source
+    * Transform data (pre-processing)
+    * Processing
+    * Notification
 
 ## Course 2 :: การจัดการระบบฐานข้อมูล (RDBMS)
 
