@@ -1,5 +1,29 @@
 ## No-Code, Low-Code workshop
 
+### หลักการและเหตุผล
+* TODO
+* TODO
+
+### วัตถุประสงค์
+* TODO
+* TODO
+
+### หลักสูตรนี้เหมาะสำหรับ
+* TODO
+* TODO
+
+### ความรู้พื้นฐาน
+* TODO
+* TODO
+
+### ประโยชน์ที่คาดว่าจะได้รับ
+* TODO
+* TODO
+
+### วิธีการเช็ทอุปกรณ์ และสเปคเครื่องใช้ในการอบรม
+* TODO
+* TODO
+
 ### Outline
 * Basic of No-Code and Low-Code in Software development
   * No-Code vs Low-Code
