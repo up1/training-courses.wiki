@@ -24,3 +24,12 @@
   * Develop web application
   * Develop mobile application
   * Develop automated workflow
+
+
+### Reference websites
+* https://www.udemy.com/course/mendix-low-code-application-development-course/
+* https://www.simplilearn.com/tutorials/programming-tutorial/no-code-app-builder
+* https://kodacy.com/courses/no-code-app-development/
+* https://go.growthschool.io/no-code-workshop-g
+* https://workshops.aws/categories/Low-Code%2FNo-Code
+* https://www.sololearn.com/blog/no-code-and-low-code/
