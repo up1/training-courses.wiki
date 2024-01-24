@@ -1,5 +1,29 @@
 ## หลักสูตร Automation with Power Automate
 
+### หลักการและเหตุผล
+* TODO
+* TODO
+
+### วัตถุประสงค์
+* TODO
+* TODO
+
+### หลักสูตรนี้เหมาะสำหรับ
+* TODO
+* TODO
+
+### ความรู้พื้นฐาน
+* TODO
+* TODO
+
+### ประโยชน์ที่คาดว่าจะได้รับ
+* TODO
+* TODO
+
+### วิธีการเช็ทอุปกรณ์ และสเปคเครื่องใช้ในการอบรม
+* TODO
+* TODO
+
 ### Software
 * [Power Automate Desktop](https://learn.microsoft.com/th-th/power-automate/desktop-flows/install)
 
