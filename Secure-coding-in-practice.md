@@ -32,3 +32,11 @@
     * Memory Management
     * General coding practices
 
+
+### Reference Websites
+* [Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/stable-en/)
+* [OWASP Developer Guide](https://owasp.org/www-project-developer-guide/)
+* [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
+* [Web Application Security Vulnerabilities](https://www.linkedin.com/pulse/web-application-security-vulnerabilities-arkoselabs/)
+* [10 Secure Coding Practices You Can Implement Now](https://codesigningstore.com/secure-coding-practices-to-implement)
+* [Secure coding practices every developer should know](https://snyk.io/learn/secure-coding-practices/)
