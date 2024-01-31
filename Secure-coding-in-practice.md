@@ -40,3 +40,4 @@
 * [Web Application Security Vulnerabilities](https://www.linkedin.com/pulse/web-application-security-vulnerabilities-arkoselabs/)
 * [10 Secure Coding Practices You Can Implement Now](https://codesigningstore.com/secure-coding-practices-to-implement)
 * [Secure coding practices every developer should know](https://snyk.io/learn/secure-coding-practices/)
+* [OWASP Threat Modeling](https://owasp.org/www-community/Threat_Modeling)
