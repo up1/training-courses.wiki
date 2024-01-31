@@ -17,7 +17,7 @@
     * Web Application Security
     * Web API Security
     * Mobile Application Security
-* Secure Checklist
+* Secure Checklist and workshop
     * Input Validation
     * Output Encoding
     * Authentication And Password Management
