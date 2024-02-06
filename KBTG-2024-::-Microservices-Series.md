@@ -55,15 +55,32 @@
 * Software Analyst
 * Software Architect
 * Operation/Infrastructure
+* QA/Tester
 
 ### Outline
-* TODO
-* TODO
-* TODO
+* Microservices Testing
+* Why wee need testing ?
+* Manual vs Automated Testing ?
+* แนวทางการทดสอบระบบงาน
+  * Unit testing
+  * Integration testing
+  * Component testing
+  * Contract testing
+  * End-to-End testing
+* Workshop
+  * Design (What)
+  * Develop (How)
+  * Automated testing in local
+  * Automated testing in CI/CD pipeline
 
 
 ## 3. Microservices Develop and Deploy
 * Lecture and workshop
+
+### กลุ่มเป้าหมาย
+* Software Developer/Programmer
+* Software Architect
+* Operation/Infrastructure
 
 ### Outline
 * TODO
@@ -72,6 +89,12 @@
 
 ## 4. Microservices Design patterns
 * Lecture and workshop
+
+### กลุ่มเป้าหมาย
+* Software Developer/Programmer
+* Software Analyst
+* Software Architect
+* Operation/Infrastructure
 
 ### Outline
 * TODO
