@@ -3,10 +3,33 @@
 ## 1. Microservices 101 (Evolution of Software Architecture)
 * Lecture
 
+### กลุ่มเป้าหมาย
+* Software Developer/Programmer
+* Software Analyst
+* Software Architect
+* Operation/Infrastructure
+
 ### Outline
-* TODO
-* TODO
-* TODO
+* **การออกแบบ**
+    * วิวัฒนาการของสถาปัตยกรรมของ software
+      * Monolith
+      * Tier/Layer
+      * Service-Oriented Architecture (SOA)
+      * Microservices
+      * Function-as-a-Service (FaaS)
+    * Why, What Microservices ?
+    * ความรู้พื้นฐานของ Microservice
+      * ประโยชน์ของการออกแบบด้วยแนวคิด Microservice
+      * คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice
+      * ข้อดีและข้อเสียของการออกแบบด้วยแนวคิด Microservice
+    * ปัญหาและความท้าทายของการนำ Microservice มาใช้งาน
+      * การแบ่งหรือแยกส่วนการทำงานต่าง ๆ ออกจากกัน เพื่อให้ทำงานได้อย่างมีอิสระต่อกัน
+      * การจัดการการติดต่อสื่อสารระหว่าง service หรือระบบงานย่อย ๆ
+      * การจัดการข้อมูล
+      * Monitoring และ Observability
+        * Centralized logging
+        * Distributed tracing
+        * Application metric
 
 ## 2. Microservices Testing in practice
 * Lecture and workshop
