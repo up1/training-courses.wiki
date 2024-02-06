@@ -31,8 +31,30 @@
         * Distributed tracing
         * Application metric
 
+* Domain-Driven Design(DDD) for Microservices
+  * Boundary context
+  * Context map
+  * Strategic phase
+    * Workshop with Event storming 
+    * Types of relationships
+      * Open Host
+      * Published language
+      * Anti-Corruption Layer (ACL)
+      * Separate way
+  * Tactical phase
+    * Entity and Value Object
+    * Aggregation
+    * Domain service
+    * Domain event
+
 ## 2. Microservices Testing in practice
 * Lecture and workshop
+
+### กลุ่มเป้าหมาย
+* Software Developer/Programmer
+* Software Analyst
+* Software Architect
+* Operation/Infrastructure
 
 ### Outline
 * TODO
