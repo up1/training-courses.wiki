@@ -127,6 +127,21 @@
 * Operation/Infrastructure
 
 ### Outline
-* TODO
-* TODO
-* TODO
+* Microservices design patterns
+  * Good patterns
+  * Anti-patterns
+* Microservices design patterns
+  * Application
+  * Infrastructure
+  * Application and Infrastructure
+* Application patterns
+  * Decomposition services
+  * Data patterns (database, query, data consistency)
+  * Testing patterns
+* Application and Infrastructure
+  * Communication patterns and integration patterns
+  * Observability patterns
+  * Resilience patterns
+  * Working with external systems
+* Infrastructure
+  * Deployment patterns
