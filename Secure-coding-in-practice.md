@@ -1,5 +1,9 @@
 ## Course :: Secure coding in practice
 
+## Targets
+* Software developer
+* Software architect
+
 ## Outline
 * Introduction Secure Coding
 * OWASP Methodologies And Standards
