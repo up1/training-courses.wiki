@@ -30,7 +30,11 @@
     * Communication Security
     * File Management
     * Memory Management
-    * General coding practices
+* Continuous Integration with Security
+  * Static Application Security Testing (SAST)
+  * Software Composition Analysis (SCA)
+  * Dynamic Application Security Testing (DAST)
+
 
 
 ### Reference Websites
