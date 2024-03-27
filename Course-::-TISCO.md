@@ -67,6 +67,76 @@
 	- Generate test reports
 	- Workshop
 
-## API Automate Testing - Postman + Newman
+## 4. API Automate Testing - Postman + Newman
+**Course outline**
+- แนวทางในการทดสอบระบบงาน API
+	- โครงสร้างของระบบ API
+		- REST API
+		- gRPC
+		- WebSocket
+	- Validation and Verification (V and V model)
+	- Regression test vs Re-test
+- Design-First vs Code-First
+- แนวทางในการพัฒนาระบบ API with Postman
+	- Design
+	- Documentation
+	- Testing
+	- Develop
+	- Mocking
+- ชนิดของการทดสอบ API
+	- Unit testing
+	- Integration testing
+	- Component testing
+	- Contract testing
+	- End-to-End testing
+- การวางแผนและเตรียมตัวสำหรับการเปลี่ยนจาก Manual testing มาเป็น Automation testing
+	- Manual vs Automation Testing
+	- Automation testing quadrant
+	- Testing pyramid
+- การออกแบบขั้นตอนการพัฒนาและส่งมอบที่มีคุณภาพและรวดเร็ว
+	- Continuous Integration and Delivery/Deployment
+		- Continuous Testing
+- การใช้งาน Postman สำหรับการทดสอบระบบงาน
+	- เรียนรู้การใช้งานใน feature ต่าง ๆ ของ Postman ว่าเป็นอย่างไรบ้าง 
+	- การสร้าง Request ในรูปแบบต่าง ๆ เช่น HTTP/HTTPs, WebSocket และ gRPC เป็นต้น
+	- โครงสร้างและการใช้งาน Request ประเภทต่าง ๆ 
+	- รูปแบบของ request และ response เช่น HTTP เป็นต้น
+	- การทดสอบ request และ response ต่าง ๆ
+	- การสร้าง และ จัดการ collections สำหรับการจัดการกลุ่มของ request
+		- Group by project
+		- Group by flow/scenario
+		- Reuse requests
+	- การจัดการ data กับไฟล์ CSV และ JSON
+		- Data-driven testing
+	- การจัดเก็บ collections ใน Version Control System เพื่อให้สามารถทำงานร่วมกันได้ง่ายขึ้น
+	- การใช้งาน environment สำหรับจัดการข้อมูลที่ใช้ร่วมกัน
+		- Global variable
+		- Collection variable
+		- Request variable
+- การเขียน Test สำหรับการทดสอบ สำหรับ HTTP Request
+	- เรียนรู้พื้นฐานการเขียน test script ของ HTTP request ใน postman ซึ่งเขียนในรูปแบบของภาษา JavaScript
+		- HTTP response code
+		- HTTP response body
+		- JSON Schema Validator
+	- การใช้งาน Postbot ตัวช่วยสำหรับการเขียน test case
+	- Workshop ใน use case ต่าง ๆ
+		- Reuse request
+		- Custom library
+		- Custom workflow with code (javascript)
+		- Use external library
+		- Retry on fail
+- การทดสอบแบบอัตโนมัติด้วย Postman และ Newman
+	- เรียนรู้การทดสอบแบบอัตโนมัติด้วย Postman และ newman ซึ่งเป็น command line สำหรับการทดสอบ collection ผ่าน command line รวมทั้งการออกแบบ pipeline ของการทดสอบแบบอัตโนมัติ
+	- การทดสอบผ่าน command line ด้วย newman
+	- การติดตั้ง newman
+	- การใช้งาน newman เพิ่มเติม
+		- ใช้งานกับ environment
+		- ใช้งานกับ  data/csv
+		- ใช้งานกับ  data/json
+	- การจัดการรูปแบบของผลการทดสอบ เช่น XML, JSON และ HTML เป็นต้น
+	- การทำงานใน pipeline ของ Continuous Integration ต่าง ๆ
+		- Jenkins
+		- GitLab CI
+		- GitHub Actions
 
 ## Performance Testing - Jmeter
