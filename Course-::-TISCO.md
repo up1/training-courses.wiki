@@ -139,4 +139,49 @@
 		- GitLab CI
 		- GitHub Actions
 
-## Performance Testing - Jmeter
+## 6. Performance Testing - Apache JMeter
+**Course outline**
+- Goals of performance testing
+	- Speed
+	- Scalability
+	- Stability
+- Commons performance problems
+	- Long load time
+	- Poor response time
+	- Poor scalability
+	- Bottleneck
+		- CPU
+		- Memory
+		- Network
+		- OS
+		- Disk
+- Type of performance testing
+	- Load testing
+	- Endurance testing
+	- Stress testing
+	- Spike testing
+	- Volume testing
+	- Capacity testing
+	- Scalable testing
+- Performance testing processes
+- All about Apache JMeter
+	- Performance testing tools
+	- How Apache JMeter works ?
+	- Installation and configuration
+	- Use plugins
+	- Create test plan
+	- Run test plan
+	- Reporting
+	- Working with command line
+- Structure of test plan of Apache JMeter
+	- Thread groups
+	- Configuration elements
+	- Controllers
+	- Samplers
+	- Assertions
+	- Listeners
+- Collect and Analyze test results
+	- Use listeners
+	- Monitoring server metrics
+	- JMeter report dashboard
+- Workshop
