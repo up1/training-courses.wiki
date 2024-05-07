@@ -20,6 +20,10 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
 * ทีม Infrastructure/Network/Operation
 * ฝ่าย management ระบบงาน
 
+### เครืองมือใช้ในการอบรม
+* Jenkins
+* Docker
+
 
 ## Course Outline
 
