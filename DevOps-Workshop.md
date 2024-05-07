@@ -1,6 +1,25 @@
 ## DevOps Workshop (Design-Develop-Deploy)
 
-## Duration 2 days
+### Duration 2 days
+
+### สิ่งที่จะได้รับ/วัตถุประสงค์
+
+DevOps เป็นแนวคิดที่ประกอบไปด้วย People, Process และ Product เพื่อช่วยให้ส่งมอบระบบงานที่มีคุณค่าไปยังผู้ใช้งานอย่างต่อเนื่อง ซึ่งมีทั้งกระบวนการที่รวดเร็วและมีคุณภาพสูง โดยใน course นี้จะทำการแนะนำให้เข้าใจเกี่ยวกับ DevOps เพื่อให้สามารถนำไปประยุกต์ใช้งานในองค์กรได้อย่างถูกต้อง ประกอบไปด้วย
+
+ประวัติความเป็นมาของ DevOps
+คุณค่าต่าง ๆ ของ DevOps
+* เข้าใจขั้นตอนการพัฒนาระบบงาน และ ปัญหา รวมทั้งการปรับปรุง
+* เข้าใจเกี่ยวกับ Principles และ Practices ต่าง ๆ ของ DevOps
+* เข้าใจปัญหา และ วิธีการปรับปรุงการทำงานร่วมกันระหว่างทีม Development และ Operation
+* เข้าใจเกี่ยวกับ Continuous Integration, Testing และ Deployment
+* เข้าใจเกี่ยวกับการจัดการเรื่อง Release management, Configuation และ Monitoring
+
+### กลุ่มเป้าหมาย
+* ทีมออกแบบระบบงาน
+* ทีมพัฒนาระบบงาน
+* ทีม Infrastructure/Network/Operation
+* ฝ่าย management ระบบงาน
+
 
 ## Course Outline
 
