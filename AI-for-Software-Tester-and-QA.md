@@ -35,3 +35,4 @@
   * Case study: AI in Test Case Generation
   * Case study: AI in Defect Prediction
 * Future Trends in AI in Software Testing
+* AI-based test automation tools
