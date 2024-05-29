@@ -13,6 +13,7 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
 * เข้าใจปัญหา และ วิธีการปรับปรุงการทำงานร่วมกันระหว่างทีม Development และ Operation
 * เข้าใจเกี่ยวกับ Continuous Integration, Testing และ Deployment
 * เข้าใจเกี่ยวกับการจัดการเรื่อง Release management, Configuation และ Monitoring
+* เข้าใจเกี่ยวการใช้งานเครื่องมือต่าง ๆ เช่น Docker และ Kubernetes
 
 ### กลุ่มเป้าหมาย
 * ทีมออกแบบระบบงาน
@@ -23,7 +24,7 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
 ### เครืองมือใช้ในการอบรม
 * Jenkins
 * Docker
-
+* Kubernetes
 
 ## Course Outline
 
@@ -88,7 +89,7 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
       * Container vs Virtual Machine (VM)
       * Architecture of Docker
       * Basic command with Docker
-      * Improve deployment process with Docker
+      * Improve deployment process with Docker and Kubernetes
       * Infrastructure as a Code
       * Workshop
 * Automated Deployment and Continuous Delivery/ DevOps
@@ -96,3 +97,20 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
     * DevOps end-to-end process and tool
     * Continuous Monitoring
     * Continuous Logging
+* Docker
+  * Manage container with Docker
+  * Basic components 
+    * Image
+    * Container
+    * Registry
+  * Build image with Dockerfile
+  * Working with Docker compose
+  * Deploy container with Docker swarm (Cluster mode)
+* Kubernetes
+  * Manage container with Kubernetes
+  * Kubernetes components
+    * Pods
+    * Service
+    * Deployment and ReplicaSet
+    * HPA (Horizontal Pod Autoscaler)
+  * Monitoring and Observability
