@@ -23,23 +23,19 @@
      * Kubernetes
      * Scaling
    * Architecture of Kong
+     * Database
+     * DBless
    * Working with Database and DBLess
    * Components
      * Service
      * Route
      * Consumer
      * Plugins
-* Basic of Kong workshop
+* Kong workshop
   * Manage service and route
-    * Use Admin and  API
-    * Configuration
   * Manage consumers
+    * Multiple consumers
   * Manage traffic of request
-    * Rate limiting
-    * Circuit breaker
-    * Load balancing
-    * Health check
-    * Security
 * Monitoring and Logging
   * Monitoring
     * Prometheus
@@ -51,3 +47,4 @@
     * Creating Your Own Plugin
     * Workshop
       * Authentication and Authorization
+      * Logging (IP of client)
