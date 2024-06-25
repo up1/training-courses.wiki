@@ -1,5 +1,9 @@
 ## Course outline :: Data pipeline with Apache Airflow
 
+### Software requirements
+* Docker
+* Python 3+
+
 ### Topics
 * Basic of Apache Airflow
   * Overview of Apache Airflow
