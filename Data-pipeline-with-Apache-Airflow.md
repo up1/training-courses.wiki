@@ -1,4 +1,4 @@
-## Course outline :: Data pipeline with Apache Airflow
+## Course outline :: Data pipeline with [Apache Airflow](https://airflow.apache.org/)
 
 ### Software requirements
 * Docker
@@ -24,6 +24,9 @@
   * Data extraction
   * Data transformation
   * Data quality
+* Workshops
+  * Create data pipeline
+  * Create dashboard with [Apache Superset](https://superset.apache.org/)
  
 
 
