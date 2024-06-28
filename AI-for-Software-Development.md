@@ -1,4 +1,4 @@
-## Course :: AI for Software Tester and QA
+## Course :: AI for Software Development
 
 ## Outline
 * Introduction to AI and Software Development
