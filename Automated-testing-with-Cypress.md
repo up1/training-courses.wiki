@@ -1,6 +1,6 @@
 ## Outline
 + Test design
-+ Test strategies 
++ Test strategies
 + Good test cases
   * Fast
   * Isolated
@@ -30,6 +30,8 @@
 + End-to-End testing
   * Strategies for writing end-to-end tests with Cypress
   * Handling user authentication in tests
+  * Environment managements
+  * Flaky test
 + Better practices to use Cypress
   * Organizing tests and test files
   * Speeding up test runs
