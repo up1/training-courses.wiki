@@ -16,6 +16,7 @@
     * Command line
     * User Interface
   * Report
+  * Record and playback
 + Testing types
   * Web browser testing
   * Screenshot testing (Visual testing)
@@ -26,6 +27,7 @@
   * Assertion
   * Improve test structure
     * Page-objects
+  * Waiting and timeout
   * Grouping test cases
   * Readable test cases
 + Test double with Playwright
