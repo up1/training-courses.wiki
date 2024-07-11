@@ -16,19 +16,21 @@
     * Command line
     * User Interface
   * Report
++ Testing types
+  * Web browser testing
+  * Screenshot testing (Visual testing)
+  * API testing
 + Test structure of Playwright
 + Workshop with Web browser testing
   * Selectors and interactions
   * Assertion
   * Improve test structure
     * Page-objects
+  * Grouping test cases
+  * Readable test cases
 + Test double with Playwright
   * Fixtures to manage test data
   * Mocking server response
-+ Testing types
-  * Web browser testing
-  * Screenshot testing (Visual testing)
-  * API testing
 + End-to-End testing
   * Strategies for writing end-to-end tests with Playwright
   * Handling user authentication in tests
