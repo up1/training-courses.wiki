@@ -12,7 +12,7 @@ decisions and improvements.
 * Basic understanding of business analytics, business intelligence and big data
 * 6Vs in big data
   * Volume
-  * velocity
+  * Velocity
   * Variety 
   * Veracity
   * Value 
