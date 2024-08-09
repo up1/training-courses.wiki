@@ -8,10 +8,19 @@
   * Definition of Done (DoD)
 * Software development process
   * Requirement
+    * Work-breakdown process
   * Design and Architecture
   * Develop
+    * Project structure
+    * Test-driven development
+    * Pair-programming
   * Test
+    * Design test cases
+    * Write test script
+    * Automated testing
   * Deploy
+    * Design build pipeline
+    * Create build pipeline with tool
   * Monitoring
 * Workshop with Real work
   * Design
