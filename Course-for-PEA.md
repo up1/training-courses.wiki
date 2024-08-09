@@ -1,4 +1,32 @@
-## 1. Development
+## 1. Delivery team workshop (SA, Developer, Tester/QA, Operation)
+* 3 days
+
+### Outline
+* กำหนดขั้นตอนการทำงานของทีม
+  * Process
+  * Practices
+  * Definition of Done (DoD)
+* Software development process
+  * Requirement
+  * Design and Architecture
+  * Develop
+  * Test
+  * Deploy
+  * Monitoring
+* Workshop with Real work
+  * Design
+  * Develop
+  * Test
+  * Deploy
+  * Working with Automation process
+* Workshop :: Design delivery process
+  * Design pipeline
+  * Create pipeline for real work
+* Monitoring and observability
+  * Application Metric
+  * Distributed tracing
+  * Log aggregation
+  * Workshop
 
 
 ## 2. Automated testing
