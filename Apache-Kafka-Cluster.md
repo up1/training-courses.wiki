@@ -6,6 +6,7 @@
 * ติดตั้งระบบ Monitoring ของ Apache Kafka จำนวน 1 เครื่อง
   * Prometheus
   * Grafana
+* ติดตั้งผ่าน Docker
 
 ## 2. Configuration และ ทดสอบ Apache Kafka  => 1-2 วัน
 * Kafka broker
