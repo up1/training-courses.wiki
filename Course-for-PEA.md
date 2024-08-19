@@ -67,3 +67,6 @@
   * Flow chart
   * Sequence diagram
   * Test scenario and test cases
+* Software Development Process
+  * Iterative and Incremental process
+    * Scrum
