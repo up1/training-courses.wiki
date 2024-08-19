@@ -2,7 +2,10 @@
 
 ## 1. เตรียมโครงสร้างพื้นฐานและติดตั้ง Apache Kafka Cluster (Minimum High Availability)
 * ติดตั้ง Apache Kafka with KRaft mode จำนวน 2 เครื่อง
+  * ในแต่ละเครื่องประกอบไปด้วย Kafka broker และ Controller
 * ติดตั้งระบบ Monitoring ของ Apache Kafka จำนวน 1 เครื่อง
+  * Prometheus
+  * Grafana
 
 ## 2. Configuration และ ทดสอบ Apache Kafka
 * Kafka broker
