@@ -76,6 +76,6 @@
 * Tools
   * Web browser testing
   * API testing for web application
-  * defect management 
+  * Defect management 
   
 * Workshop การทดสอบระบบงานด้วยเครื่องมือ เช่น API testing with Postman
