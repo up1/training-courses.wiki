@@ -1,3 +1,7 @@
+## เป้าหมายของ course
+* การประยุกต์ DevOps มาปรับปรุงกระบวนการพัฒนาและส่งมอบระบบงานในองค์กร
+
+
 ## 1. Delivery team workshop (SA, Developer, Tester/QA, Operation)
 * 3 days
 
