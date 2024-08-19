@@ -30,3 +30,14 @@
 * สร้าง Grafana dashboard
   * Custom from requirement
 * ทดสอบ จัดเก็บข้อมูล และ แสดงผลในระบบ Dashboard
+* สร้าง Rule และการ Alert ในกรณีต่าง ๆ ตาม requirement
+
+## 5. ทดสอบแบบ End-to-End
+* ทดสอบการทำงานของ Apache Kafka และ ระบบ Monitoring
+* ทดสอบสถานการณ์ต่าง ๆ เช่น การ load ที่สูง และ ระบบล่ม เป็นต้น
+
+## 6. จัดทำเอกสาร และ การ trainging
+* เอกสารการติดตั้ง Apache Kafka
+* เอกสารการติดตั้งระบบ Monitoring
+* ตัวอย่างของ code ในการใช้งาน Apache Kafka
+
