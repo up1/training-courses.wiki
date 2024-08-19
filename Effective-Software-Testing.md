@@ -24,7 +24,7 @@
   * Test-Last
   * Test-Later
 
-* Workshop การทดสอบในขั้นตอนการส่งมอบ software
+* Workshop การทดสอบในขั้นตอนการส่งมอบ software (ทำงานเป็นกลุ่ม)
   * Waterfall
   * Agile, Scrum
 
@@ -46,7 +46,7 @@
     * Defect Retesting (Optional)
 * Understanding domain and process/workflow of system
 
-* Workshop การออกแบบ testing process ของระบบงาน
+* Workshop การออกแบบ testing process ของระบบงาน (ทำงานเป็นกลุ่ม)
   * Testing strategy
   * Testing process/ pipeline
 
@@ -66,7 +66,7 @@
   * Test case traceability matrix (TTM)
   * Reporting and logging defects using bug tracking tools
 
-* Workshop การออกแบบ test case และ test data ให้ครบคลุม requirement
+* Workshop การออกแบบ test case และ test data ให้ครบคลุม requirement (ทำงานเป็นกลุ่ม)
 
 ### ช่วงบ่าย
 * Security Testing
@@ -78,4 +78,4 @@
   * API testing for web application
   * Defect management 
   
-* Workshop การทดสอบระบบงานด้วยเครื่องมือ เช่น API testing with Postman
+* Workshop การทดสอบระบบงานด้วยเครื่องมือ เช่น API testing with Postman (ทำงานเป็นกลุ่ม)
