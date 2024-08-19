@@ -3,6 +3,9 @@
 ## Target groups
 * Software Tester/QA
 
+## Software Requirements
+* [Postman](https://www.postman.com/downloads/)
+
 ## Outline
 
 ## Day 1 :: การทดสอบในการพัฒนาระบบงาน
@@ -11,7 +14,7 @@
 * Foundation of Software Testing
   * Testing in Software Development Life Cycle
    * Waterfall
-   * Agile
+   * Agile, Scrum
 * Testing pitfall in Software development
   * Types of testing
     * Functional
@@ -21,6 +24,10 @@
   * Test-Last
   * Test-Later
 
+* Workshop การทดสอบในขั้นตอนการส่งมอบ software
+  * Waterfall
+  * Agile, Scrum
+
 ### ช่วงบ่าย
 * Levels of testing
   * End-to-end
@@ -29,7 +36,6 @@
   * Contract
   * Unit
 * Understanding the Software Testing Life Cycle (STLC) to improve quality and reduce cost
-  * Iterative process
   * Processes
     * Requirement Analysis
     * Test Planning
@@ -40,6 +46,10 @@
     * Defect Retesting (Optional)
 * Understanding domain and process/workflow of system
 
+* Workshop การออกแบบ testing process ของระบบงาน
+  * Testing strategy
+  * Testing process/ pipeline
+
 ## Day 2 :: การทดสอบอย่างมีประสิทธิภาพ
 ### ช่วงเช้า
 * Design effective test cases
@@ -48,7 +58,6 @@
   * Error Guessing
   * State
   * Decision table
-  * **Workshop การออกแบบ test case และ test data**
 
 * Execute test cases efficiently
   * Manual and Automation test
@@ -56,6 +65,8 @@
   * Techniques for effective manual test execution
   * Test case traceability matrix (TTM)
   * Reporting and logging defects using bug tracking tools
+
+* Workshop การออกแบบ test case และ test data ให้ครบคลุม requirement
 
 ### ช่วงบ่าย
 * Security Testing
@@ -66,4 +77,5 @@
   * Web browser testing
   * API testing for web application
   * defect management 
-  * **Workshop การทดสอบระบบงานด้วยเครื่องมือ เช่น API testing with Postman **
+  
+* Workshop การทดสอบระบบงานด้วยเครื่องมือ เช่น API testing with Postman
