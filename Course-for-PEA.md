@@ -2,7 +2,7 @@
 * การประยุกต์ DevOps มาปรับปรุงกระบวนการพัฒนาและส่งมอบระบบงานในองค์กร
 
 
-## Design workshop for SA/Dev/Tester
+## Design and Analysis workshop for SA/Dev/Tester
 * 2 days
 
 ### Outline
@@ -22,7 +22,7 @@
   * Iterative and Incremental process
     * Scrum
 
-## Software Architecture
+## Software Architecture for Architect, SA, Dev and Ops
 * Evolution of Software Architecture
   * https://github.com/up1/training-courses/wiki/Microservices-Workshop
 
