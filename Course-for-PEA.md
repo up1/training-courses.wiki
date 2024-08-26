@@ -5,6 +5,10 @@
 ## Design and Analysis workshop for SA/Dev/Tester
 * 2 days
 
+### Target groups
+* Software Analyst
+* Software Architecture
+
 ### Outline
 * ขั้นตอนการทำความเข้าใจกับ requirements
   * Discussion, Develop and Deploy process
@@ -23,14 +27,29 @@
     * Scrum
 
 ## Software Architecture for Architect, SA, Dev and Ops
-* Evolution of Software Architecture
-  * https://github.com/up1/training-courses/wiki/Microservices-Workshop
+
+### Target groups
+* Software Analyst
+* Software Architecture
+* Software Developer
+* Operation
+
+### Evolution of Software Architecture
+* https://github.com/up1/training-courses/wiki/Microservices-Workshop
 
 ## Development
-* Test-Driven Development
-  * https://github.com/up1/training-courses/wiki/TDD-with-Spring-Boot
+
+### Target groups
+* Software Developer
+
+### Test-Driven Development
+* https://github.com/up1/training-courses/wiki/TDD-with-Spring-Boot
 
 ## Automated testing
+
+### Target groups
+* QA/Tester
+
 * [Automated testing with Robot framework](https://github.com/up1/training-courses/wiki/Course-Automated-Testing)
   * 2 days
 * [Automated testing with Cypress](https://github.com/up1/training-courses/wiki/Automated-testing-with-Cypress)
@@ -40,6 +59,14 @@
 
 
 ## DevOps Workshop
+
+### Target groups
+* Software Analyst
+* Software Architecture
+* Software Developer
+* QA/Tester
+* Operation
+
 * [Outline](https://github.com/up1/training-courses/wiki/DevOps-Workshop)
    * 2 days
 
