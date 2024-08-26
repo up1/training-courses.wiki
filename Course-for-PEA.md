@@ -37,7 +37,11 @@
 ### Evolution of Software Architecture
 * https://github.com/up1/training-courses/wiki/Microservices-Workshop
 
-## Development
+## Development workshop
+* Test-Driven Development
+* Refactoring
+* Code smell
+* Clean code
 
 ### Target groups
 * Software Developer
@@ -45,7 +49,9 @@
 ### Test-Driven Development
 * https://github.com/up1/training-courses/wiki/TDD-with-Spring-Boot
 
-## Automated testing
+## Automated testing workshop
+* Change from manual testing to automation testing
+* Test strategies
 
 ### Target groups
 * QA/Tester
