@@ -70,7 +70,6 @@
 * Software Analyst
 * Software Architecture
 * Software Developer
-* QA/Tester
 * Operation
 
 * [Outline](https://github.com/up1/training-courses/wiki/DevOps-Workshop)
@@ -78,6 +77,13 @@
 
 ## Delivery team workshop (SA, Developer, Tester/QA, Operation)
 * 3-5 days
+
+### Target groups
+* Software Analyst
+* Software Architecture
+* Software Developer
+* QA/Tester
+* Operation
 
 ### Outline
 * กำหนดขั้นตอนการทำงานของทีม
