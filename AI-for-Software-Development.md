@@ -74,3 +74,22 @@
   * Bias and fairness in AI applications
   * Future trends in AI for software development
   * Preparing for an AI-driven future in software development
+
+* Working with LLM
+  * Fine-tuning with LLM
+    * ChatGPT-4o
+    * Ollama 3
+  * Build RAG application
+    * ChatGPT-4o
+    * Ollama 3
+  * Others
+    * LiteLLM as a proxy to multi-le LLM provider
+    * Open WebUI
+* Building application with LLM
+  * Framework 
+    * Langchain
+      * Fine-tuning
+      * AI Agent
+      * RAG(Retrieval-Augmented Generation)
+  
+  
