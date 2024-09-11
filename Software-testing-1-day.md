@@ -20,6 +20,7 @@
     * Flow/Story
     * Task
   * Design test cases
+  * Transform manual to automation test
 * Testing strategies
   * Unit test
   * Integration test
