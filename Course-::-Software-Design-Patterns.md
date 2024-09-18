@@ -35,6 +35,7 @@
   * Operation
     * Plan for failure
     * Monitoring and observability
+* Workshop from use cases
 
 ### 2. Low level :: Development in each piece of software/service
 
@@ -56,4 +57,5 @@
 * Anti-patterns
   * Recognizing common design flaws
   * Examples: God Object, Singleton overuse, Spaghetti Code
+* Workshop from use cases
 
