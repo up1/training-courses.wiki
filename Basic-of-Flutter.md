@@ -6,8 +6,17 @@
   * Flutter and Dart
   * Android Studio for Android app
   * XCode for iOS app
-* Basic of Dart
-  * TODO
+* Fundamental of Dart
+  * Basic of Dart
+  * OOP concept
+  * Error handling
+  * Asynchronous Programming
+  * Null Safety
+  * Enums
+  * Packages and Libraries
+  * Generics
+  * Dart Annotations
+  * Testing in Dart
 * Basic of Flutter
   * Create project
   * Basic of Widget
