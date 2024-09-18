@@ -22,6 +22,13 @@
   * Cost-Effectiveness
   * Global Accessibility
   * Disaster Recovery and Backup
+  * Increased Performance and Availability
+  * Focus on Core Business
+  * Security and Compliance
+  * Speed and Agility
+  * Innovation and Future-Readiness
+  * Collaboration and Productivity
+  * Competitive Advantage
 * Cloud Security and Compliance
   * Security Challenges and Solutions in Cloud
   * Data Encryption, Privacy, and Regulatory Compliance
