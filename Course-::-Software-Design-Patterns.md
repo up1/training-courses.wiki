@@ -40,7 +40,7 @@
 ### 2. Low level :: Development in each piece of software/service
 
 * Design pattern of Software
-  * What are design patterns?
+  * What are design patterns ?
   * Importance of design patterns in software development
   * Categories of design patterns (Creational, Structural, Behavioral)
   * The history of design patterns (Gang of Four - GoF)
@@ -57,5 +57,10 @@
 * Anti-patterns
   * Recognizing common design flaws
   * Examples: God Object, Singleton overuse, Spaghetti Code
+* Development and Delivery process
+  * Understanding requirement
+  * Design (draw diagrams)
+  * Develop + Testing
+  * Deploy
 * Workshop from use cases
 
