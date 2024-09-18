@@ -1,6 +1,9 @@
 ## Course Apache Kafka workshop
 
 
+## จำนวน 2 วัน
+
+
 ## Software requirement
 * Docker
 * VSCode
