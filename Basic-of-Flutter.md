@@ -42,8 +42,11 @@
 * List of features
   * Authentication and Authorization
   * Offline mode
-  * TODO
+  * Manage data and state of app
 * How to create testable application ?
+  * MVC
+  * MVVM
+  * Clean architecture
 * How to testing with flutter ?
   * Unit testing
   * Widget testing
