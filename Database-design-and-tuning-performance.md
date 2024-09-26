@@ -50,3 +50,18 @@
 	- Design for scaling
 	- การออกแบบ และ ใช้งาน Database
 	- การใช้งาน Index ประเภทต่าง ๆ
+- Implementation PostgreSQL server
+  - Install
+  - Essential configuration and tuning
+    - Max connection
+    - Shared buffers
+    - Max memory
+    - Effective cache size
+    - Checkpoint timeout
+    - WAL buffers
+  - Enable logging
+  - Setup Streaming Replication (Log Shipping/Mirror)
+  - Monitoring Replication
+    - Check replication status
+    - Failover (Manual)
+    - Replication lag
