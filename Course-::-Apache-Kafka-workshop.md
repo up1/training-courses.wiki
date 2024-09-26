@@ -16,6 +16,7 @@
   * Use cases
 * Architecture ของ Apache Kafka
   * Broker
+  * Zookepper
   * Kraft controller
   * Topic
     * Partition
@@ -27,7 +28,9 @@
 
 ### Section 2 : For operation
 * การติดตัั้ง Apache Kafka Cluster
-  * KRaft: Apache Kafka Without ZooKeeper
+  * Apache Kafka With ZooKeeper
+  * Apache Kafka Without ZooKeeper
+    * KRaft
 * Monitoring system of Kafka Cluster
   * Logging, Metric and Tracing
   * Tools
