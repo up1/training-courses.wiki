@@ -39,7 +39,15 @@
     * Be specific
     * Add conditions
     * Provide data
-
+  * Prompt Engineering Implementations
+    * Static prompt
+    * Prompt template
+    * Prompt Composition
+    * Contextual Prompt
+    * Prompt Chaining
+    * Prompt Pipelines (Retrieval Augmented Generations)
+    * Autonomous Agents
+    * Prompt Tuning / Soft Prompts
 * AI-Driven Design
   * AI in Design process (UX/UI, Diagram)
   * Generate design with AI
