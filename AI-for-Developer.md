@@ -55,6 +55,7 @@
   * Integrating AI coding assistants into the development workflow
   * Best practices for using AI in coding
   * Pair-programming with AI
+    * Aider
   * Limitations and ethical considerations
   * Workshop
 
@@ -68,7 +69,10 @@
 
 * Working with Local LLM server
   * Ollama
+    * Llama
+    * Gemma2
   * LM Studio
+    * Model from Hugging face
   * Workshop
 
 * Working with LLM Provider
