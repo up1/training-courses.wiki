@@ -1,6 +1,11 @@
 ## Course :: AI for Developer
 * 2 days
 
+## Objectives
+1. การนำ AI application ต่าง ๆ มาช่วยในการพัฒนา software
+2. การพัฒนาระบบงาน ด้วยการนำ LLM มาช่วย เช่นการใช้งาน API จาก LLM provider
+3. การใช้งาน Local LLM สำหรับ internal development
+
 ## Software requirements
 * Python 3+
 * NodeJS 20+
