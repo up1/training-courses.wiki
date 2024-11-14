@@ -17,6 +17,22 @@
 ## Outline
 
 ### Day 1
+* ปัญหาการทดสอบในการพัฒนาและส่งมอบระบบงาน
+  * Quantity vs Quality
+  * Deadline Driven Development
+* ปรับปรุงขั้นตอนการทดสอบ
+  * Requirement
+  * Architecture
+  * Design and analysis
+  * Develop
+  * Testing
+* Test scope and Strategy
+  * End-to-end testing
+  * Integration testing
+  * Service Component testing
+  * Contract testing
+  * Unit testing
+* 
 
 ### Day 2
   
