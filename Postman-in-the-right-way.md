@@ -17,6 +17,7 @@
   * Design
   * Write documentation
   * Mock your APIs
+  * Contract testing
 
 
 
