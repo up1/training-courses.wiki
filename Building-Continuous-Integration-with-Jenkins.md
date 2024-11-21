@@ -35,9 +35,14 @@ Time : 2 days
     * Installation and Configuration of CI Server with Jenkins
     * Create first job
     * Working with source code repository
+    * Dependency checking
+    * Static code analysis
     * Add unit testing report
-    * Add code coverage report
+    * Code coverage
     * Automated testing
+      * Web
+      * API
+      * Database
     * Automated deployment
 
 * Automated testing
