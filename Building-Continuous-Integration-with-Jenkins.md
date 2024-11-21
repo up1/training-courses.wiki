@@ -23,9 +23,8 @@ Time : 2 days
 
 * Introduction to CI และ CD
     * Continuous Integration คืออะไร
-    * Continuous Delivery และ Continuous Deployment/Delivery คืออะไร ต่างกันอย่างไร
-    * Practices of Continuous Integration
-    * Practices of Continuous Delivery
+    * Continuous Integration vs Continuous Delivery vs Continuous Deployment คืออะไร ต่างกันอย่างไร
+    * Practices of Continuous Integration and Continuous Delivery
 * Build pipeline
     * Build pipeline คืออะไร
     * การออกแบบ build pipeline
@@ -38,8 +37,9 @@ Time : 2 days
     * Working with source code repository
     * Add unit testing report
     * Add code coverage report
-    * Automated deployment
     * Automated testing
+    * Automated deployment
+
 * Automated testing
     * Testing pyramid
     * Type of testing
@@ -50,33 +50,32 @@ Time : 2 days
         * End-to-End test
     * Workshop
         * เพิ่มการทดสอบแบบอัตโนมัติไปใน build pipeline และ การทดสอบ
+
 * User Interface Testing (Web Browser)
     * ทำการสร้างและพัฒนาชุดการทดสอบแบบอัตโนมัติ
     * เครื่องมือที่ใช้งาน
         * Robotframework with Selenium
-    * Workshop
-        * การติดตั้งและพัฒนา
-        * เพิ่มการทดสอบแบบอัตโนมัติไปใน build pipeline
     * UI Testing tools
-        * Selenium
-        * Robot Framework
-        * Cypress
+        * Robot Framework and Selenium
+        * Playwright
     * Selenium grid
         * สำหรับการสร้างการทดสอบ User Interface แบบ parallel เพื่อเพิ่มประสิทธิภาพของการทดสอบ
         * ทำความรู้จัก และ ใช้งาน
         * การใช้งาน
             * ติดตั้งแบบ manual
             * ติดตั้งด้วย Docker
-        * Workshop
+    * Workshop
+        * การติดตั้งและพัฒนา
+        * เพิ่มการทดสอบแบบอัตโนมัติไปใน build pipeline
+
 * API Testing 
     * ทำการสร้างและพัฒนาชุดการทดสอบแบบอัตโนมัติ
     * เครื่องมือที่ใช้งาน
-        * Robotframework with Request and REST library
         * Postman with newman
     * Workshop
         * การติดตั้งและพัฒนา
         * เพิ่มการทดสอบแบบอัตโนมัติไปใน build pipeline
-* Automation Environment
+*Manage Environment for Automation testing and process
     * Web layer
     * API layer
     * Database layer
@@ -85,3 +84,7 @@ Time : 2 days
         * Test
         * Deploy
         * Test again
+    * Manage data for testing
+        * Mocking data
+        * Mocking database
+        * Mocking API server
