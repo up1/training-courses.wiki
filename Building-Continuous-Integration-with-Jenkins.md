@@ -75,7 +75,8 @@ Time : 2 days
     * Workshop
         * การติดตั้งและพัฒนา
         * เพิ่มการทดสอบแบบอัตโนมัติไปใน build pipeline
-*Manage Environment for Automation testing and process
+
+* Manage Environment for Automation testing and process
     * Web layer
     * API layer
     * Database layer
