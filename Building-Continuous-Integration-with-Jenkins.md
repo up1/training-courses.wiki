@@ -9,13 +9,15 @@
 * การติดตั้งระบบงาน (Deploy and Release)
 
 **Target groups**
+* Software Analyst
+* Software Tester and QA
 * Software Programmer/ Developer/Engineer
 * System Administrator
-* Software Analysis
 
 **Learning objectives**
 * รู้และเข้าใจและออกแบบ Continuous Integration และ Continuous Delivery
 * ทำการสร้างชุดการทดสอบแบบอัตโนมัติทั้ง  User Interface test และ API test ได้
+* ทำการออกแบบขั้นตอนการส่งมอบงานที่มีคุณภาพ
 
 Time : 2 days
 
@@ -24,13 +26,19 @@ Time : 2 days
 * Introduction to CI และ CD
     * Continuous Integration คืออะไร
     * Continuous Integration vs Continuous Delivery vs Continuous Deployment คืออะไร ต่างกันอย่างไร
+    * Goals of Continuous Integration
     * Practices of Continuous Integration and Continuous Delivery
 * Build pipeline
     * Build pipeline คืออะไร
     * การออกแบบ build pipeline
+      * Fast feedback
+      * Quality build-in
+      * Processes
+        * Build, Deploy and Test
     * Workshop 
         * สำหรับการออกแบบ build pipeline ของแต่ละระบบงาน
         * สร้าง build pipeline ตามที่ออกแบบ
+
 * Workshop CI/CD with Jenkins
     * Installation and Configuration of CI Server with Jenkins
     * Create first job
@@ -58,8 +66,6 @@ Time : 2 days
 
 * User Interface Testing (Web Browser)
     * ทำการสร้างและพัฒนาชุดการทดสอบแบบอัตโนมัติ
-    * เครื่องมือที่ใช้งาน
-        * Robotframework with Selenium
     * UI Testing tools
         * Robot Framework and Selenium
         * Playwright
