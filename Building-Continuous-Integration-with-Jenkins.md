@@ -1,4 +1,4 @@
-**Description**
+### Description
 เป็น course สำหรับปูพื้นฐานที่จำเป็นเรื่อง Continuous Integration และ Continuous Delivery ในการพัฒนา Software
 ว่ามีแนวคิด เทคนิค และแนวปฏิบัติอย่างไรบ้าง เพื่อช่วยเพิ่มคุณภาพและความเร็วในการส่งมอบ Software ที่พัฒนา
 ทั้งเรื่องขั้นตอนการทำงานตั้งแต่ source code ไปจนถึงการติดตั้ง Software เช่น
@@ -23,6 +23,7 @@ Time : 2 days
 
 **Topics**
 
+### Day 1
 * Introduction to CI และ CD
     * Continuous Integration คืออะไร
     * Continuous Integration vs Continuous Delivery vs Continuous Deployment คืออะไร ต่างกันอย่างไร
@@ -52,6 +53,8 @@ Time : 2 days
       * API
       * Database
     * Automated deployment
+
+### Day 2
 
 * Automated testing
     * Testing pyramid
