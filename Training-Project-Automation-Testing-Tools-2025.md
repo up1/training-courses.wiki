@@ -50,3 +50,9 @@
 	- การเขียน test case 
 	- การ run test case
 	- การสร้าง report ของ test case
+
+## 4. Cypress
+* 2 days
+
+### Outline
+* https://github.com/up1/training-courses/wiki/Automated-testing-with-Cypress
