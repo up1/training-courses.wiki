@@ -22,12 +22,14 @@
 	- https://code.visualstudio.com/
 
 ## Course Outline
+
+### day 1
 - ทำความเข้าใจเกี่ยวกับ Data model ของการจัดการข้อมูล
 	- Relational
 	- NoSQL
 		- Key-value
 		- Document-based
-		- Columnar
+		- Column-based
 		- Graph
 		- Time-serie
 		- Search
@@ -42,6 +44,8 @@
 		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
 	- Nomalization vs Denomalization
 	- Design for read and Design for write
+
+### day 2
 - การใช้งาน Database
 	- Architecture ของ Database
 		- Standalone
