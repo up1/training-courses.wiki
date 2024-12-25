@@ -24,3 +24,6 @@
 
 ## 2. Robotframework and Selenium
 * จำนวน 2 วัน
+
+### Outline
+* https://github.com/up1/training-courses/wiki/ATDD-with-Robot-Framework
