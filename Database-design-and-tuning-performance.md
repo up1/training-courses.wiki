@@ -33,6 +33,7 @@
 		- Graph
 		- Time-serie
 		- Search
+                - Vector
 - หลักการในการออกแบบ Relational Database Model
 	- ชุดคำสั่งของ SQL
 		- การสร้าง table, constraint
