@@ -42,7 +42,7 @@
 			- One-to-many
 			- Many-to-many
 		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
-	- Nomalization vs Denomalization
+	- Nomalization vs Denormalization
 	- Design for read and Design for write
 
 ### day 2
