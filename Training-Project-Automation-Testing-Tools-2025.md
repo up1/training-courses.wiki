@@ -27,3 +27,26 @@
 
 ### Outline
 * https://github.com/up1/training-courses/wiki/ATDD-with-Robot-Framework
+
+## 3. Appium :: UI Testing for Mobile App
+* จำนวน 2 วัน
+
+### เป้าหมายของ course
+- เพื่อทำให้รู้และเข้าใจการสร้างชุดการทดสอบแบบอัตโนมัติสำหรับ Mobile app ทั้ง Android และ iOS
+- ใช้งาน Appium สำหรับทดสอบ Mobile app
+
+### Outline
+- อธิบาย Pyramid Testing สำหรับการทดสอบระบบงาน 
+	- UI Testing
+	- API/Integration Testing
+	- Unit Testing
+- UI Testing ด้วย Appium สำหรับ Android และ iOS app 
+	- การติดตั้ง
+	- การ configuration
+	- การใช้งานในเบื้องต้น เพื่อทดสอบ Mobile app
+	- Workshop
+- ใช้งาน Appium กับ Robotframework
+	- การติดตั้ง Robotframework
+	- การเขียน test case 
+	- การ run test case
+	- การสร้าง report ของ test case
