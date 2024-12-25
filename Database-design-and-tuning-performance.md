@@ -23,7 +23,7 @@
 
 ## Course Outline
 
-### day 1
+### Day 1
 - ทำความเข้าใจเกี่ยวกับ Data model ของการจัดการข้อมูล
 	- Relational
 	- NoSQL
@@ -45,7 +45,7 @@
 	- Nomalization vs Denormalization
 	- Design for read and Design for write
 
-### day 2
+### Day 2
 - การใช้งาน Database
 	- Architecture ของ Database
 		- Standalone
