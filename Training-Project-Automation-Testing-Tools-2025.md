@@ -1,3 +1,6 @@
+## 0. JavaScript for Tester/QA
+* https://github.com/up1/training-courses/wiki/JavaScript-for-QA-Tester
+
 ## 1. Postman 
 * จำนวน 1 วัน
 
