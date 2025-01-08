@@ -26,9 +26,10 @@
     - Cluster
 
 - **Configuration**
-	- Manage Redis connection
-	- Persist data to disk
-	- High availability
+  - Manage Redis connection
+  - Persist data to disk
+  - High availability
+  - Backup data
 
 * **Data persistent of Redis**
     * What is data persistent ?
