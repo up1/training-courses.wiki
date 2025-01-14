@@ -20,6 +20,10 @@
 * API Testing with NodeJS
   * Postman
   * Supertest, Nock and Jest
+* Caching for Performance
+  * Introduction to caching and its benefits.
+  * Tools and techniques (Redis, in-memory caching).
+  * Caching strategies (e.g., time-based, query-based).
 * Database Integration and Optimization 
   * Database models
     * Relational 
