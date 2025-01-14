@@ -31,8 +31,8 @@
   * Tuning performance and load testing
   * จัดการ database connection pool
   * Database query optimization
-  * Working with index
-* Working with API gateway
+  * Working with index and caching
+* Working with API gateway => Kong
   * Manage API traffic
   * Manage API security
 * Develop Observability/Monitoring for RESTful API with NodeJS
