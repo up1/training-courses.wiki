@@ -32,17 +32,60 @@
   * Tuning performance of database
   * Working with Spring Data JPA to manage data in PostgreSQL
   * Working with Spring Data Redis to manage data in Redis
-* Testing REST APIs
+* Testing RESTful APIs
   * Postman
   * Spring Boot testing
+* Develop observable service
+  * Logging
+  * Tracing
+  * Metric
 
 ### 2. NodeJS
-* TODO
-* TODO
-* TODO
+* Introduction to NodeJS
+  * Basic of JavaScript
+  * Create project 
+  * Project structure of NodeJS
+    * Testable project
+    * Router
+    * Controller
+    * Service or business
+    * Repository
+    * Gateway
+* Develop RESTful API with NodeJS
+  * Express library
+  * Pg library
+  * Redis library
+* Testing RESTful APIs
+  * Postman
+  * Testing with Jest, Supertest and nock
+* Develop observable service
+  * Logging
+  * Tracing
+  * Metric
 
 ### 3. Go
-* TODO
-* TODO
-* TODO
+* Introduction to Go
+  * Basic syntax
+    * Data type
+    * Struct
+    * Interface
+  * Create project 
+  * Project structure of Go
+    * Testable project
+    * Router
+    * Controller
+    * Service or business
+    * Repository
+    * Gateway
+* Develop RESTful API with Go
+  * Echo library
+  * Pg library
+  * Go-Redis library
+* Testing RESTful APIs
+  * Postman
+  * Testing with Go, test/http, testify
+* Develop observable service
+  * Logging
+  * Tracing
+  * Metric
 
