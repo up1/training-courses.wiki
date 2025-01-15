@@ -1,4 +1,5 @@
 # Course :: Develope RESTful APIs with Spring boot, NodeJS and Go
+* 3 days
 
 ## Software requirments
 * Spring Boot
