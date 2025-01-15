@@ -15,6 +15,10 @@
 ### Introduction to REST API
 * REST Constraints
 * Design best practices for REST API
+* API design
+  * Security
+  * Performance
+  * Monitoring/Observability
 
 ### 1. Spring boot
 * Introduction to Spring framework and Spring Boot
