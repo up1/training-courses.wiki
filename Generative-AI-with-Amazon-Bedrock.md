@@ -1,4 +1,4 @@
-# Course :: Generative AI with Amazon Bedrock
+# Course :: Generative AI and RAG (Retrieval-Augmented Generation) with Amazon Bedrock
 * 2 days
 
 ## Outline
