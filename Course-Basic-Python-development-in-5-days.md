@@ -26,10 +26,31 @@
 * API testing with Postman
 * Workshop
 
-### Day 3
+### Day 3 : Working with MySQL Database
+* Objective
+  * Integrate Python with MySQL databases
+* Introduction to Databases and SQL
+* Setting up MySQL and Connecting with Python
+* CRUD Operations: Insert, Update, Delete, Select
+* Using pymysql or mysql-connector for Queries
+* Workshop
+
+### Day 4 : Working with MongoDB Database
+* Objective
+  * Learn NoSQL database integration
+* Introduction to NoSQL and MongoDB
+* Setting up MongoDB and Connecting with Python
+* CRUD Operations with pymongo
+* MongoDB vs MySQL: Differences and Use Cases
+* Workshop
 
 
-### Day 4
-
-
-### Day 5
+### Day 5 : Data Science and Machine Learning Basics
+* Objective
+  * Explore data visualization and machine learning
+* Introduction to Data Science and its Applications
+* Data Visualization with Matplotlib
+  * Plotting Line Graphs, Bar Charts, Pie Charts, and Scatter Plots
+* Basics of Machine Learning with Scikit-learn
+  * Supervised Learning: Regression and Classification Overview
+* Workshop
