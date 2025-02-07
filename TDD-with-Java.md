@@ -1,7 +1,7 @@
 ## Course :: Test-Driven Development with Java
 ### Pre-requirement
   * มีความรู้พื้นฐาน Java Programming
-  * Java SDK 1.8+
+  * Java SDK
   * IDE :: Eclipse IDE or IntelliJ IDE
 
 ### Course Outline
