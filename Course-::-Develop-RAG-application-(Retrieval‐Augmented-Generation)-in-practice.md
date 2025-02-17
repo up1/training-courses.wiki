@@ -1,0 +1,53 @@
+# Course :: Develop RAG application (Retrieval-Augmented Generation) in practice
+
+
+
+
+## Outline
+
+### Day 1 : Foundations of RAG & Setup
+* Introduction to Retrieval-Augmented Generation (RAG)
+  * What is RAG? 
+  * Why is it important?
+  * Use cases and real-world applications
+  * Comparison of RAG vs. Traditional LLM responses (Prompt engineering)
+* Understanding the Components of a RAG System
+  * Document Retrieval (Vector Databases, Keyword Search)
+  * Embeddings & Similarity Search
+  * Large Language Models (LLMs) and their role in RAG
+* Building a Simple RAG Pipeline
+  * Data ingestion & preprocessing
+    * Structured data
+    * Unstructured data
+  * Generating embeddings with LLM provider
+    * Embeddings 
+    * Vector database
+  * Implementing a basic retrieval system
+  * Workshop
+    * Creating a basic RAG system with a local document store
+
+### Day 2 : Enhancing RAG with Advanced Techniques
+* Deep Dive into Embeddings and Vector Search
+  * Types of embedding models (OpenAI, Hugging Face and Amazon Bedrock)
+  * Understanding vector search algorithms (FAISS, Pinecone, ChromaDB)
+  * Workshop
+    * Implementing vector search using ChromaDB
+* Optimizing Retrieval in RAG
+  * What is Chunking in RAG ?
+    * Improved Accuracy
+    * Enhanced Efficiency
+    * Preserved Context
+    * Information Access
+  * Chunking strategies for better retrieval (Chunking Considerations)
+    * Fixed Size Chunking
+    * Recursive Chunking
+    * Document Based Chunking
+    * Semantic Chunking
+    * Agentic Chunking
+  * Hybrid search
+    * Combining keyword-based and vector search
+  * Ranking and filtering techniques for retrieved documents
+  * Workshop 
+    * Implementing a hybrid search
+
+### Day 3
