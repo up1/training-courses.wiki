@@ -26,6 +26,10 @@
   * Workshop
     * Creating a basic RAG system with a local document store
     * Use cases
+      * Chatbot
+      * Question/Answering from knowledge (Database and PDF file)
+      * Log analysis
+      * Data analysis
 
 ### Day 2 : Enhancing RAG with Advanced Techniques
 * Deep Dive into Embeddings and Vector Search
@@ -34,6 +38,10 @@
   * Workshop
     * Implementing vector search using ChromaDB
     * Use cases
+      * Chatbot
+      * Question/Answering from knowledge (Database and PDF file)
+      * Log analysis
+      * Data analysis
 * Optimizing Retrieval in RAG
   * What is Chunking in RAG ?
     * Improved Accuracy
@@ -52,14 +60,21 @@
   * Workshop 
     * Implementing a hybrid search
     * Use cases
+      * Chatbot
+      * Question/Answering from knowledge (Database and PDF file)
+      * Log analysis
+      * Data analysis
 
 ### Day 3 : Deploying & Scaling RAG Applications
 * Integrating RAG with APIs and Web Applications
   * Exposing RAG as a REST API using FastAPI
   * Frontend integration with web apps (Streamlit)
   * Workshop 
-    * Deploying a simple RAG-based chatbot
-    * Use cases
+    * Deploying a simple RAG-based
+      * Chatbot
+      * Question/Answering from knowledge (Database and PDF file)
+      * Log analysis
+      * Data analysis
 * Scaling and Performance Optimization
   * Caching responses for faster results
   * Distributed search and multi-vector index strategies
