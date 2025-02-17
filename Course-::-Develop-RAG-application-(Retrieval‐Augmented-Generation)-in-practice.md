@@ -1,4 +1,4 @@
-# Course :: Develop RAG application (Retrieval-Augmented Generation) in practice
+# Develop RAG application (Retrieval-Augmented Generation) in practice
 * 3 days
 
 ## Outline
