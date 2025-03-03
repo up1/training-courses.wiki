@@ -1,5 +1,5 @@
 ## Course :: Software Design Patterns
-* 1-2 วัน
+* 2 วัน
 
 ## Target groups
 * Software Analyst
@@ -17,6 +17,19 @@
   * Develop
   * Testing
   * Deployment
+* Introduction to Requirement Gathering
+  * Common Challenges and Pitfalls
+  * Types of Requirements:
+    * Functional vs. Non-functional
+    * Business vs. System Requirements
+    * Technical Constraints
+  * Stakeholders in Requirement Gathering
+  * Workshop
+* Writing Effective Requirements
+  * Characteristics of Well-Written Requirements (SMART Criteria)
+  * Use Case Development
+  * User Stories and Acceptance Criteria
+  * Workshop
 
 ### 2. High level :: Architecture
 * Software architecture
@@ -48,7 +61,7 @@
     * Monitoring and observability
 * Workshop from use cases
 
-### 1. Low level :: Development in each piece of software/service
+### 3. Low level :: Development in each piece of software/service
 
 * Design pattern of Software
   * What are design patterns ?
