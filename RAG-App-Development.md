@@ -18,8 +18,8 @@
 - Vector Embeddings: Converting text to vectors  
   - Providers: OpenAI, Cohere, HuggingFace
 - Document Chunking & Preprocessing Techniques
-- Vector Stores: FAISS, Pinecone, Weaviate, Qdrant
-- LLM Integrations: OpenAI, Claude, Amazon Bedrock models
+- Vector Stores: FAISS, Pinecone, ChromaDB
+- LLM Integrations: OpenAI, Claude, Ollama
 
 ### 🔹 Module 3: Building Blocks of a RAG App
 - Step-by-step RAG pipeline:
@@ -55,16 +55,16 @@
 
 ### 🔹 Module 6: Scaling & Deployment
 - Using LangChain, LlamaIndex, Ragas for modular RAG
-- Integrating APIs (e.g., Bedrock, LangSmith)
+- Integrating APIs (e.g., LangSmith)
 - Security and privacy considerations
 
 ---
 
 ## 🛠️ Tools & Libraries
 - **Embeddings**: OpenAI, Cohere, HuggingFace
-- **Vector DBs**: FAISS, Pinecone, Weaviate
+- **Vector DBs**: FAISS, ChromaDB, Pinecone
 - **Frameworks**: LangChain, LlamaIndex
-- **Deployment**: Flask, Streamlit, Docker, Bedrock
+- **Deployment**: Flask, Streamlit, Docker
 - **Evaluation**: RAGAS, LLM-judge tools
 
 ---
