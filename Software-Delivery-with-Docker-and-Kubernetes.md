@@ -44,6 +44,8 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
       * Automated Deployment and Continuous Delivery
 ### Day 2
 * Docker
+  * Why container ?
+  * Container principles
   * Manage container with Docker
   * Basic components 
     * Image
@@ -59,5 +61,6 @@ DevOps เป็นแนวคิดที่ประกอบไปด้ว�
     * Pods
     * Service
     * Deployment and ReplicaSet
+    * Ingress and Gateway API
     * HPA (Horizontal Pod Autoscaler)
   * Monitoring and Observability
