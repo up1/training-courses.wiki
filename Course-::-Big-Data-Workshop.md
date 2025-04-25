@@ -40,7 +40,9 @@
   * Workshop
     * Cluster setup with Docker
     * Real-time data stream processing
-
+* Optimization & Monitoring
+  * Performance tuning tips
+  * Metrics, logging, and health checks
 * Building a Complete Pipeline
   * Kafka → Spark/Flink → Output (DB or file)
   * Orchestration and monitoring tips
@@ -50,13 +52,6 @@
 
 ## Outline for 3 days
 
-### Day 1
-*
-*
-
-### Day 2
-*
-*
 
 ### Day 3
 *
