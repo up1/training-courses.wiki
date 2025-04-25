@@ -19,9 +19,24 @@
   * Spark SQL and transformations
   * ETL (Extract Transform, Loader)
 
-### Day 2
-*
-*
+### Day 2 :: Real-time Processing and Messaging
+* Apache Kafka for Messaging
+  * Kafka architecture: Broker, Topic, Producer, Consumer
+  * Kafka cluster
+  * Kafka monitoring
+  * Workshop with Kafka
+    * Streaming logs into Kafka topics
+* Apache Flink for Real-time Processing
+  * Flink vs Spark: Key differences
+  * Event-driven architecture
+  * Flink architecture
+  * Workshop
+    * Real-time data stream processing
+* Building a Complete Pipeline
+  * Kafka → Spark/Flink → Output (DB or file)
+  * Orchestration and monitoring tips
+  * Workshop
+    * Create a working data pipeline
 
 
 ## Outline for 3 days
