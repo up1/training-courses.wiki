@@ -40,6 +40,12 @@
   * Workshop
     * Cluster setup with Docker
     * Real-time data stream processing
+
+
+## Outline for 3 days
+
+
+### Day 3
 * Optimization & Monitoring
   * Performance tuning tips
   * Metrics, logging, and health checks
@@ -48,11 +54,3 @@
   * Orchestration and monitoring tips
   * Workshop
     * Create a working data pipeline
-
-
-## Outline for 3 days
-
-
-### Day 3
-*
-*
