@@ -38,6 +38,7 @@
   * Event-driven architecture
   * Flink architecture
   * Workshop
+    * Cluster setup with Docker
     * Real-time data stream processing
 
 * Building a Complete Pipeline
