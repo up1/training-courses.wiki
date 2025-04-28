@@ -24,5 +24,9 @@
 * Introduction to Event Storming
   * What is Event Storming?
   * Why use Event Storming for designing Services?
-  * Types of Event Storming (Big Picture, Process Level, Design Level)
+  * Types of Event Storming
+    * Big Picture
+    * Process Modeling
+    * Software Design
+    * Retrospective
   * Workshop
