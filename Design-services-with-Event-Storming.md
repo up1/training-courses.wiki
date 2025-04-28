@@ -1,7 +1,6 @@
-# Course :: Design services with Event Storming
+## Course :: Design services with Event Storming
 * Improve understanding of services
 * Team communication and collaboration
-
 * Duration: 2 Days
 * Audience: Developers, Architects, Product Owners, Business Analysts
 
