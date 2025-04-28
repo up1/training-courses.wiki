@@ -2,7 +2,7 @@
 * Improve understanding of services
 * Team communication and collaboration
 * Duration: 2 Days
-* Audience: Developers, Architects, Product Owners, Business Analysts
+* Audience: Developers, Architects, Product Owners, Business Analysts, Developer, Tester/QA
 
 ## Outline
 * Introduction to Software architecture
