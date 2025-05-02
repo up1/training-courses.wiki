@@ -24,6 +24,7 @@
     * Replica
     * Read offset and write offset
   * Producer
+    * Event/message structure
   * Consumer
     * Consumer group
 
