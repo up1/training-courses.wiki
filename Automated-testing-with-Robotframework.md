@@ -1,27 +1,41 @@
+# Course :: Automated testing with Robotframework
+* 2 days
+
+## Software requirements
+* Python 3.12+
+* VSCode
+
 ## Outline
-+ Test design
-+ Test strategies
-+ Good test cases
++ Test design and Test strategies
++ Good testing
   * Fast
   * Isolated
   * Repeatable
   * Self-validate
   * Thorough
+  * Understand
 + Introduction to Robotframework
   * Overview
+  * Architecture of Robotframework
   * Install and config
-  * Create first project
   * Write first test case
+    * Test cases
+    * Keywords
   * Run test
     * Command line
-    * User Interface
-  * Report
-  * Record and playback
-+ Testing types
+  * Reporting
+  * Working with Web application
+    * Selenium Library
+    * Browser Library
+
++ Testing types with Robotframework
   * Web browser testing
   * Screenshot testing (Visual testing)
   * API testing
+
 + Test structure of Robotframework
+  * Keyword-driven development
+  * Reuse with resources
 + Workshop with Web browser testing
   * Selectors and interactions
   * Assertion
