@@ -1,4 +1,4 @@
-## DevOps Workshop (Design-Develop-Deploy)
+## DevOps and CI/CD Workshop (Design-Develop-Deploy)
 
 ### Duration 2 days
 
