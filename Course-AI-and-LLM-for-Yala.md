@@ -31,9 +31,43 @@
   * Develop simple application with Python
     * Text-to-Diagram
     * Text-to-SQL
+    * LLM provider
+      * Commercial => OpenAI, Anthropic, Gemini
+      * Opensource => Ollama
+* Problems and Solution (ปัญหาและวิธีการแก้ไข) ของการพัฒนา LLM application
+  * Cost and performance
+  * Latency and response time
+  * Data out-of-date
+* Caching with LLM application
+  * Input
+  * Output
+  * LLM caching
+* Manage out-of-date knowledge of LLM
+  * Function calling
+  * MCP (Model Context Protocol)
+  * RAG (Retrieval-Augmented Generation)
+* Workshop with Function calling
+  * Function calling คืออะไร ทำงานอย่างไร
+  * Workshop
+* Workshop with MCP (Model Context Protocol)
+  * MCP คืออะไร ทำงานอย่างไร
+  * Workshop
+* Workshop with RAG (Retrieval-Augmented Generation)
+  * RAG คืออะไร ทำงานอย่างไร
+  * ขั้นตอนการทำงานของ RAG
+    * Pre-processing data
+    * Chunking
+    * Embedding
+    * Store in vector database
+    * Search and retrieval process
+    * Re-rank
+    * Prompt engineering
+    * Evaluate output
+    * Guardrails with output
+  * Workshop
 
 
-## Course 2 :: Develop LLM (Large Language Model) application with RAG (Retrieval-Augmented Generation)
+## Course 2 :: Develop LLM (Large Language Model) application with RAG (Retrieval-Augmented Generation) with use cases
 * 2 day
 
 ### วัตถุประสงค์
