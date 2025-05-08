@@ -18,10 +18,22 @@
     * Few-shot
     * Zero-shot
     * Chain-of-Thought (CoT)
-  
+    * Large Language Models are Zero-Shot Reasoners
+    * ReAct
+* การทำงานพื้นฐานของ LLM และ Generative AI
+  * Tokenizer
+  * Vectorization
+  * Embedding
+  * Similarity or semantic search
+  * Vector database (new type of database and data type)
+* Workshop
+  * Prompt engineering
+  * Develop simple application with Python
+    * Text-to-Diagram
+    * Text-to-SQL
 
 
-## Course 2 :: Develop LLM (Large Language Model) application 
+## Course 2 :: Develop LLM (Large Language Model) application with RAG (Retrieval-Augmented Generation)
 * 2 day
 
 ### วัตถุประสงค์
