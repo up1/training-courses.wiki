@@ -112,5 +112,47 @@
 * 2 day
 
 ### วัตถุประสงค์
+* เข้าใจหลักการทำงานของ workflow ที่ทำงานแบบอัตโนมัติของ n8n
+* สามารถสร้าง workflow การทำงานด้วย n8n ได้อย่างมีประสิทธิภาพ
 
 ### Outline
+* การทำงานของ workflow
+* รูปแบบของเครื่องมือในการจัดการ workflow
+  * Coding
+  * Low-code
+  * No-code
+* ทำความรู้จักกับ n8n สำหรับการสร้าง workflow
+  * การติดตั้ง
+    * On-cloud
+    * On-prem (local or server)
+  * ทำความเข้าใจเกี่ยวกับ architecture และ ความสามารถของ n8n
+  * Use case ต่าง ๆ ที่สามารถนำไปประยุกต์ใช้งานได้
+  * ทำความรู้จักกับ n8n components
+    * Node
+    * Data connection
+    * Trigger
+    * Execution
+    * Manage credentials
+* Workshop :: create first-workflow
+  * Trigger nodes (webhook, cron, manual)
+  * Action nodes (HTTP Request, Email, Slack, etc.)
+  * Variables and Expressions
+  * Debugging and Execution Logs
+* Essential Concepts in n8n
+  * Data Piping Between Nodes
+  * Handling Errors and Retries
+  * Working with JSON
+  * Using the IF and Switch Nodes
+* Notification for New Form Submissions
+  * Connect Google Forms
+  * Parse data and notify in a channel
+* Advanced Use Cases and Integrations
+  * Authentication and Credential Management
+    * OAuth2 and API key integration
+    * Environment variables and secrets
+  * Advanced Workflow Design
+    * Looping (SplitInBatches)
+    * Sub-workflows and Reusability
+    * Wait node and long-running processes
+    * Parallel executions
+  * Workshop
