@@ -71,9 +71,42 @@
 * 2 day
 
 ### วัตถุประสงค์
+* เข้าใจหลักการพื้นฐานของ RAG (Retrieval-Augmented Generation)
+* เรียนรู้การสร้าง LLM application ด้วยแนวคิดของ RAG
+* สร้างต้นแบบแอปพลิเคชันเพื่อปรับใช้ในการพัฒนา Application ได้
 
 ### Outline
-
+* Introduction to RAG (Retrieval-Augmented Generation)
+  * RAG คืออะไร ทำงานอย่างไร
+  * ขั้นตอนการทำงานของ RAG
+    * Pre-processing data
+    * Chunking
+    * Embedding
+    * Store in vector database
+    * Search and retrieval process
+    * Re-rank
+    * Prompt engineering
+    * Evaluate output
+    * Guardrails with output
+  * Workshop
+* ทำความเข้าใจเกี่ยวกับ Chunking techniques
+  * ปัญหาของทำ Chunking
+  * Fixed-size
+  * Recursive
+  * Semantic
+  * Agentic
+* การจัดการข้อมูลใน Vector database
+  * การจัดเก็บ
+  * การค้นหา
+  * การแก้ไขปัญหาต่าง ๆ  จากการค้นหา
+    * Visualize or explore data from Vector database
+    * Query expansion
+    * Re-rank
+  * Workshop
+* Develop RAG application ตามแต่ละ use cases
+  * การดึงข้อมูลจาก website
+  * การอ่านข้อมูลจาก RDBMS database
+  * การอ่านข้อมูลจากไฟล์ PDF
 
 ## Course 3 :: Manage workflow with n8n (NodematioN)
 * 2 day
