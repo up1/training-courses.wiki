@@ -107,6 +107,7 @@
   * การดึงข้อมูลจาก website
   * การอ่านข้อมูลจาก RDBMS database
   * การอ่านข้อมูลจากไฟล์ PDF
+  * การอ่านข้อมูลเอกสารด้วย OCR (Optical Character Recognition)
 
 ## Course 3 :: Manage workflow with n8n (NodematioN)
 * 2 day
