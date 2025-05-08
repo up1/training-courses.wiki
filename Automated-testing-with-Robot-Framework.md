@@ -1,4 +1,4 @@
-# Course :: Automated testing with Robotframework
+# Course :: Automated testing with Robot Framework
 * 2 days
 
 ## Software requirements
@@ -14,9 +14,9 @@
   * Self-validate
   * Thorough
   * Understand
-+ Introduction to Robotframework
++ Introduction to Robot Framework
   * Overview
-  * Architecture of Robotframework
+  * Architecture of Robot Framework
   * Install and config
   * Write first test case
     * Test cases
@@ -28,12 +28,12 @@
     * Selenium Library
     * Browser Library
 
-+ Testing types with Robotframework
++ Testing types with Robot Framework
   * Web browser testing
   * Screenshot testing (Visual testing)
   * API testing
 
-+ Test structure of Robotframework
++ Test structure of Robot Framework
   * Keyword-driven development
   * Reuse with resources
 + Workshop with Web browser testing
@@ -44,15 +44,15 @@
   * Waiting and timeout
   * Grouping test cases
   * Readable test cases
-+ Test double with Robotframework
++ Test double with Robot Framework
   * Fixtures to manage test data
   * Mocking server response
 + End-to-End testing
-  * Strategies for writing end-to-end tests with Robotframework
+  * Strategies for writing end-to-end tests with Robot Framework
   * Handling user authentication in tests
   * Environment managements
   * Flaky test
-+ Better practices to use Robotframework
++ Better practices to use Robot Framework
   * Organizing tests and test files
   * Speeding up test runs
   * Avoiding common pitfalls
