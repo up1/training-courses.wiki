@@ -1,6 +1,5 @@
-> Updated with Elasticsearch 6.x
-
 ### Course Description
+* 2 days
 
 Elasticsearch, Logstash และ Kibana (ELK stack)
 เป็นชุดของ software สำหรับจัดการข้อมูลขนาดใหญ่ (Big Data) ดังนี้
