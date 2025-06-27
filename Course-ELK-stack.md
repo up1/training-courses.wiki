@@ -22,6 +22,7 @@
     * Indexing
     * Query with DSL
     * Aggregation  
+    * Workshop with use cases
 * Scalable Elasticsearch
     * Clustering
     * Sharding
@@ -32,7 +33,7 @@
     * Visualization and dashboard
     * DevTool
     * Manage data (Log, Metric and Trace)
-    * Workshop
+    * Workshop with use cases
 
 * Working with Logstash and Beats
   * Structure
@@ -40,5 +41,6 @@
   * Data Ingestion
   * Data Transformation
   * Data Loader
-  * Workshop
+  * Workshop with use cases
 * Design data pipeline with ELK stack
+* Improve and tuning performance of ELK stack
