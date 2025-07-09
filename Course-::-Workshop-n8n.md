@@ -10,6 +10,8 @@
 ## Outline
 * Introduction to n8n to create automation workflow
   * Workflow
+    * Design your workflow (end-to-end)
+    * Why -> What -> How
   * Core concepts of n8n
     * Trigger
     * Node
@@ -25,8 +27,15 @@
   * Branching and logic
   * More
     * HTTP request node
+* Integrate your workflow with AI or LLM provider
+  * Working with AI
+  * Add memory to your workflow
+  * Trigger and integrate to your system
+  * Demo workflow
+    * Summarize data from your documents (PDF, OCR)
+      * RAG (Retrieval Augmented Generation)
 * Optimize your workflow
-  * Error handling to cactch exception and prevent failure
+  * Error handling to catch exception and prevent failure
   * Optimize your workflow
     * Minimize number of node
     * Reduce size of data processing steps
