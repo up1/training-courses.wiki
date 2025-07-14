@@ -72,6 +72,8 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * End-to-End testing
     * Workshop
       * Go and Gin framework
+        * Design REST API
+        * Documentation of API with [Swagger or OpenAPI](https://swagger.io/)
       * Event-base with Watermill and RabbitMQ
         * Design Events
         * Documentation of Event with [AsyncAPI](https://www.asyncapi.com/en)
