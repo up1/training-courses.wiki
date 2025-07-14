@@ -18,24 +18,33 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
 
 ### กลุ่มเป้าหมาย
 * Software Developer/Programmer
+* Software Tester/QA
 * Software Analyst
 * Software Architect
 * Operation/Infrastructure
 
+### Software requirements
+* [Docker desktop](https://www.docker.com/products/docker-desktop/)
+* [VS Code](https://code.visualstudio.com/)
+* [Go](https://go.dev/)
+* [NodeJS](https://nodejs.org/en)
+* [Postman](https://www.postman.com/downloads/)
 
 ### Duration
 * 2 Days
 
 ### Course Outlines
 
-* **การออกแบบ**
+* **Foundation of Software Architecture**
     * วิวัฒนาการของสถาปัตยกรรมของ software
       * Monolith
       * Tier/Layer
       * Service-Oriented Architecture (SOA)
       * Microservices
-      * Function-as-a-Service (FaaS)
+      * Event-Driven Architecture (EDA)
     * เหตุผลว่าทำไมจึงต้องการ Microservice
+      * No silver bullet
+      * All about trade-offs
     * ความรู้พื้นฐานของ Microservice
       * ประโยชน์ของการออกแบบด้วยแนวคิด Microservice
       * คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice
@@ -46,22 +55,12 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Synchronous (Request-Response Model)
       * Asynchronous (Observer/Event)
     * Microservices patterns
-
-* Domain-Driven Design(DDD) for Microservices
-  * Boundary context
-  * Context map
-  * Strategic phase
-    * Workshop with Event storming 
-    * Types of relationships
-      * Open Host
-      * Published language
-      * Anti-Corruption Layer (ACL)
-      * Separate way
-  * Tactical phase
-    * Entity and Value Object
-    * Aggregation
-    * Domain service
-    * Domain event
+      * Decomposition
+      * Data
+      * Communication
+      * Testing
+      * Observability
+        * Metric, Trace, Log and Exception tracking
 
 * **การพัฒนาและทดสอบระบบ**
     * แนวทางในการพัฒนาด้วยแนวคิด Microservices
@@ -71,3 +70,37 @@ Microservices ช่วยแก้ไขปัญหาและมีประ
       * Component testing
       * Contract testing
       * End-to-End testing
+    * Workshop
+      * Go and Gin framework
+      * Event-base with Watermill and RabbitMQ
+        * Design Events
+        * Documentation of Event with [AsyncAPI](https://www.asyncapi.com/en)
+
+* **Workshop Design workshop by use case !!**
+  * Design services
+    * Decomposition services ?
+    * Communication between services ?
+    * Data modeling in each service ?
+    * Caching strategies
+  * How to develop ?
+    * Project structure
+  * How to test ?
+    * Test strategies
+    * Testable application
+
+* **ระบบ Monitoring และ Observability ของ service**
+  * Application metric
+    * Tools => Opentelemetry, Prometheus and Grafana
+  * Distributed tracing
+    * Tools => Opentelemetry, Jaeger and Tempo
+  * Log aggregation
+    * Tools => Opentelemetry, Loki
+  * Exception tracking
+  * Workshop with Observability
+    * Go
+    * Opentelemetry
+    * Prometheus
+    * Jaeger
+    * Loki
+    * Grafana
+
