@@ -65,6 +65,6 @@
 * Manual testing
   * Techniques for effective manual test execution
   * Test case traceability matrix (TTM)
-  * Reporting and logging defects using bug tracking tools (defect managment)
+  * Reporting and logging defects using bug tracking tools (defect management)
 * Workshop การออกแบบ test case และ test data ให้ครบคลุม requirement (ทำงานเป็นกลุ่ม)
  
