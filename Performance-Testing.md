@@ -35,4 +35,6 @@
 * Workshop
   * Design and execute with tools
     * [Apache JMeter](https://jmeter.apache.org/)
-    * K6
+    * [K6](https://k6.io/)
+  * Distributed testing
+  * Report and monitoring system
