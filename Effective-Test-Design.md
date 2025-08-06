@@ -46,6 +46,13 @@
   * Testing process/ pipeline
 
 ## Day 2 :: การทดสอบอย่างมีประสิทธิภาพ
+* What is good test case ?
+  * well-defined
+  * specific set of instructions and expected outcomes (requirements)
+  * clear and concise
+  * repeatable
+  * understand
+  * executed by anyone on the testing team
 * Design effective test cases
   * Boundary Value Analysis
   * Equivalence Partitioning
@@ -58,6 +65,6 @@
 * Manual testing
   * Techniques for effective manual test execution
   * Test case traceability matrix (TTM)
-  * Reporting and logging defects using bug tracking tools
+  * Reporting and logging defects using bug tracking tools (defect managment)
 * Workshop การออกแบบ test case และ test data ให้ครบคลุม requirement (ทำงานเป็นกลุ่ม)
  
