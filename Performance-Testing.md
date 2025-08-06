@@ -38,3 +38,5 @@
     * [K6](https://k6.io/)
   * Distributed testing
   * Report and monitoring system
+  * Find problems and bottlneck
+  * Tuning system
