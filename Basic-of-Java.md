@@ -1,4 +1,4 @@
-# Day 1 พื้นฐานภาษา Java
+# Topic 1 พื้นฐานภาษา Java
 * ติดตั้งและ configuration เครื่องมือต่าง ๆ
     * JDK (Java Development Kit)
     * IDE
@@ -38,7 +38,7 @@
         * Mock
         * Fake
 
-# Day 2 การพัฒนาระบบงานด้วย Spring Boot
+# Topic 2 การพัฒนาระบบงานด้วย Spring Boot
 * ความรู้พื้นฐานเกี่ยวกับ Spring Framework
     * Spring Framework
     * Spring MVC
@@ -53,7 +53,7 @@
     * Spring Data JPA (Hibernate)
     * Workshop
 
-# Day 3 การพัฒนาระบบงานด้วย Spring Boot
+# Topic 3 การพัฒนาระบบงานด้วย Spring Boot
 * การทดสอบระบบงานแบบอัตโนมัติ
     * Unit testing
     * Spring Unit testing
