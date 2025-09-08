@@ -19,7 +19,7 @@
   * Partition and sharding
   * Analyze and tuning SQL and NoSQL database
 
-## Frontend development
+## Frontend development with web application
 * Design web application with JavaScript framework !!
   * Design component
 * OWASP Top 10 Web
