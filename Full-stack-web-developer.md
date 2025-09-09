@@ -4,12 +4,19 @@
 ## Software design and architecture
 * Software architecture
   * N-tiers
+  * Shared services
   * Microservices
+  * Function-as-a-Service
 * Communication between services and tiers
   * Synchronous
   * Asynchronous
+    * Messaging
+    * Event-based architecture
 * Working API gateway and Load balance
 * Database design
+  * Database per service
+    * Query data patterns
+    * Consistency patterns
   * Normalization vs Denormalization
   * Design for write and read
     * Pre-join
