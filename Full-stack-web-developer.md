@@ -25,6 +25,7 @@
   * House keeping data
   * Partition and sharding
   * Analyze and tuning SQL and NoSQL database
+  * Caching data strategies
 
 ## Frontend development with web application
 * Design web application with JavaScript framework !!
