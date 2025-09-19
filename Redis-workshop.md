@@ -55,7 +55,7 @@
   - Working with Prometheus and Grafana
   - Alert system
 
-* Troubleshooting & Diagnostics
+* **Troubleshooting & Diagnostics**
   * Detecting slow queries and memory issues
   * Analyzing client connections
   * Common errors and log analysis
