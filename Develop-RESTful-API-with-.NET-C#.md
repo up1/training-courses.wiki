@@ -13,62 +13,43 @@ $dotnet --version
 
 ### Course Outline
 
-* Introduction to Test-Driven Development
-    * What is TDD ?
-    * Test-Driven Development Cycle
-    * Why TDD ?
+* Create project with .NET
+  * Create solution and project
+    * Working with dotnet cli
+      * Web API
+      * Testing with xunit
+    * Basic project structure
+    * Download dependency with nuget
+* Essential features of C# to develop REST API
+    * Data types
+    * Asynchronous Programming (async/await)
+    * Null Safety
+    * Data Handling and Serialization/Deserialization
+      * JSON
+      * Object-Relational Mapping (ORM) with Dapper
+    * Error Handling and Logging
+    * Dependency Injection (DI)
 
-* Workshop :: Demonstrating TDD and exercise with pairing programming style
-    * Introduce problem of exercise
-    * Workshop with pairing programming style
-    * Summary result from workshop
-
-* Introduction to xUnit (Unit testing for Java)
-    * Structure of good unit test (GUT)
-      * AAA (Arrange, Act, Assert)
-    * xUnit life cycle
-    * xUnit in practice
-    * Data-Driven Test with xUnit
-    * Working with dependencies
-      * External APIs
-      * Database
-
-* TDD in real world :: Good design for testability
-    * Introduction to SOLID design principle
-    * Single Responsibility Principle
-    * Open/Closed Principle
-    * Interface Segregation Principle
-    * Dependency Inversion Principle
-
-* Workshop :: Exercise with SOLID design principle
-    * Introduce problem of exercise
-    * Design application
-    * Workshop with pairing programming style
-    * Summary result from workshop
-
-* TDD in real world :: Test Double
-    * Introduction to Test Double
-    * Fake
-    * Stub
-    * Mock
-    * Demonstrating Test Double
-
-* Workshop :: Exercise with Test Double => Fake, Stub, Mock
-    * Introduce problem of exercise
-    * Design application
-    * Workshop with pairing programming style
-    * Summary result from workshop
-
-* Mock framework
-    * Introduction to Mock framework => MOQ
-    * Demonstrating how to use MOQ
-    * Workshop
-
-* Test Principles
-    * Test Principles
-    * Testing anti-patterns
-        * Singleton
-        * Slow test
-        * One big test
-        * Completely mocked
-        * Create the world
+* Develop REST API with .NET C#
+    * Create project with Web API
+    * Basic project structure
+      * Controller
+      * Service/Business
+      * Repository
+    * RESTful Design
+      * Resource-Oriented Design
+      * HTTP Methods
+      * HTTP Status Codes
+      * Input Validation
+    * Properties of REST API
+      * API documentation with Swagger
+      * API Testing
+        * xunit
+        * postman and newman
+      * Observability service
+        * Logging with NLog
+        * Metric with prometheus
+        * Tracing with OpenTelemetry and Jaeger
+    * Working with Database
+       * ORM with Dapper
+       * Working with SQLite
