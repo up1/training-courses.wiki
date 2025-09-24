@@ -4,6 +4,7 @@
 * [VS Code](https://code.visualstudio.com/)
 * [.NET in Visual Studio Code](https://code.visualstudio.com/docs/languages/dotnet)
 * [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* [Postman](https://www.postman.com/downloads/)
 
 ### Check .NET SDK in command line
 ```
