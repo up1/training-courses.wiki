@@ -1,5 +1,10 @@
 **จำนวน 1-2 วัน**
 
+### Software Requirements
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+* [Redis Insight](https://redis.io/insight/)
+* [VS Code](https://code.visualstudio.com/)
+
 ### Course outline
 
 * **Introduction**
@@ -13,6 +18,8 @@
     * Learning Redis commands
       * Manage data
       * Monitoring
+    * Manage Redis with Redis Insight
+      * User interface tools 
 
 * **Data types of Redis**
     * String
