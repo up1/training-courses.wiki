@@ -34,10 +34,12 @@
   * Demo workflow
     * Summarize data from your documents (PDF, OCR)
       * RAG (Retrieval Augmented Generation)
+    * Integrate with External API
+      * LINE Messaging
 * Optimize your workflow
   * Error handling to catch exception and prevent failure
   * Optimize your workflow
-    * Minimize number of node
+    * Minimize number of nodes
     * Reduce size of data processing steps
   * Use template
   * Documentation ans sharingyour workflow
@@ -45,6 +47,7 @@
   * Create simple workflow
   * By your use cases
   * Testing your workflow
+  * Production checklists
 
 
 
