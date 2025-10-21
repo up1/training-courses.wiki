@@ -32,6 +32,8 @@
 * Advanced Techniques & Custom Workflows
   * Advanced patterns for complex tasks
   * Test-Driven Development with AI (Pair-programming)
+  * Working with Agent and SubAgent
+  * Working with Test Agent
 * Documentation & Knowledge Management
 * Introduction to AI Model APIs
 * Workshop with project (Full stack development with AI)
