@@ -37,6 +37,13 @@
     * logging
     * connections
   * Upgrading and migrating PostgreSQL installations
+  * Essential configuration and tuning
+    * Max connection
+    * Shared buffers
+    * Max memory
+    * Effective cache size
+    * Checkpoint timeout
+    * WAL buffers
 
 ### Security Management
   * User roles, groups, and privileges
@@ -48,6 +55,7 @@
   * Physical backups using pg_basebackup
   * Incremental backups and WAL archiving
   * Point-in-Time Recovery (PITR) and restoration procedures
+
 ### Monitoring and Maintenance
   * Understanding the autovacuum process
   * Routine maintenance and log analysis
@@ -57,6 +65,34 @@
     * Working with Prometheus and Grafana
 
 ## 2. PostgreSQL Replication and High Availability
+* 2 days
 
+### PostgreSQL Replication
+* Overview of PostgreSQL Replication
+* High Availability in PostgreSQL
+* Streaming Replication
+  * Sync or Async
+  * Cascaded Replication
+  * Transaction Log Archiving 
+  * Base Backups
+  * Setup Streaming
+  * Monitoring Streaming
+  * Handling Conflicts
+* Managing Clusters Using repmgr
+* Running Queries on Database in Hot Standby
+* Synchronous Replication
+* File based Log Shipping
+* Trigger-based Logical Replication with Slony & Londiste
+* Connection Pooling
+* Upgrading PostgreSQL
+* Sharding and Scaling PostgreSQL
 
-## 3. Pgpool-II for PostgreSQL High Availability
+### High Availability Setup using pgpool-II
+* Architecture of pgpool-II
+* Connection Pooling and HA setup using pgpool-II
+* Installation
+* Configuration
+* Pool Setup
+* HA Setup
+* Monitoring
+* Performance testing and tuning
