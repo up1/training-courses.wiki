@@ -13,7 +13,14 @@
     * tablespaces
   * PostgreSQL toolset and system catalogues
     * Command-line tools
+      * psql
+      * pg_dump
+      * pg_restore
+      * pg_upgrade
+      * vacuumdb / analyze
+      * pgbench
     * User Interface tools
+      * PgAdmin
 
 ### Installation and Configuration
   * Installing PostgreSQL
