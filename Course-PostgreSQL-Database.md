@@ -14,6 +14,7 @@
   * PostgreSQL toolset and system catalogues
     * Command-line tools
       * psql
+      * pg_database
       * pg_dump
       * pg_restore
       * pg_upgrade
@@ -51,6 +52,9 @@
   * Understanding the autovacuum process
   * Routine maintenance and log analysis
   * Using PgBadger for performance and error tracking
+  * Monitoring system
+    * Slow query monitoring
+    * Working with Prometheus and Grafana
 
 ## 2. PostgreSQL Replication and High Availability
 
