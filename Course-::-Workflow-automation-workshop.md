@@ -9,7 +9,7 @@
 ## Software requirements
 * [Python 3.13+](https://www.python.org/downloads/)
 * [VS Code](https://code.visualstudio.com/)
-* Google Account และ Gemini API Key
+* Google Account และ Gemini API Key ผ่าน [Google AI Studio](https://aistudio.google.com/)
 
 ## Outline
 * ทำการออกแบบ workflow ในแต่ละส่วนงาน
