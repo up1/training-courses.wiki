@@ -2,7 +2,7 @@
 * 2 days
 
 ## Goals
-* ทำการออกแบบและสร้าง automation workflow
+* ทำการออกแบบและสร้างต้นแบบ automation workflow ในแต่ละ use case
   * Strategy team สำหรับให้คำแนะนำในการลงทุน แบบรายวันและรายสัปดาห์
   * Mutual Fund Publication หรือ กองทุนรวม
 
