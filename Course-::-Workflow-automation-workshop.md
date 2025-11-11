@@ -32,7 +32,8 @@
   * ทำการเชื่อมต่อกับระบบอื่น ๆ เช่น 
     * LINE Chat ผ่าน Messaging API
   * สร้างระบบ Chatbot เพื่อถามตอบคำถามต่าง ๆ ตามชุดคำถามและคำตอบที่ทำการจัดเตรียมไว้
-    * LINE Chat ผ่าน Messaging API
+    * ทำงานร่วมกับ Generative AI สำหรับการถามตอบ
+    * เชื่อมต่อผ่าน LINE Chat ผ่าน Messaging API
 * Workshop :: สร้าง Workflow automation ในแต่ละ use case
   * Strategy team สำหรับให้คำแนะนำในการลงทุน แบบรายวันและรายสัปดาห์
   * Mutual Fund Publication หรือ กองทุนรวม
