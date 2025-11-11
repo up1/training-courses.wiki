@@ -6,6 +6,11 @@
   * Strategy team สำหรับให้คำแนะนำในการลงทุน แบบรายวันและรายสัปดาห์
   * Mutual Fund Publication หรือ กองทุนรวม
 
+## Software requirements
+* [Python 3.13+](https://www.python.org/downloads/)
+* [VS Code](https://code.visualstudio.com/)
+* Google Account และ Gemini API Key
+
 ## Outline
 * ทำการออกแบบ workflow ในแต่ละส่วนงาน
   * Input
@@ -23,6 +28,7 @@
     * Iterate and refine
     * Use delimiters
     * Avoid jargon words
+  * Workshop การเขียน prompt และ การเชื่อมต่อกับ Google Gemini chat และ API เพื่อสร้างระบบการทำงานอย่างง่าย
 * Workshop :: สร้าง workflow สำหรับ use case ต่าง ๆ
   * ทำการการอ่านข้อมูลจากไฟล์ในรูปแบบต่าง ๆ เช่น Microsoft word, PDF และ Audio เป็นต้น
   * ทำการสรุปข้อมูลในรูปแบบที่ต้องการ เช่น
