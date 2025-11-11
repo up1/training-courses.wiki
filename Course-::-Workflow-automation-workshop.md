@@ -23,7 +23,7 @@
     * Iterate and refine
     * Use delimiters
     * Avoid jargon words
-* Workshop สำหรับ use case ต่าง ๆ
+* Workshop :: สร้าง workflow สำหรับ use case ต่าง ๆ
   * ทำการการอ่านข้อมูลจากไฟล์ในรูปแบบต่าง ๆ เช่น Microsoft word, PDF
   * ทำการสรุปข้อมูลในรูปแบบที่ต้องการ เช่น
     * ข้อความสำหรับส่งทาง LINE chat
@@ -32,3 +32,6 @@
   * ทำการเชื่อมต่อกับระบบอื่น ๆ เช่น 
     * LINE Chat ผ่าน Messaging API
   * สร้างระบบ Chatbot เพื่อถามตอบคำถามต่าง ๆ ตามชุดคำถามและคำตอบที่ทำการจัดเตรียมไว้
+* Workshop :: สร้าง Workflow automation ในแต่ละ use case
+  * Strategy team สำหรับให้คำแนะนำในการลงทุน แบบรายวันและรายสัปดาห์
+  * Mutual Fund Publication หรือ กองทุนรวม
