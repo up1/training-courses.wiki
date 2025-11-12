@@ -47,7 +47,8 @@
       * Claude Code
       * Cursor IDE
     * Breakthrough Method for Agile Ai Driven Development (BMAD) 
-    * Spec-kit
+    * GitHub Spec-kit
+    * Optionals => Kiro, Trae
   * Workshop
     * Create specification
     * Use AI to generate task, code and test cases from specs
