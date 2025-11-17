@@ -38,10 +38,20 @@
     * API
     * Database
   * Deployment strategies of project
+* Workshop
 
 
 ## 2. Coding Standard and Review and Quality Assurance
-
+* Review coding standard 
+  * Choose standard
+  * Config project to run lint tools
+* Effective code review process
+  * Build and testing in developer's machine
+  * Working with git strategies
+  * Create Pull Request (PR)
+    * Automated check in each PR
+    * Manual review by human
+* Workshop
 
 ## 3. Version Control System (VCS)
 
