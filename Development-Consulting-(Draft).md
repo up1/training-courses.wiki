@@ -1,5 +1,10 @@
 # Development Consulting
 
+## Software
+* VS Code
+* Git
+* Docker
+
 ## 1. Software Development Lifecycle (SDLC)
 * Development
   * Coding standard and checklist
@@ -10,6 +15,11 @@
     * OWASP security practices
       * Top 10 Web Application Security Risks
       * Top 10 API Security Risks
+      * Basic with OWASP 
+        * Review code
+        * Scan code
+        * FindBugs
+        * Dependencies check or Dependencies tracking
   * Development process
     * Design
     * Develop
@@ -26,7 +36,6 @@
   * Testing types and strategies
     * End-to-end (E2E) testing
     * Integration testing
-    * End-to-end (E2E) testing
     * Service component testing
     * Contract testing
     * Unit testing
@@ -40,8 +49,7 @@
   * Deployment strategies of project
 * Workshop
 
-
-## 2. Coding Standard and Review and Quality Assurance
+## 2. Coding Standard and Review 
 * Review coding standard 
   * Choose standard
   * Config project to run lint tools
@@ -53,9 +61,22 @@
     * Manual review by human
 * Workshop
 
-## 3. Version Control System (VCS)
-
-
+## 3. Workshop with Automated Testing
+* Manual testing and Automated testing
+* Design your test cases
+* Develop and Testing
+  * Web
+    * Playwright
+  * API
+    * Postman
+  * Database
+* Testing workshop (Web and API)
+  * End-to-end (E2E) testing
+  * Integration testing
+  * Service component testing
+  * Contract testing
+  * Unit testing
+* Workshop
 
 ## 4. Continuous Integration and Continuous Deployment (CI/CD)
 * Practices of CI/CD
