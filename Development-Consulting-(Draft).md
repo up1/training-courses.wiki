@@ -11,8 +11,17 @@
       * Top 10 Web Application Security Risks
       * Top 10 API Security Risks
   * Development process
+    * Design
+    * Develop
+    * Testing
+    * Refactoring code or improve your code
   * Working with Git branching strategy
   * Code review process and Pull Request (PR) guidelines
+  * Tools
+    * Lint tools and formatting tools
+    * SonarQube to analyze source code (Web and API)
+    * Scan secret keys in project
+    * Git hooks
 * Testing
   * Testing types and strategies
     * End-to-end (E2E) testing
@@ -24,7 +33,12 @@
   * Manual testing and Automated testing
   * Testing in CI/CD pipeline
 * Deployment
-  
+  * Overview high level architecture
+    * Web
+    * API
+    * Database
+  * Deployment strategies of project
+
 
 ## 2. Coding Standard and Review and Quality Assurance
 
