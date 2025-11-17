@@ -47,5 +47,17 @@
 
 
 
-
 ## 4. Continuous Integration and Continuous Deployment (CI/CD)
+* Design your pipeline from high level architecture of system
+  * Architecture
+    * Web
+    * API
+    * Database
+  * Pipeline
+    * Build
+    * Test (functional and non-functional)
+    * Deploy
+* Create your pipeline with tools
+  * CI/CD tools
+    * Jenkins (Self-host)
+    * GitHub Action (Cloud-based)
