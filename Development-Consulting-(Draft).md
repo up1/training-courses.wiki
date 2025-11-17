@@ -48,6 +48,12 @@
 
 
 ## 4. Continuous Integration and Continuous Deployment (CI/CD)
+* Practices of CI/CD
+  * Automate everything
+  * Frequent commits
+  * Build artifacts once
+  * Automate testing
+  * Optimize pipeline stages
 * Design your pipeline from high level architecture of system
   * Architecture
     * Web
