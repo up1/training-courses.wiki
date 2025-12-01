@@ -8,14 +8,10 @@
 * [Ollama](https://ollama.com/)
 
 ## Outline
-* Introduction to Vector Search
+* Introduction to Vector search
   * Vector data types
   * Distance algorithm (similarity search)
   * Embedding model (convert text to machine-readable code)
-
-* Working with Hybrid search
-  * Keyword search or Full-text search
-  * Vector search or Semantic search
 
 * Introduction to Vector Database
   * Install Qdrant with Docker
@@ -26,10 +22,15 @@
       * vector/semantic
       * hybrid
 
+* Working with Hybrid search
+  * Keyword search or Full-text search
+  * Vector search or Semantic search
+
 * Local LLM with Ollama
   * Introduction to Ollama
   * Install and configuration Ollama with Docker
   * Install embedding model
+    * bge-m3
   * Workshop with Ollama
     * Create embedding data (vector) from text via REST API
 
