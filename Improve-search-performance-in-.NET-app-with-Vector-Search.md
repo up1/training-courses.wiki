@@ -17,6 +17,7 @@
     * Cosign distance
   * Embedding data (convert text to machine-readable code)
     * Multilingual embedding
+    * Embedding models
 
 * Introduction to Vector Database
   * Install Qdrant with Docker
