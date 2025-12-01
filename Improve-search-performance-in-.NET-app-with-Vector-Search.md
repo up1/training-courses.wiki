@@ -3,15 +3,20 @@
 
 ## Software requirements
 * .NET 8
-* VS Code
+* [VS Code](https://code.visualstudio.com/)
 * Docker
-* [Ollama](https://ollama.com/)
+  * [Ollama](https://ollama.com/)
+  * [Qdrant](https://qdrant.tech/documentation/quickstart/)
+  * [PostgreSQL](https://www.postgresql.org/)
 
 ## Outline
 * Introduction to Vector search
   * Vector data types
   * Distance algorithm (similarity search)
-  * Embedding model (convert text to machine-readable code)
+    * Euclidean distance
+    * Cosign distance
+  * Embedding data (convert text to machine-readable code)
+    * Multilingual embedding
 
 * Introduction to Vector Database
   * Install Qdrant with Docker
