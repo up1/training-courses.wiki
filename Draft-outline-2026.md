@@ -96,6 +96,9 @@ $dotnet --version
 - Python 3.13
 - VS Code
 - Jupyter Notebook or Google Colab
+- Vector database 
+  - quadrant 
+- Ollama local
 
 ### Outline
 * Day 1: Introduction to Semantic Search and Vector Databases
