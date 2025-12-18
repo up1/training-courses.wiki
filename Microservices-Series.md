@@ -1,4 +1,4 @@
-# KBTG Course 2024 :: Microservices Series
+# Microservices Series
 
 ## 1. Microservices 101 (Evolution of Software Architecture)
 * Lecture
