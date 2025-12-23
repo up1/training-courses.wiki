@@ -1,7 +1,8 @@
 # Microservices Series
 
-## 1. Microservices 101 (Evolution of Software Architecture)
+## Day 1 ::  Microservices 101 (Evolution of Software Architecture) and Design workshop
 * Lecture
+* Design workshop
 
 ### กลุ่มเป้าหมาย
 * Software Developer/Programmer
@@ -47,7 +48,7 @@
     * Domain service
     * Domain event
 
-## 2. Microservices Testing in practice
+## Day 2 :: Develop and Testing workshop
 * Lecture and workshop
 
 ### กลุ่มเป้าหมาย
@@ -58,6 +59,18 @@
 * QA/Tester
 
 ### Outline
+
+* **Develop (Develop and Testing)**
+    * การติดตั้งและ setup เครื่องมือในการพัฒนา
+    * Development concern for Microservices (แนวทางในการพัฒนาด้วยแนวคิด Microservices)
+    * Testing Microservices Strategy (แนวทางการทดสอบระบบงาน)
+      * Unit testing
+      * Integration testing
+      * Component testing
+      * Contract testing
+      * End-to-End testing
+    * Workshop :: Develop your service
+
 * Microservices Testing
 * Why wee need testing ?
 * Manual vs Automated Testing ?
@@ -74,7 +87,7 @@
   * Automated testing in CI/CD pipeline
 
 
-## 3. Microservices Develop and Deploy
+## Day 3 :: Microservices Deploy and Pipeline 
 * Lecture and workshop
 
 ### กลุ่มเป้าหมาย
@@ -83,16 +96,6 @@
 * Operation/Infrastructure
 
 ### Outline
-* **Develop (Develop and Testing)**
-    * การติดตั้งและ setup เครื่องมือในการพัฒนา
-    * Development concern for Microservices (แนวทางในการพัฒนาด้วยแนวคิด Microservices)
-    * Testing Microservices Strategy (แนวทางการทดสอบระบบงาน)
-      * Unit testing
-      * Integration testing
-      * Component testing
-      * Contract testing
-      * End-to-End testing
-    * Workshop :: Develop your service
 
 * **Deploy**
     * Continuous Integration and Continuous Delivery
@@ -117,31 +120,3 @@
       * Scale containers with Docker
     * Workshop :: Deploy your service
 
-## 4. Microservices Design patterns
-* Lecture and workshop
-
-### กลุ่มเป้าหมาย
-* Software Developer/Programmer
-* Software Analyst
-* Software Architect
-* Operation/Infrastructure
-
-### Outline
-* Microservices design patterns
-  * Good patterns
-  * Anti-patterns
-* Microservices design patterns
-  * Application
-  * Infrastructure
-  * Application and Infrastructure
-* Application patterns
-  * Decomposition services
-  * Data patterns (database, query, data consistency)
-  * Testing patterns
-* Application and Infrastructure
-  * Communication patterns and integration patterns
-  * Observability patterns
-  * Resilience patterns
-  * Working with external systems
-* Infrastructure
-  * Deployment patterns
