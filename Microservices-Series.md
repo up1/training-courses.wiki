@@ -19,6 +19,7 @@
       * Microservices
       * Function-as-a-Service (FaaS)
     * Why, What Microservices ?
+    * When to use/not use Microservices ?
     * ความรู้พื้นฐานของ Microservice
       * ประโยชน์ของการออกแบบด้วยแนวคิด Microservice
       * คุณสมบัติหลักของการออกแบบระบบงานด้วยแนวคิด Microservice
