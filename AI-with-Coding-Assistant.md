@@ -21,10 +21,15 @@
   * AI-Assisted Code Generation
   * Debugging with Your AI Assistant
   * AI-Driven Refactoring & Optimization
+  * Model-Driven Development (MDD)
+    * Design-first
+    * Flow chart, sequence, ER diagram
+  * Working with MCP (Model Context Protocol)
+    * User Interface => Figma MCP
+    * UI Testing => Playwright MCP
 * Workshop
   * IDEs integration
-    * Github copilot chat
-    * Cursor
+    * Github copilot chat in VSCode
   * CLI tools
     * Claude code
 
