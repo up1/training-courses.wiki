@@ -69,3 +69,8 @@
     - WAL buffers
   - Enable logging and slow query
   - Monitoring database
+- Workshop with use cases
+  - Create data into database
+  - Query with complex data
+  - Explain query
+  - Tuning query and database
