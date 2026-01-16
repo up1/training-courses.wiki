@@ -26,6 +26,7 @@
 ## Course Outline
 
 ### Day 1
+- Database Management System
 - ทำความเข้าใจเกี่ยวกับ Data model ของการจัดการข้อมูล
 	- Relational
 	- NoSQL
@@ -45,6 +46,12 @@
 			- One-to-many
 			- Many-to-many
 		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
+        - ชุดคำสั่งพื้นฐานของการดึงข้อมูล
+          - SELECT and Sub--query
+          - Filtering with Conditions (WHERE)
+          - Aggregate Functions (Count, Sum, Average) with Summarizing Data (GROUP BY)
+          - Joins with relationships (JOINS)
+          - Data Manipulation and Transformation (CASE)
 	- Normalization vs Denormalization
 	- Design for read and Design for write
 
