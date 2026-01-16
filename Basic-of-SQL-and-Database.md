@@ -58,7 +58,7 @@
 	- การออกแบบ และ ใช้งาน Database
 	- การใช้งาน Index ประเภทต่าง ๆ
 
-- Implementation PostgreSQL server
+- Workshop with PostgreSQL database
   - Install
   - Essential configuration and tuning
     - Max connection
