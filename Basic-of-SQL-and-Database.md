@@ -38,8 +38,9 @@
 		- Search
                 - Vector
 - หลักการในการออกแบบ Relational Database Model
-	- ชุดคำสั่งของ SQL
-		- การสร้าง table, constraint
+	- ชุดคำสั่งพื้นฐานของ SQL
+		- การสร้าง table, constraint (Nullable, Not null, Unique)
+                - Data types ต่าง ๆ เช่น NULL value, 
 		- การใช้งาน CRUD(Create, READ, Update, Delete) operation
 		- การจัดการความสัมพันธ์ระหว่าง table
 			- One-to-one
@@ -47,11 +48,12 @@
 			- Many-to-many
 		- การใช้งาน Index สำหรับการปรับปรุงประสิทธิภาพของการดึงข้อมูล
         - ชุดคำสั่งพื้นฐานของการดึงข้อมูล
-          - SELECT and Sub--query
+          - SELECT and Sub-query
           - Filtering with Conditions (WHERE)
           - Aggregate Functions (Count, Sum, Average) with Summarizing Data (GROUP BY)
           - Joins with relationships (JOINS)
           - Data Manipulation and Transformation (CASE)
+          - Summarize data
 	- Normalization vs Denormalization
 	- Design for read and Design for write
 
