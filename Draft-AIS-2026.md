@@ -88,7 +88,44 @@
 * Workshop
 
 ## 3. DevSecOps
+* 1 day
 
+### Outline
+* Secure in Software Development Life Cycle (SDLC)
+* Introduction to DevSecOps
+  * People
+  * Process
+  * Technology and Tools
+* DevSecOps Principles
+  * Culture
+  * Automation
+  * Measurement
+  * Sharing
+* DevSecOps tools
+  * Software Component Analysis(SCA)
+  * Static Analysis(SAST)
+  * Dynamic Analysis(DAST)
+  * Infrastructure as Code and its security
+  * Compliance as code
+  * Vulnerability Management
+* Workshop
 
 
 ## 4. DevSecOps & CI/CD Pipeline Security
+* 2 days
+
+### Outline
+* Introduction to DevSecOps
+  * Shift-Left Security mindset
+* Secure Pipelines & Policy-as-Code
+  * Design your pipeline with security
+    * Scan code
+    * Scan secret
+    * Scan image
+    * Dependency check and Software Bill of Material(SBOM) 
+    * SAST(Static Application Security Testing)
+    * DAST(Dynamic Application Security Testing)
+    * IAST(Interactive Application Security Testing)
+  * Workshop
+* Workshop to build pipeline
+  * Write your pipeline as code with Jenkins
