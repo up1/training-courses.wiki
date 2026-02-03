@@ -19,6 +19,17 @@
   * Registry Security
     * Implementing Private Registries with Role-Based Access
     * Image signing and integrity verification using Cosign/Sigstore
+  * Workshop
+
+**Module 2**
+* Kubernetes Security
+  * Identity & Access (RBAC)
+    * The Principle of Least Privilege in K8s clusters
+  * Network Policies
+    * Implementing Micro-segmentation
+  * Secrets Management
+    * HashiCorp Vault and AWS Secrets Manager
+  * Workshop
 
 
 ## 2. API Security
