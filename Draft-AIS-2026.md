@@ -52,7 +52,40 @@
   * Continuous Verification and Monitoring
 
 ## 2. API Security
+* 2 days
 
+### Outline
+
+* Introduction Secure Coding with API Security
+  * Secure Coding Practice Guidelines
+  * Best practices for design API with more secure
+* OWASP Top 10
+    * Web Application Security
+    * API Security
+* OWASP Top 10 API Security (2023)
+    * Broken Object Level Authorization
+    * Broken Authentication
+    * Broken Object Property Level Authorization
+    * Unrestricted Resource Consumption
+    * Broken Function Level Authorization
+    * Unrestricted Access to Sensitive Business Flows
+    * Server Side Request Forgery
+    * Improper Inventory Management
+    * Unsafe Consumption of APIs
+* Secure Checklist
+    * Input and Output Validation
+    * Output Encoding
+    * Authentication And Password Management
+    * Secure Handling Of Credentials
+    * Session Management
+    * Access Control
+    * Cryptographic Practices
+    * Error Handling And Logging
+    * Data Protection
+    * Communication Security
+    * File Management
+    * Memory Management
+* Workshop
 
 ## 3. DevSecOps
 
