@@ -31,6 +31,25 @@
     * HashiCorp Vault and AWS Secrets Manager
   * Workshop
 
+**Module 3**
+* Supply Chain Security – Securing the Pipeline
+  * Shift Left Security
+  * Integrating SAST (Static Analysis)
+  * Integrating DAST (Dynamic Analysis)
+* Software Bill of Materials (SBOM)
+  * Generating and auditing SBOMs to track third-party dependencies
+  * Tools
+    * OWASP Dependency check
+    * Dependency track
+* Workshop
+
+**Module 4**
+* Zero Trust for Cloud-Native
+  * Identity-Based Security
+  * Service Mesh Integration
+    * Mutual TLS (mTLS) for encrypted inter-service communication
+    * Fine-grained traffic authorization using Istio or Linkerd
+  * Continuous Verification and Monitoring
 
 ## 2. API Security
 
