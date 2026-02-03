@@ -129,3 +129,9 @@
   * Workshop
 * Workshop to build pipeline
   * Write your pipeline as code with Jenkins
+* Policy-as-Code (PaC)
+  * Using tools like Open Policy Agent (OPA) or checkov to enforce security rules
+* Compliance with OWASP Top 10
+  * Web
+  * API
+* Workshop
