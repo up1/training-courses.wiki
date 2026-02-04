@@ -88,7 +88,7 @@
 * Workshop
 
 ## 3. DevSecOps
-* 1 day
+* 2 days
 
 ### Outline
 * Secure in Software Development Life Cycle (SDLC)
@@ -103,12 +103,31 @@
   * Sharing
 * DevSecOps tools
   * Software Component Analysis(SCA)
-  * Static Analysis(SAST)
-  * Dynamic Analysis(DAST)
+  * Static Application Security Testing(SAST)
+  * Dynamic Application Security Testing(SAST)
   * Infrastructure as Code and its security
   * Compliance as code
   * Vulnerability Management
-* Workshop
+* DevSecOps Mindset & Secure Design
+  * Moving from "Gatekeeper" security to "Guardrail" security
+  * Threat Modeling from OWASP Top 10 (Web and API)
+    * Identifying risks before writing code
+  * Workshop
+* Secure Coding & Local Analysis
+  * Authentication & Authorization
+  * Static Application Security Testing(SAST)
+  * Secret Management
+  * Workshop
+* Shielding the Pipeline & Runtime Defense
+  * Software Component Analysis(SCA)
+  * Container Security
+  * Dynamic Application Security Testing(SAST)
+  * Workshop
+* Infrastructure & Monitoring
+  * API Gateway Security (Rate limiting, WAF (Web Application Firewall) integration, and IP whitelisting)
+  * Logging, Monitoring & Auditing
+  * Continuous Compliance & Reporting
+  * Workshop
 
 
 ## 4. DevSecOps & CI/CD Pipeline Security
