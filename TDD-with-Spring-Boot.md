@@ -19,7 +19,7 @@
 * Automation tester/QA (required programming skill)
 
 ### Software Requirements
-* JDK 1.8+
+* JDK 21+
 * IntelliJ IDE Community Edition (CE)
 
 ### Course Outline
@@ -68,7 +68,7 @@
         * Contexts
         * Beans and Scopes
     * Spring Projects and Modules
-* ความรู้พื้นฐานเกี่ยวกับ Spring Boot 2.x
+* ความรู้พื้นฐานเกี่ยวกับ Spring Boot 4
     * การทำงานของ Spring Boot
     * รูปแบบการ deploy ของ Spring Boot
     * การพัฒนา RESTful API ด้วย Spring Boot
@@ -108,3 +108,4 @@
     * การพัฒนาส่วนการดึงข้อมูลผ่าน RESTful API ด้วย REST Template และ Feign
     * การทดสอบ service ในรูปแบบต่าง ๆ
         * Contract/Consumer Testing
+        * Service Component Testing
