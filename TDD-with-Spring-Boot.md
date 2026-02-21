@@ -53,7 +53,7 @@
 * การออกแบบที่ดีด้วย SOLID design principle
     * Single Responsibility Principle
     * Open/Closed Principle
-    * Interface Seggregation Principle
+    * Interface Segregation Principle
     * Dependency Inversion Principle
 * Test Double
     * Dummy
@@ -74,6 +74,9 @@
     * การพัฒนา RESTful API ด้วย Spring Boot
     * โครงสร้างที่ดีของระบบงาน (Better project structure of project)
     * การจัดการ dependency ต่าง ๆ ของ Spring Boot
+    * Well-project structure and design patterns
+      * Separation of Concern (SoC)
+      * Testable structure
     * Layers ของระบบงาน
         * Controller layer
         * Service layer
