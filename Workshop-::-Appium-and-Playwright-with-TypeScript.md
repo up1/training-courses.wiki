@@ -8,6 +8,7 @@
     * Web app
   * Working with Appium server and Appium inspector
     * Config drivers
+    * Workshop with appium
   * Write test case with TypeScript
     * Basic of TypeScript and tools
     * Run test and refactor 
