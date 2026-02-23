@@ -44,6 +44,20 @@ Focus: Mastering query execution and performance tuning.
 ## Day 3: Replication and High Availability
 * Focus: Ensuring data durability and mastering the Skills of Replication
 
+* Replica Set Concepts
+  * Primary vs. Secondary nodes
+  * The Oplog (Operations Log) architecture
+* Election Dynamics
+  * How heartbeats and elections work
+  * Configuring Priorities, Votes, and Hidden members
+* Read/Write Concerns
+  * Optimizing for consistency vs. availability ($w: 1$, $w: "majority"$)
+  * Read Preferences (Primary, Secondary, Nearest)
+* Deployment and Maintenance
+  * Adding/Removing members
+  * Performing zero-downtime maintenance (Rolling Upgrades)
+* Workshop 
+  * Deploying a 3-node Replica Set and simulating a Primary node failure.
 
 ## Day 4: Sharding, Backup, and Monitoring
 * Focus: Scaling horizontally and operational excellence
