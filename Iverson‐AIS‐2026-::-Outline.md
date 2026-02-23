@@ -7,7 +7,7 @@
 * [Manage Containers with Docker](Manage-Containers-with-Docker)
 * [Implement Apache Kafka on Kubernetes](Implement-Apache-Kafka-on-Kubernetes)
 * [PostgreSQL Database Administrator](PostgreSQL-Database-Administrator)
-* PostgreSQL for Developer
+* [PostgreSQL for Developer](PostgreSQL-for-Developer)
 * [PostgreSQL Database Performance Tuning](PostgreSQL-Database-Performance-Tuning)
 * MongoDB (Implement NoSQL Database with MongoDB)
 * MongoDB for Administrator
