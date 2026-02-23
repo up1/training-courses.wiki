@@ -40,3 +40,10 @@ Focus: Mastering query execution and performance tuning.
   * Identifying and removing redundant indexes
 * Workshop 
   * Building a compound index to optimize a slow-running complex query
+
+## Day 3: Replication and High Availability
+* Focus: Ensuring data durability and mastering the Skills of Replication
+
+
+## Day 4: Sharding, Backup, and Monitoring
+* Focus: Scaling horizontally and operational excellence
