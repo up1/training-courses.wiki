@@ -10,6 +10,6 @@
 * [PostgreSQL for Developer](PostgreSQL-for-Developer)
 * [PostgreSQL Database Performance Tuning](PostgreSQL-Database-Performance-Tuning)
 * [MongoDB (Implement NoSQL Database with MongoDB)](MongoDB)
-* MongoDB for Administrator
+* [MongoDB for Administrator](MongoDB-for-Administrator)
 * [Automation DevOps CI/CD with GitHub, GitHub Actions, K8s](DevOps,-CI-CD-and-Monitoring-Observability-Workshop)
 * [DevSecOps Securing CI/CD Pipeline](DevSecOps-Securing-CICD-Pipeline)
