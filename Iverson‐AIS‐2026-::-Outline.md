@@ -1,0 +1,15 @@
+# Iverson-AIS-2026
+
+* Prompt engineering for technical and developer
+* Python for developer
+* Machine Learning for Developer by using python 
+* AI-assisted Test Automation,MLOps for Developers
+* Manage Containers with Docker
+* Implement Apache KAFKA on Kubernetes
+* PostgreSQL Database Administrator 
+* PostgreSQL for Developer
+* PostgreSQL Database Performance Tuning
+* MongoDB (Implement NoSQL Database with MongoDB)
+* MongoDB for Administrator
+* Automation DevOps CI/CD with GitHub, GitHub Actions, K8s
+* DevSecOps Securing CI/CD Pipeline
