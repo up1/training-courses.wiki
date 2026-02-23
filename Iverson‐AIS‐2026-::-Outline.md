@@ -1,6 +1,6 @@
 # Iverson-AIS-2026
 
-* Prompt engineering for technical and developer
+* [Prompt engineering for technical and developer](Prompt-engineering-for-technical-and-developer)
 * [Python for developer](Python-for-developer)
 * [Machine Learning for Developer by using python](Machine-Learning-for-Developer-by-python)
 * [AI-assisted Test Automation,MLOps for Developers](AI-assisted-Test-Automation)
