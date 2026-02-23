@@ -61,3 +61,20 @@ Focus: Mastering query execution and performance tuning.
 
 ## Day 4: Sharding, Backup, and Monitoring
 * Focus: Scaling horizontally and operational excellence
+
+* Sharding (Horizontal Scaling)
+  * Components: Mongos (Router), Config Servers, and Shards
+  * Choosing a Shard Key: Ranged vs. Hashed vs. Refined
+  * Chunk splitting and the Balancer
+* Backup and Recovery Strategies
+  * Logical backups: mongodump and mongorestore
+  * Physical backups: Filesystem snapshots
+  * Point-in-Time Recovery (PITR
+* Monitoring and Operational Strategies
+  * Key metrics: Resident memory, Opcounts, Queues, and Page Faults
+  * Using mongostat and mongotop
+* Security Best Practices
+  * Role-Based Access Control (RBAC)
+  * Encryption at Rest and in Transit (TLS/SSL)
+* Workshop 
+  * Setting up a sharded cluster and verifying data distribution across shards
