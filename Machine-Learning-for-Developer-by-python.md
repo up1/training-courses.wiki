@@ -11,7 +11,8 @@
   * The ML Workflow: Data Collection → Preprocessing → Training → Evaluation → Deployment
   * Terminology: Features vs. Labels, Supervised vs. Unsupervised, Loss Functions
 * The Python ML Stack
-  * Using Pandas for data manipulation and NumPy for vectorization
+  * Using `Pandas` for data manipulation and `NumPy` for vectorization
+  * Use `sklearn` with Machine Learning
 * Data Engineering
   * Handling missing values and outliers
   * Feature Scaling (Standardization vs. Normalization)
