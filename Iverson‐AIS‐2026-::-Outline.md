@@ -2,7 +2,7 @@
 
 * Prompt engineering for technical and developer
 * [Python for developer](Python-for-developer)
-* Machine Learning for Developer by using python 
+* [Machine Learning for Developer by using python](Machine-Learning-for-Developer-by-python)
 * AI-assisted Test Automation,MLOps for Developers
 * [Manage Containers with Docker](Manage-Containers-with-Docker)
 * [Implement Apache Kafka on Kubernetes](Implement-Apache-Kafka-on-Kubernetes)
