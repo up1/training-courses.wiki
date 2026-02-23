@@ -1,7 +1,7 @@
 # Iverson-AIS-2026
 
 * Prompt engineering for technical and developer
-* Python for developer
+* [Python for developer](Python-for-developer)
 * Machine Learning for Developer by using python 
 * AI-assisted Test Automation,MLOps for Developers
 * Manage Containers with Docker
