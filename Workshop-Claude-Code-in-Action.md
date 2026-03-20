@@ -24,6 +24,8 @@
   * Working with CLAUDE.md and AGENTS.md
   * Working with Hooks, plugins and Agent skills
   * Plan mode and Act mode (Plan before coding)
+  * Claude worktree
+  * Claude sub-agent
   * Best practices
 
 * Claude code for Software Development
