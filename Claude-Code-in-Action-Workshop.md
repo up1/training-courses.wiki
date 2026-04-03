@@ -1,4 +1,4 @@
-# Course :: Workshop Claude Code in Action
+# Course :: Claude Code in Action Workshop
 
 
 ## Outline
