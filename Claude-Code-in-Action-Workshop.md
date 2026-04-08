@@ -61,3 +61,17 @@
     * Plan before Act
     * Work breakdown, start small and specific
     * Reference-Driven development
+* Working with Claude Cowork
+  * Environment Setup
+    * Install [Claude Desktop application](https://support.claude.com/en/articles/10065433-installing-claude-desktop)
+    * Required minimum with [Claude Pro price plan](https://claude.com/pricing)
+    * Working folders for Cowork
+    * Setup contexts (about-me, voice and style, working rules)
+  * Workflow execution with Cowork
+    * Define outcome
+    * Config permission and planning
+    * Autonomous operations
+    * Working with connectors to connect to external systems
+    * Scheduler tasks and computer uses
+  * Workshop with use cases
+  
