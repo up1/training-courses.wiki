@@ -41,19 +41,26 @@
     * Manage context (good vs bad)
 * Example use cases workshop
   * Web and Mobile application
-    * Design to code
-    * Code to design
+    * Design to code and Code to design
+    * Tools for design
+      * Figma
+      * Pencil
+      * Google Stitch
   * REST API for backend
-  * Database
+    * API spec
+    * Validation rules
+    * Business flow
+    * Database design
   * Testing strategies
     * Unit testing
     * API testing
     * UI testing
+
 * Spec-Driven Development (SDD)
   * Build software directly from precise functional and technical specs
   * What is Spec-Driven Development (SDD)
   * Using structured formats: Gherkin, YAML, or Markdown specs
-    * Work break down
+    * Work break-down
     * Write spec
     * Testing with AI-Agent
     * Validate by human (Human in the Loop)
