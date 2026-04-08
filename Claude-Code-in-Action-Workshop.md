@@ -1,6 +1,17 @@
 # Course :: Claude Code in Action Workshop
 
 
+# Software requirements
+* [NodeJS](https://nodejs.org/en)
+* [Python](https://www.python.org/)
+* Install [Claude code](https://code.claude.com/docs/en/overview)
+* Register with [Claude Pro price plan](https://claude.com/pricing)
+  * Claude code
+  * Claude Cowork
+* [VS Code](https://code.visualstudio.com/)
+* [Git](https://git-scm.com/)
+
+
 ## Outline
 
 * Introduction to Claude Code & Setup
