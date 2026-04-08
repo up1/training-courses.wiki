@@ -16,10 +16,11 @@
 ## Software requirements
 * VSCode and GitHub copilot chat
 * Git
+* Python 
+* NodeJS
 
 ## Outline
 
-### Day 1: AI-Agent for coding, Prompt Engineering, Context-Engineering and Spec-Driven Development(SDD)
 * Introduction to AI-Agent for Coding
   * Structure of AI-Agent for Coding
     * Instructions and Rules
@@ -44,10 +45,18 @@
     * Code to design
   * REST API for backend
   * Database
+  * Testing strategies
+    * Unit testing
+    * API testing
+    * UI testing
 * Spec-Driven Development (SDD)
   * Build software directly from precise functional and technical specs
-  * What is Specification-Driven Development (SDD)
+  * What is Spec-Driven Development (SDD)
   * Using structured formats: Gherkin, YAML, or Markdown specs
+    * Work break down
+    * Write spec
+    * Testing with AI-Agent
+    * Validate by human (Human in the Loop)
   * List of methods and tools
     * IDE instructions and rules
       * GitHub Copilot chat in VS Code
