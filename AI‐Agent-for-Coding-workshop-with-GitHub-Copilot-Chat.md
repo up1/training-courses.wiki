@@ -22,7 +22,7 @@
 ## Outline
 
 * Introduction to AI-Agent for Coding
-  * Structure of AI-Agent for Coding
+  * Components of AI-Agent for Coding
     * Instructions and Rules
     * Prompts and commands
     * Agent Skills
@@ -30,15 +30,17 @@
     * AI-Agent Memory
     * Tools for coding
     * MCP (Model Context Protocol)
-* Prompt Engineering and Context Engineering
+* Prompt Engineering, Context Engineering and Harness Engineering
   * Learn to communicate effectively with AI for programming tasks
   * Structure of a good prompt (context, intent, constraints, output format)
-  * Context Engineering ?
+  * Context Engineering
+  * Harness Engineering
   * Practical workshop
     * Generate boilerplate code from prompt
     * Refine prompts to improve accuracy and performance
     * Debugging via prompt iteration
     * Manage context (good vs bad)
+
 * Example use cases workshop
   * Web and Mobile application
     * Design to code and Code to design
@@ -75,6 +77,7 @@
       * Working with diagrams (ER-diagram, Swagger, Mermaid format diagram)
     * Use AI to generate task, code and test cases from specs
     * Refine specs and re-generate until acceptance criteria are met
+
 * Workshop with mini-project
   * Build, test, and document a simple AI-generated from scratch using
     * Prompt engineering
