@@ -37,17 +37,18 @@
   * Plan mode and Act mode (Plan before coding)
   * Claude worktree
   * Claude sub-agent
-  * Best practices
+  * Write your specification and requirements
+    * Spec-Driven Development (SDD) ot structure prompt
+    * Modeling-Driven Development (MDD)
 
 * Claude code for Software Development
   * Initial project
   * Code Navigation and analyze project
   * Plan before coding
   * Feature Implementations (Spec-driven development)
-    * Frontend development
-    * Backend development
-    * Database
-  * Refactoring & Debugging
+    * Frontend development (UX/UI)
+    * Backend development (REST API, Business flow, Database design)
+  * Refactoring and Review code
   * Testing
 
 * Cost & Token Management
@@ -62,6 +63,14 @@
     * Plan before Act
     * Work breakdown, start small and specific
     * Reference-Driven development
+
+* Improve performances and manage token
+  * Monitoring token
+  * Enable LSP (Language Servier Protocol)
+  * Use caveman 
+  * Use RKT (Rust Killer Token)
+  * Use code-review-graph
+  * LLM Wiki (personal knowledge management)
 
 
   
