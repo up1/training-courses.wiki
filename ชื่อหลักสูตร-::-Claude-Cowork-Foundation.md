@@ -20,18 +20,23 @@
 เปลี่ยนจาก "ผู้พิมพ์สั่ง" เป็น "ผู้ตรวจงาน (Reviewer & Steerer)" อย่างเหมาะสมและมีประสิทธิภาพ
 ```
 
-## วัตถุประสงค์
+## วัตถุประสงค์ 
 * เพื่อให้ผู้เรียนเข้าใจความแตกต่างระหว่าง Claude Chat ทั่วไปกับระบบทำงานอัตโนมัติของ Claude Cowork
 * เพื่อให้ผู้เรียนสามารถตั้งค่า เชื่อมต่อโฟลเดอร์ทำงาน (Working Folder) และสั่งการให้ Claude ทำงานกับไฟล์ในเครื่องได้อย่างปลอดภัย
 * เพื่อให้ผู้เรียนสามารถสร้าง "Skills" และใช้งาน "Plugins" ร่วมกับโปรแกรมจัดการไฟล์เอกสาร (Word, Excel, PowerPoint) และเบราว์เซอร์ เพื่อเปลี่ยนงานที่ทำซ้ำๆ (Manual Tasks) ให้เป็นระบบอัตโนมัติได้ (Automated tasks)
 
 ## หลักสูตรนี้เหมาะสำหรับ:
+* ผู้บริหาร, นักการตลาด, ฝ่ายขาย, HR, และธุรการ 
+* ผู้ที่ต้องการยกระดับทักษะการใช้ AI จากระดับแชทถาม-ตอบ ไปสู่ระดับการให้ AI ทำงานแทน (Autonomous AI Task)
 
-## ความรู้พื้นฐาน:
+## ความรู้พื้นฐาน
+* สามารถใช้งานคอมพิวเตอร์พื้นฐาน (การย้ายไฟล์, จัดการโฟลเดอร์) ได้
 
 ## ประโยชน์ที่คาดว่าจะได้รับ
+* ลดเวลาทำงานซ้ำ ๆ ลงไป เช่น สามารถส่งต่องานประเภทจัดระเบียบไฟล์, การสรุปข้อมูลจากหลายแหล่ง (Research Synthesis) หรือการทำรายงาน
+* ทำงานอย่างปลอดภัยและควบคุมได้ (Human-in-the-loop) เช่น ผู้เรียนจะสามารถตรวจสอบแผนการทำงาน (Task Plan) ของ AI และอนุมัติ (Approve) ก่อนที่ AI จะดำเนินการจริงได้อย่างมั่นใจ
 
-# Software requirements
+## Software requirements
 * [NodeJS](https://nodejs.org/en)
 * [Python](https://www.python.org/)
 * Install [Claude code](https://code.claude.com/docs/en/overview)
@@ -43,19 +48,30 @@
 
 ## เนื้อหาการอบรม
 
-* Introduction to Claude Cowork
-
-* Working with Claude Cowork
-  * Environment Setup
-    * Install [Claude Desktop application](https://support.claude.com/en/articles/10065433-installing-claude-desktop)
-    * Required minimum with [Claude Pro price plan](https://claude.com/pricing)
-    * Working folders for Cowork
-    * Setup contexts (about-me, voice and style, working rules)
-  * Workflow execution with Cowork
-    * Define outcome
-    * Config permission and planning
-    * Autonomous operations
-    * Working with connectors to connect to external systems
-    * Scheduler tasks and computer uses
-  * Workshop with use cases
+* วันที 1: ทำความรู้จักและเริ่มงานแรกกับ Claude Cowork
+  * Claude Chat vs. Claude Cowork แตกต่างกันอย่างไร ?
+  * การติดตั้ง และ ปรับแต่งค่า
+    * การดาวน์โหลดและการตั้งค่า Claude Desktop App
+    * ทำความเข้าใจระบบความปลอดภัย (Isolated VM) และวิธีการเชื่อมต่อโฟลเดอร์บนเครื่อง (Connected Folders)
+    * การตั้งค่า Mode Selector: "Ask before acting" (ถามก่อนทำ) เพื่อความปลอดภัยในการใช้งาน
+  * ทำการสร้าง task แบบ end-to-end ด้วย Claude Cowork
+    * วิธีการป้อนโจทย์เพื่อให้ Claude วางแผนงาน (Task Loop)
+    * การอ่านและทำความเข้าใจ "แผนงาน" ที่ Claude เสนอก่อนอนุมัติ
+    * เทคนิคการแนะนำระหว่างทาง (Steering mid-run) เมื่อ Claude Cowrok ทำงานไม่ตรงตามความต้องการ
+  * Workshop: File and Document Management Workflows
+    * จัดระเบียบโฟลเดอร์
+    * การรวมรวมและสกัดข้อมูล (Data Extraction) จากไฟล์เอกสารประเภทต่างๆ (PDF, รูปใบเสร็จ, สรุปการประชุม)วันที่
+* วันที่ 2 : การทำงานร่วมกับระบบ และ เครื่องมือต่าง ๆ
+  * การทำงานร่วมกับโปรแกรมจัดการไฟล์เอกสาร (Word, Excel, PowerPoint)
+    * การสร้าง Project เพื่อเก็บบริบท (Context), ไฟล์ และคำสั่งเฉพาะของงานนั้นๆ
+    * การสร้าง CLAUDE.md เพื่อกำหนดแนวทางการทำงานที่เสถียร
+    * การใช้งาน Claude สำหรับ Excel (การสร้างสูตร VLOOKUP, ทำ Pivot Table, และสร้างแผนภูมิอัตโนมัติ)
+    * การใช้งาน Claude สำหรับ Word & PowerPoint
+  * การทำงานร่วมกับโปรแกรม web browser (Google Chrome)
+    * การเปิดใช้งาน Claude in Chrome เพื่อสืบค้นและทำวิจัยแบบหลายแท็บพร้อมกัน (Multi-tab analysis)
+    * การทำความเข้าใจฟีเจอร์ Computer Use
+  * Skills, Scheduled Tasks & Security
+    * การสร้าง "Custom Skills" เพื่อบันทึกคำสั่งที่ต้องทำบ่อยๆ
+    * วิธีตั้งเวลางานล่วงหน้า (Scheduled Tasks) สำหรับงานที่ต้องทำทุกวันหรือทุกสัปดาห์
+    * ข้อควรระวังในการใช้งาน Skills และ Scheduler tasks
   
