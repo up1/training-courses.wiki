@@ -1,6 +1,12 @@
 # Prompt engineering for technical and developer
 * 1 day
 
+## Objectives
+1. Understand the core principles and mechanics of Generative AI
+2. Learn how to design effective prompts to generate text, images, presentations, and more
+3. Discover best practices for selecting the right AI tools for business applications
+4. Identify the limitations of AI tools and how to use them responsibly in your work
+
 ## Outline
 * History of AI
   * AI
