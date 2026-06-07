@@ -1,5 +1,5 @@
 # Course :: Improve architecture and performance of system
-
+* 1-2 วัน
 
 ## List of problems
 * Scaling and high Concurrency user
