@@ -25,8 +25,7 @@
   * Application Load Balancer (ALB)
   * Auto Scaling Group (ASG)
 * การจัดการ scale ของระบบงาน (Scale-up and Scale out)
-* การจัดการ caching ต่าง ๆ
-* การจัดการ rate limit ต่าง ๆ
+* การจัดการ data caching ต่าง ๆ
 * Java Performance Tuning สำหรับ High Concurrency
   * Config webserver
   * Java 21 ด้วย Virtual Thread เพื่อแก้ไขปัญหา Thread Starvation และลดการใช้งาน memory
@@ -45,6 +44,9 @@
 * Software Architecture
   * How to breakdown service
   * Resilient pattern
+    * Rate limit
+    * Retry and timeout
+    * Back pressure
   * Data Integrity
   * Double-Spending Prevention with Idempotency 
   * Working with Messaging (RabbitMQ or Apache Kafka)
