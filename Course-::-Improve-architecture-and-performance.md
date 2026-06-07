@@ -1,0 +1,50 @@
+# Course :: Improve architecture and performance of system
+
+
+## List of problems
+* Scaling and high Concurrency user
+* Manage data consistency
+
+## Technologies
+* AWS
+* Java and Spring Boot
+* PostgreSQL database
+
+## Goals
+* เน้นการแก้ปัญหาที่เกิดขึ้นจริง (Problem-Based Learning) ผ่าน Architecture ที่รองรับการ Scale และการจัดการ Data Consistency
+
+## Outline
+* เรื่องของปัญหาจาก Concurrency และ Traffic Spikes
+  * วิเคราะห์ปัญหาว่าทำไมระบบจึงเกิดปัญหา เมื่อมีผู้ใช้งานสู่งขึ้น
+    * Flow ของ API
+    * Database
+    * Memory leak
+    * Connection Pool Exhaustion
+    * Thread Starvation
+* การจัดการ traffic บน AWS
+  * Application Load Balancer (ALB)
+  * Auto Scaling Group (ASG)
+* การจัดการ scale ของระบบงาน (Scale-up and Scale out)
+* การจัดการ caching ต่าง ๆ
+* การจัดการ rate limit ต่าง ๆ
+* Java Performance Tuning สำหรับ High Concurrency
+  * Config webserver
+  * Java 21 ด้วย Virtual Thread เพื่อแก้ไขปัญหา Thread Starvation และลดการใช้งาน memory
+* Workshop :: ทำการ load test เพื่อดูพฤติกรรมการทำงานและปัญหาต่าง ๆ
+* Eliminating PostgreSQL Bottlenecks และ Timeouts
+  * Database Connection Pooling
+  * การใช้งาน PgBouncer หรือ AWS RDS Proxy สำหรับจัดการ connection pooling
+  * PostgreSQL Performance Tuning และ Monitoring
+    * EXPLAIN ANALYZE คำสั่ง SQL ต่าง ๆ เพื่อหาปัญหา และ แก้ไข
+    * Index Optimization
+    * การจัดการ Table Bloat ที่เกิดจาก MVCC เมื่อมีการ Update ถี่ๆ
+  * Database Scaling Strategies ใน AWS
+    * Caching data
+    * แยก Read/Write Traffic ด้วย Amazon RDS Read Replicas
+* Workshop :: Tuning HikariCP ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
+* Software Architecture
+  * How to breakdown service
+  * Resilient pattern
+  * Data Integrity
+  * Double-Spending Prevention with Idempotency 
+  * Working with Messaging (RabbitMQ or Apache Kafka)
