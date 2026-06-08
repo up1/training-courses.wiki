@@ -2,6 +2,13 @@
 
 
 ## List of tools
+* Chat-based
+  * ChatGPT
+  * Claude AI
+  * Gemini
+* VS Code + Github Copilot Chat
+  * Agent
+  * Agent Skills
 
 ## Outline
 
