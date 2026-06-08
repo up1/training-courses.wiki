@@ -24,6 +24,10 @@
     * Human-in-the-loop
     * Human-on-the-loop
     * Human-out-the-loop
+  * Work break down
+    * Features lists
+    * Flow or story ในแต่ละ feature
+    * Task ในแต่ละ Flow or story
   * Workshop
     * Use Case Canvas for AI Product Discovery
 * Data Readiness and Solution Sketching
@@ -68,4 +72,24 @@
   * Workshop
     * Feature Lists และ User Stories with Acceptance Criteria
 
-### Day 3
+### Day 3 : Testing, Evaluation, Ethics and Security
+เน้นการทดสอบ จริยธรรม และสร้างเอกสาร PRD 
+
+* AI Product Testing, Validation & Metrics, Ethics และ Security
+  * การวัดผล AI (Accuracy, Precision, Recall vs Business Metrics)
+  * การจัดการเรื่อง Bias, Fairness, และ AI Ethics ด้วย Guardrails
+  * Workshop
+    * Functional testing
+    * Non-functional testing
+* Develop PRD (Product Requirement Document)
+  * Structure or template of PRD by feature
+    * Summary & Objectives
+    * User Stories & Acceptance Criteria
+    * UI/UX & Functional Requirements
+    * Non-Functional & Security Requirements
+    * Error Matrix (Edge Cases)
+    * Analytics & Event Tracking
+  * Create PRD with Human and AI tools
+    * Requirement -> Specification -> PRD -> Plan
+  * Workshop
+    * AI Product Requirement Document (PRD)
