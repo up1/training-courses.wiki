@@ -31,13 +31,13 @@
   * Java 21 ด้วย Virtual Thread เพื่อแก้ไขปัญหา Thread Starvation และลดการใช้งาน memory
 * Workshop :: ทำการ load test เพื่อดูพฤติกรรมการทำงานและปัญหาต่าง ๆ
 * Eliminating PostgreSQL Bottlenecks และ Timeouts
-  * Database Connection Pooling
+  * Database connection pooling
   * การใช้งาน PgBouncer หรือ AWS RDS Proxy สำหรับจัดการ connection pooling
-  * PostgreSQL Performance Tuning และ Monitoring
+  * PostgreSQL performance tuning และ monitoring
     * EXPLAIN ANALYZE คำสั่ง SQL ต่าง ๆ เพื่อหาปัญหา และ แก้ไข
     * Index Optimization
     * การจัดการ Table Bloat ที่เกิดจาก MVCC เมื่อมีการ Update ถี่ๆ
-  * Database Scaling Strategies ใน AWS
+  * Database scaling strategies ใน AWS
     * Caching data
     * แยก Read/Write Traffic ด้วย Amazon RDS Read Replicas
 * Workshop :: Tuning HikariCP ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
