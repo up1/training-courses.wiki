@@ -43,7 +43,7 @@
     * Worker Processes
     * Checkpoint
     * Autovacuum and Analyze
-* Workshop :: Tuning HikariCP ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
+* Workshop :: Tuning connection pooling ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
 * Software Architecture
   * How to breakdown service
   * Resilient pattern
