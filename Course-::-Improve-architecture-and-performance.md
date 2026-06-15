@@ -1,5 +1,5 @@
 # Course :: Improve architecture and performance of system
-* 1-2 วัน
+* 3 วัน
 
 ## List of problems
 * Scaling and high Concurrency user
@@ -26,10 +26,8 @@
   * Auto Scaling Group (ASG)
 * การจัดการ scale ของระบบงาน (Scale-up and Scale out)
 * การจัดการ data caching ต่าง ๆ
-* Java Performance Tuning สำหรับ High Concurrency
-  * Config webserver
-  * Java 21 ด้วย Virtual Thread เพื่อแก้ไขปัญหา Thread Starvation และลดการใช้งาน memory
 * Workshop :: ทำการ load test เพื่อดูพฤติกรรมการทำงานและปัญหาต่าง ๆ
+* NodeJS :: Performance Tuning สำหรับ High Concurrency
 * Eliminating PostgreSQL Bottlenecks และ Timeouts
   * Database connection pooling
   * การใช้งาน PgBouncer หรือ AWS RDS Proxy สำหรับจัดการ connection pooling
@@ -40,6 +38,11 @@
   * Database scaling strategies ใน AWS
     * Caching data
     * แยก Read/Write Traffic ด้วย Amazon RDS Read Replicas
+  * Topics to tuning PostgreSQL
+    * Connection and Memory management
+    * Worker Processes
+    * Checkpoint
+    * Autovacuum and Analyze
 * Workshop :: Tuning HikariCP ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
 * Software Architecture
   * How to breakdown service
