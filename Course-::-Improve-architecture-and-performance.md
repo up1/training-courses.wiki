@@ -14,6 +14,8 @@
 * เน้นการแก้ปัญหาที่เกิดขึ้นจริง (Problem-Based Learning) ผ่าน Architecture ที่รองรับการ Scale และการจัดการ Data Consistency
 
 ## Outline
+
+### Day 1
 * เรื่องของปัญหาจาก Concurrency และ Traffic Spikes
   * วิเคราะห์ปัญหาว่าทำไมระบบจึงเกิดปัญหา เมื่อมีผู้ใช้งานสู่งขึ้น
     * Flow ของ API
@@ -28,6 +30,8 @@
 * การจัดการ data caching ต่าง ๆ
 * Workshop :: ทำการ load test เพื่อดูพฤติกรรมการทำงานและปัญหาต่าง ๆ
 * NodeJS :: Performance Tuning สำหรับ High Concurrency
+
+### Day 2
 * Eliminating PostgreSQL Bottlenecks และ Timeouts
   * Database connection pooling
   * การใช้งาน PgBouncer หรือ AWS RDS Proxy สำหรับจัดการ connection pooling
@@ -44,6 +48,9 @@
     * Checkpoint
     * Autovacuum and Analyze
 * Workshop :: Tuning connection pooling ร่วมกับ AWS RDS Proxy และการแก้ปัญหา Slow Query/Lock Contention ใน Postgres
+
+### Day 3
+
 * Software Architecture
   * How to breakdown service
   * Resilient pattern
