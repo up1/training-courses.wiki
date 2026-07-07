@@ -80,9 +80,12 @@ From Reports → Predictions → Decision Automation
 * Microsoft Fabric
 * Azure ML 
 * Copilot Studio
+* Python 3.12+
+* n8n
 
 ### Outline
 Module 1: Modern Data + AI Architecture
+* Analytics Maturity Model
 * Introduction to Enterprise Architecture with AI Agent
   * Modern Data and AI Agent Architecture
   * Design AI Agent Architecture
@@ -99,4 +102,45 @@ Module 2 : Data Products + KPI Design
   * Wrong KPI
   * Poor data quality
 * Data Product Thinking
+* KPI Framework
+  * North Star Metric
+  * Operational KPI
+  * Strategic KPI
+Module 3 : Agentic AI
+* Introduction to AI Agent Architecture
+  * Prompt -> Context engineering
+  * Memory
+  * Function Calling
+  * Model Context Protocol (MCP)
+  * Knowledge management
+* Working with Azure AI and Copilot Studio
+  * Develop AI Agents that assist business users and automate knowledge work
+    * Finance Assistant
+    * Customer Service Assistant
+Module 5: Python + n8n for AI Automation
+* Python for Data Engineering
+* Data Processing with pandas
+* Working with n8s to create workflow automation
+  * Install and configuration
+  * Design and develop your workflow with AI Agent
+* Workshop to Create automation workflow
+  * CSV → Data Cleaning → AI Summary
+  * Invoice Processing
+  * Customer Feedback Analysis
+  * AI-powered Email Automation
 
+Module 6: Azure ML & Microsoft Fabric Data Science
+* Develop predictive models to support business decision-making
+* Machine Learning Lifecycle
+* Feature Engineering
+* Data Preparation
+* AutoML
+* Model Training
+* Model Evaluation
+* Model Registry
+* Workshop with use cases to develop predictive solutions
+  * Sales Demand Forecasting
+  * Predictive Maintenance
+  * Customer Churn Prediction
+  * Inventory Optimization
+  
