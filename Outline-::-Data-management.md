@@ -1,4 +1,4 @@
-## 1. Integration (Data Platform ฟืก Automation)
+## 1. Integration (Data Platform and Automation)
 * 2 days
 
 ### Tools
