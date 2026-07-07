@@ -7,7 +7,7 @@
 * Copilot (AI)
 
 ### Outline
-Day 1: Advanced Power BI + Data Modeling + DAX (Data Analysis Expression)
+**Day 1: Advanced Power BI + Data Modeling + DAX (Data Analysis Expression)**
 * Module 1: BI Architecture Overview
   * Power BI vs Microsoft Fabric
   * Dataset, Semantic Model, Report, Dashboard
@@ -46,7 +46,7 @@ Day 1: Advanced Power BI + Data Modeling + DAX (Data Analysis Expression)
   * Report visual optimization
   * Workshop with problem and tuning
 
-Day 2: Microsoft Fabric + Copilot + Power Automate / Power Apps
+**Day 2: Microsoft Fabric + Copilot + Power Automate / Power Apps**
 * Module 5: Microsoft Fabric Engineering
   * End-to-end analytics experiences
     * data ingestion
@@ -70,5 +70,33 @@ Module 6: Microsoft Copilot with Fabric
      * Finance -> Revenue, cost, margin, forecast
      * Engineer -> Query data, explain pipeline issue
 
+## 2. Transformation (AI & Advanced Analytics)
+From Reports → Predictions → Decision Automation
 
+* 3 days
+
+### Tools
+* Microsoft Power BI
+* Microsoft Fabric
+* Azure ML 
+* Copilot Studio
+
+### Outline
+Module 1: Modern Data + AI Architecture
+* Introduction to Enterprise Architecture with AI Agent
+  * Modern Data and AI Agent Architecture
+  * Design AI Agent Architecture
+  * Workshop to design and draw your enterprise architecture
+    * Current State
+    * Future State
+    * AI Opportunity Map
+
+Module 2 : Data Products + KPI Design
+* Why Dashboards Fail ?
+  * Too many reports
+  * No owner
+  * No business outcome
+  * Wrong KPI
+  * Poor data quality
+* Data Product Thinking
 
