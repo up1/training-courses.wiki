@@ -5,7 +5,6 @@
 * Microsoft Power BI
 * Microsoft Fabric
 * Copilot (AI)
-* Power Automate / Power Apps
 
 ### Outline
 Day 1: Advanced Power BI + Data Modeling + DAX (Data Analysis Expression)
