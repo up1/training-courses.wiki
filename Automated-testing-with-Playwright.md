@@ -26,7 +26,7 @@
   * Selectors and interactions
   * Assertion
   * Improve test structure
-    * Page-objects
+    * Page-objects pattern (POM)
   * Waiting and timeout
   * Grouping test cases
   * Readable test cases
@@ -42,3 +42,7 @@
   * Organizing tests and test files
   * Speeding up test runs
   * Avoiding common pitfalls
++ Working with AI Agent
+  * AI with Playwright
+  * Design and generate test cases
+  * Find locator and self-healing tests
