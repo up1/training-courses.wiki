@@ -1,8 +1,9 @@
 # Course :: Agile Mindset for Everyone
+* 1-2 days
 
 
 ## Outline
-**Day 1 : Agile Mindset & Foundation**
+**Agile Mindset & Foundation**
 * Why projects fail
 * Traditional vs Agile
 * Cost of Change
@@ -26,7 +27,11 @@
   * Continuous Improvement
 * Workshops and use cases
 
-**Day 2 : Agile in Practice (Simulation & Workshop)**
+**Agile in Practice (Simulation & Workshop)**
 * AI Evolution with Agile Mindset
-* Collaboration over process
-* Workshop
+* Workshop with Scrum framework
+  * Collaboration over process
+  * Fast feedback loop
+  * Use cases
+    * Non-IT
+    * Software development
