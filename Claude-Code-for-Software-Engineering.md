@@ -32,7 +32,7 @@
   * ออกแบบและเขียน CLAUDE.md สำหรับ Project (เช่น Java, Go, หรือ .NET) 
   * สร้าง Custom Command สำหรับการรัน Linter/Test เฉพาะจุด และแพ็กเป็น Skill เพื่อใช้งานร่วมกัน
 
-**Day 2: Advanced Orchestration & Team Workflows**
+### Day 2: Advanced Orchestration & Team Workflows
 * ทำการออกแบบ Workflow อัตโนมัติ 
 * การใช้งาน Agent และ Sub-agents ให้ทำงานแบบขนาน
 * การควบคุมความปลอดภัยของ Source Code
@@ -46,7 +46,7 @@
   * สร้าง Sub-agents เพื่อทำ Refactoring code ของระบบ และสร้าง Unit Test ไปพร้อมๆ กัน 
   * เขียน Git Pre-commit Hook เพื่อให้ Claude Code ตรวจสอบความปลอดภัยตาม OWASP Top 10 ก่อน Commit code
 
-**Day 3: Platform Integration & Governance**
+### Day 3: Platform Integration & Governance
 * TODO
 * TODO
 
