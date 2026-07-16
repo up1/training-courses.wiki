@@ -5,7 +5,7 @@
 ### Day 1: Individual Mastery & Power User Workflows
 * ปูพื้นฐานการใช้งานเชิงลึก เรียนรู้สถาปัตยกรรมภายในเพื่อควบคุม Memory และจัดการ Context ที่แม่นยำด้วย CLAUDE.md เพื่อให้ Claude Code ทำงานตรงตามที่ต้องการ
 * สถาปัตยกรรมภายในของ Claude Code (Agentic Loop)
-  * Agent and sub-agent
+  * Agent and Sub-agents
   * LLM Models (Fable, Opus, Sonnet, Haiku)
   * Commands (build-in and. customization)
   * Hooks (life cycle)
@@ -33,8 +33,18 @@
   * สร้าง Custom Command สำหรับการรัน Linter/Test เฉพาะจุด และแพ็กเป็น Skill เพื่อใช้งานร่วมกัน
 
 **Day 2: Advanced Orchestration & Team Workflows**
-* TODO
-* TODO
+* ทำการออกแบบ Workflow อัตโนมัติ 
+* การใช้งาน Agent และ Sub-agents ให้ทำงานแบบขนาน
+* การควบคุมความปลอดภัยของ Source Code
+* Parallel Subagents & Custom Hooks
+  * Multi-Agent Orchestration
+    * แนวคิดการสร้างและสั่งงาน Subagents เพื่อทำงานหลายขั้นตอนแบบคู่ขนาน (Parallel Tasks)
+* Automated Guardrails with Git Hooks
+  * Working with Git Hooks (Pre-commit, Pre-push)
+  * การทำ automated check และ security check (OWASP Top 10) ก่อนที่จะทำการ commit code
+* Workshop
+  * สร้าง Sub-agents เพื่อทำ Refactoring code ของระบบ และสร้าง Unit Test ไปพร้อมๆ กัน 
+  * เขียน Git Pre-commit Hook เพื่อให้ Claude Code ตรวจสอบความปลอดภัยตาม OWASP Top 10 ก่อน Commit code
 
 **Day 3: Platform Integration & Governance**
 * TODO
