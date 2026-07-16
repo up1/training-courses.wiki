@@ -18,6 +18,8 @@
   * LLM Models (Fable, Opus, Sonnet, Haiku)
     * LLM Model selection for each use case/taks
   * Commands (build-in and. customization)
+    * `/loop`
+    * `/goal`
   * Hooks (life cycle)
   * Build-in tools และ MCP(Model Context Protocol)
   * Agent Skills
@@ -30,6 +32,7 @@
   * กลไก Auto Compaction (การย่อสรุป history/conversation เพื่อประหยัด Token)
   * เทคนิคการล้างและควบคุม Context ด้วย `/clear`
   * เทคนิคการบีบอัด Context ด้วย `/compact`
+  * Best practice ในการจัดการ context และ memory
 * Context Engineering 
   * โครงสร้างและหลักการเขียนไฟล์ CLAUDE.md (best practice)
     * Build Commands, Test Commands, Code Style และ Architecture Guidelines
@@ -46,6 +49,11 @@
 * ทำการออกแบบ Workflow อัตโนมัติ 
 * การใช้งาน Agent และ Sub-agents ให้ทำงานแบบขนาน
 * การควบคุมความปลอดภัยของ Source Code
+* Harness engineering สำหรับการควบคุมการทำงานของ workflow
+  * Spec-Driven Development
+  * Generate code
+  * Generate test
+  * Commit and PR
 * Parallel Subagents & Custom Hooks
   * Multi-Agent Orchestration
     * แนวคิดการสร้างและสั่งงาน Subagents เพื่อทำงานหลายขั้นตอนแบบคู่ขนาน (Parallel Tasks)
