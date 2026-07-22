@@ -57,6 +57,7 @@
     * Caveman
     * RTK (Rust Token Killer)
     * Headroom
+  * Best practices to manage token
 * Working with Agent/Sub-Agent and Agent Skills with use cases
   * Web application
     * Frontend with web
