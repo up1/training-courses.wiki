@@ -7,14 +7,14 @@
   * AI Agent for Coding
     * LLM Models (Fable, Opus, Sonnet, Kaiku) 
       * Model selections
-      * Cost with Token
+      * Cost with Token (Input/Cache/Output)
     * Context management
       * CLAUDE.md
       * Auto-compact
       * Clear and Compact
     * Instructions
-    * Tools, MCP (Model Context Protocol)
     * Command and slash commands
+    * Tools, MCP (Model Context Protocol)
     * Agent and Sub-agent
     * Agent Skills
     * Memory and knowledge management
