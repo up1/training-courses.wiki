@@ -62,7 +62,7 @@
     * Centralized logging
     * Application metric
     * Distributed tracing
-### Part 2 :: DevOps
+### Part 3 :: DevOps
 * DevOps fundamental
     * Waterfall and Agile concept
     * Different between Dev and Ops team
