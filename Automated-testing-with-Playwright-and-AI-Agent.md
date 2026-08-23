@@ -1,12 +1,32 @@
+# Course :: Automated testing with Playwright and AI Agent
+* Playwright
+* Postman and newman
+
+## Tools
+* NodeJS
+* Playwright
+* Postman and newman
+* VS Code
+* AI agent for coding
+  * Github copilot chat in VS Code
+  * Claude code
+    * CLI
+    * Extension in VS Code
+
 ## Outline
-+ Test design
 + Test strategies
-+ Good test cases
+  + Unit
+  + Integration
+  + Component
+  + Contract
+  + End-to-End
++ Good test with FIRST + U
   * Fast
   * Isolated
   * Repeatable
   * Self-validate
-  * Thorough
+  * Thorough/Timely
+  * Understanding
 + Introduction to Playwright
   * Overview
   * Install and config
@@ -15,12 +35,13 @@
   * Run test
     * Command line
     * User Interface
+  * Essential configurations
   * Report
   * Record and playback
 + Testing types
   * Web browser testing
   * Screenshot testing (Visual testing)
-  * API testing
+  * API testing with Playwright and Postman
 + Test structure of Playwright
 + Workshop with Web browser testing
   * Selectors and interactions
@@ -42,6 +63,7 @@
   * Organizing tests and test files
   * Speeding up test runs
   * Avoiding common pitfalls
+  * Page Object Model (POM)
 + Working with AI Agent
   * AI with Playwright
     * Playwright CLI
