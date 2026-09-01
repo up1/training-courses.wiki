@@ -8,7 +8,11 @@
 ## Outline
 * Current processes
 * Basic of python for automation tasks
-* Design workflow
+  * Basic of Python
+  * Read and write file
+    * CSV
+    * YAML
+* Design your workflow
 * Develop automation workflow with Python
   * Read data
   * Write file
