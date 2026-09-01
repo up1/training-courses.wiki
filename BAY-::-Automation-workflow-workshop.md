@@ -15,10 +15,14 @@
     * YAML
 * Design your workflow and develop with Python
   * Interface Specification
+    * From Excel to Machine-readable specification
   * Create Machine-readable YAML/JSON
   * Validation process
     * Schema check
-    * Data check
+    * Data check with data quality
+      * NULL
+      * Missing
+      * Format
     * Business rules check
   * Report (Pass/Fail)
 * Develop automation workflow with Python
