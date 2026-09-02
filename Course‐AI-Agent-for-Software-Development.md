@@ -27,6 +27,7 @@
   * Prompt engineering, Context engineering
 * AI Agents for Requirements, Business Analysis and System Architecture
   * AI-Driven Business Analysis
+    * Understanding and clarify requirement
   * System Analysis and Architecture
     * Diagram of systems
       * Architecture diagram
@@ -62,6 +63,13 @@
 ## AI Agent tool ?
 * Claude Code
 * GitHub Copilot Chat
+
+## Technology stack ?
+* Frontend => ReactJS, Next.js
+* Backend => NodeJS + TypeScript, Java + Spring boot
+* Database => MySQL, PostgreSQL
+* Caching => Redis
+* Messaging => Apache Kafka, RabbitMQ
 
 ## Outline
 * AI Agent for Developer
