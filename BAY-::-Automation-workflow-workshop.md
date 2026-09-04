@@ -26,5 +26,6 @@
     * Business rules check
   * Report (Pass/Fail)
 * Develop automation workflow with Python
+* Workflow with Ansible
   
   
