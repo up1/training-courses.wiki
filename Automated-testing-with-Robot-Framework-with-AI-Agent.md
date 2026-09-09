@@ -21,6 +21,8 @@
   * Design and generate test cases
   * Generate test script with Robot framework
   * Verify and validate
+  * Run
+  * Generate test report
 
 + Introduction to Robot Framework
   * Overview
