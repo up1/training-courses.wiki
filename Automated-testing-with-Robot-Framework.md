@@ -2,7 +2,7 @@
 * 2 days
 
 ## Software requirements
-* Python 3.12+
+* Python 3.12
 * VSCode
 
 ## Outline
@@ -30,28 +30,42 @@
 
 + Testing types with Robot Framework
   * Web browser testing
-  * Screenshot testing (Visual testing)
   * API testing
+  * Screenshot testing (Visual testing)
+
 
 + Test structure of Robot Framework
   * Keyword-driven development
   * Reuse with resources
+  * Test Life cycle
+
 + Workshop with Web browser testing
-  * Selectors and interactions
+  * Working with web browser
+    * Headed vs Headless mode
+  * Locator and interactions with web application
+    * Locator strategies
+    * Best practices
   * Assertion
   * Improve test structure
-    * Page-objects
+    * Page-objects pattern
   * Waiting and timeout
-  * Grouping test cases
+    * Good and bad practices
+  * Grouping and Tagging test cases
   * Readable test cases
-+ Test double with Robot Framework
+
++ Manage data and environment for automation testing
   * Fixtures to manage test data
+    * Input and output
+    * External system (database)
   * Mocking server response
+    * External API server
+
 + End-to-End testing
   * Strategies for writing end-to-end tests with Robot Framework
   * Handling user authentication in tests
   * Environment managements
-  * Flaky test
+  * Flaky test problem and how to solve ?
+
 + Better practices to use Robot Framework
   * Organizing tests and test files
   * Speeding up test runs
