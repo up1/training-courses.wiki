@@ -1,5 +1,5 @@
 # Course :: Automated testing with Robot Framework
-* 1-2 days
+* 2 days
 
 ## Software requirements
 * Python 3.12+
