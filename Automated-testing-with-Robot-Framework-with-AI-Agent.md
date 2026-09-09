@@ -6,11 +6,6 @@
 * VSCode
 
 ## Outline
-+ Working with AI for Tester/QA (Microsoft Copilot)
-  * Analyze requirement
-  * Design and generate test cases
-  * Generate test script with Robot framework
-  * Verify and validate
 
 + Test design and Test strategies
 + Properties of Good testing 
@@ -20,6 +15,12 @@
   * Self-validate
   * Thorough
   * Understand
+
++ Working with AI for Tester/QA (Microsoft Copilot)
+  * Analyze requirement
+  * Design and generate test cases
+  * Generate test script with Robot framework
+  * Verify and validate
 
 + Introduction to Robot Framework
   * Overview
@@ -45,7 +46,7 @@
   * Reuse with resources
   * Test Life cycle
 
-+ Workshop with Web browser testing
++ Workshop with Web browser testing (SeleniumLibrary)
   * Working with web browser
     * Headed vs Headless mode
   * Locator and interactions with web application
@@ -58,6 +59,13 @@
     * Good and bad practices
   * Grouping and Tagging test cases
   * Readable test cases
+
++ Robot framework with AI
+  * Prompt template
+  * Context management
+  * Robot framework MCP (Model Context Protocol) with AI Agent
+    * Install and configuration
+  * Workshop
 
 + Manage data and environment for automation testing
   * Fixtures to manage test data
