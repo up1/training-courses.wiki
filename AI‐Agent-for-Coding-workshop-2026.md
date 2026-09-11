@@ -52,6 +52,14 @@
 
 * Use case workshop with AI-Agent
   * From requirement -> architecture -> design -> coding -> testing -> packaging -> deploy
+  * Working with AI-Agent for coding
+    * Design your workflow with AI
+    * Design and create Agent
+    * Design and create Agent Skills 
+      * Frontend developer skill
+      * Frontend testing skill
+      * Backend developer skill
+      * Backend testing skill
   * Security first or Secure by design
     * Security guideline
       * OWASP Top 10 Web
@@ -77,10 +85,6 @@
     * Unit testing
     * API testing
     * UI testing
-  * Working with AI-Agent for coding
-    * Design your workflow with AI
-    * Design and create Agent
-    * Design and create Agent Skills 
 
 * Spec-Driven Development (SDD)
   * Build software directly from precise functional and technical specs
