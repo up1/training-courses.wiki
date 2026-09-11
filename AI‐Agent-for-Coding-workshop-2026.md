@@ -41,9 +41,17 @@
     * Refine prompts to improve accuracy and performance
     * Debugging via prompt iteration
     * Manage context (good vs bad)
+  * Manage token for your project
+    * Basic of tokenizer of LLM
+    * Context window
+    * Structure of context
+    * Problems with LLM
+      * Transformer and Attention process of LLM
+      * Lost in the middle
+      * Context rot
 
 * Use case workshop
-  * From requirement -> architecture -> design -> coding -> testing
+  * From requirement -> architecture -> design -> coding -> testing -> packaging -> deploy
   * Security first or Secure by design
     * Security guideline
       * OWASP Top 10 Web
@@ -69,6 +77,10 @@
     * Unit testing
     * API testing
     * UI testing
+  * Working with AI-Agent for coding
+    * Design your workflow with AI
+    * Design and create Agent
+    * Design and create Agent Skills 
 
 * Spec-Driven Development (SDD)
   * Build software directly from precise functional and technical specs
