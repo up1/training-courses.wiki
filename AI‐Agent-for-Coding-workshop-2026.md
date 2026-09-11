@@ -111,7 +111,7 @@
       * Manage change request
       * Manage bug and incident
 
-## Workshop with mini-project (specific use case)
+## Workshop with mini-project (1 day)
 * Requirement analysis
 * Define and create your spec
 * Generate code and test with AI Agent
