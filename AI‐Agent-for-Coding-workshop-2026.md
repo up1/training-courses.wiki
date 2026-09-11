@@ -50,7 +50,7 @@
       * Lost in the middle
       * Context rot
 
-* Use case workshop
+* Use case workshop with AI-Agent
   * From requirement -> architecture -> design -> coding -> testing -> packaging -> deploy
   * Security first or Secure by design
     * Security guideline
