@@ -15,9 +15,9 @@
   * Build pipeline (Build -> Testing -> Packaging -> Deploy)
 * Design your pipeline with Technology stacks
   * Design pipeline of Frontend with Angular
-    * Build -> Testing -> Packaging -> Create PR (Pull Request) -> Deploy
+    * Build -> UI Testing -> Packaging -> Create PR (Pull Request) -> Deploy
   * Design pipeline of Backend with .Net Core and Azure (Database)
-    * Build -> Testing -> Frontend -> Create PR (Pull Request) -> Deploy
+    * Build -> API Testing -> Frontend -> Create PR (Pull Request) -> Deploy
 * Workshop :: build application with use case
   * Frontend
   * Backend
