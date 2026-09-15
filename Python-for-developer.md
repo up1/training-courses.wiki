@@ -1,5 +1,5 @@
 # Course :: Python for developer
-* 3 days
+* 4 days
 
 ## Software requirements
 * Python
@@ -48,6 +48,24 @@
 * Introduction to Databases with SQL and NoSQL
   * SQLite and PostgreSQL
   * Redis caching
+* Design data model with use cases
+  * Normalization vs De-normalization
+  * Design for write and Design for Read
+  * Working with indexing
+  * Explain and analyze query
 * Workshop
+
+### Day 4 : Workshop with real use case and project
+* Gathering requirements with workshop
+* Design architecture of system
+* Develop and Testing
+* Deployment
+  * Working with container and Docker
+    * Create image with Dockerfile
+    * Working with Docker compose
+* Working with AI Agent
+  * Create Agent
+  * Create Agent Skills
+  * Spec-Driven Development (SDD)
 
 
