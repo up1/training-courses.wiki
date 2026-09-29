@@ -172,7 +172,7 @@
   * Switchover
   * Recovery
   * Restore
-* [Optional] Deploy PostgreSQL บน Kubernetes
+* [Optional] Deploy PostgreSQL บน [Kubernetes](https://kubernetes.io/)
   * ทำการติดตั้ง Kubernetes Cluster
   * เข้าใจ PostgreSQL Operator บน Kubernetes
   * ใช้ [CloudNativePG](https://cloudnative-pg.io/)
