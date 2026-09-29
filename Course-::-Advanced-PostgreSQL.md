@@ -16,7 +16,12 @@
 * Configure SSL/TLS
 * ใช้ Row-Level Security
 * ติดตั้งและ configure pgAudit
-* ตรวจสอบ security configuration หลัง hardening
+* การตรวจสอบ security configuration หลัง hardening ในรูปแบบของ checklist ต่าง ๆ
+  * Authentication
+  * Authorization
+  * Auditing
+  * Network
+* Workshop : Final Hands-on Challenge of day 1
 
 
 ### Day 2
