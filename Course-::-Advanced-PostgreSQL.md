@@ -81,6 +81,13 @@
     * HAProxy
     * Failover/Switchover แบบอัตโนมัติ
     * ป้องกัน Split-Brain
+* การจัดการ connection ใน PostgreSQL
+  * Connection pooling (pros and cons)
+  * Manage connection pool with PgBouncer เพื่อ ลด connection overhead
+    * Installation and configuration
+    * Tuning and performance testing
+  * Workshop with HA-pooling
+    * Application → HAProxy → PgBouncer → PostgreSQL
 
 ### Day 4
 
