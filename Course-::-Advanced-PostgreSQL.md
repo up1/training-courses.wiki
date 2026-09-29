@@ -89,7 +89,52 @@
   * Workshop with HA-pooling
     * Application → HAProxy → PgBouncer → PostgreSQL
 
-### Day 4
+### Day 4 : Performance, Partitioning และ Monitoring
+* ทำความรู้จักกับ ชนิดของ index ใน PostgreSQL
+  * B-tree
+  * Hash
+  * GIN (Generalized Inverted Index)
+  * GiST (Generalized Search Tree)
+  * SP-GiST (Space-Partitioned GiST)
+  * BRIN (Block Range Index)
+  * Vector
+  * Partial Index
+* วิเคราะห์ PostgreSQL Query ด้วย EXPLAIN / EXPLAIN ANALYZE
+* เข้าใจ Planner และปรับปรุง Statistics ด้วย ANALYZE
+* การเลือกใช้ประเภทของ index ตาม use cases ต่าง ๆ
+* ใช้ pg_stat_statements เพื่อค้นหา Slow Query และ Query ที่ใช้ Resource สูง
+* ใช้ auto_explain เพื่อเก็บ Execution Plan ของ Query ที่ช้า
+* Workshop :: วิเคราะห์ Slow Query ตั้งแต่ SQL → Execution Plan → Index → Statistics
+* ทำความรู้จักและเข้าใจเกี่ยวกับ Partitioning ใน PostgreSQL ทั้งข้อดีและข้อเสีย
+  * Range Partitioning
+  * List Partitioning
+  * Hash Partitioning
+* ทำการออกแบบ Declarative Partitioning สำหรับข้อมูลขนาดใหญ่
+* Workshop
+  * ทำการสร้างและจัดการ partition ในรูปแบบต่าง ๆ และการสร้าง default partition
+  * ทำการสร้างและจัดการ partition แบบอัตโนมัติด้วย [pg_partman](https://github.com/pgpartman/pg_partman)
+  * วางแผน Data Archiving และลดขนาดข้อมูลใน Production Table
+* Workshop การสร้างระบบ monitoring สำหรับ PostgreSQL
+  * Monitoring Stack ประกอบไปด้วย
+    * Prometheus
+    * postgres_exporter
+    * Grafana
+  * สร้าง Dashboard สำหรับ PostgreSQL เพื่อดูค่า metrics ต่าง ๆ ที่จำเป็นต่อการทำงาน
+    * PostgreSQL Up
+    * Connections
+    * Transactions/sec
+    * Commits/sec
+    * Cache Hit Ratio
+    * Database Size
+    * Deadlocks
+    * Long Running Queries
+    * Replication Lag
+    * Checkpoints
+    * WAL Generation
+  * กำหนด Monitoring และ Alerting Threshold
+  * ทำการวิเคราะห์ log ด้วย [pgbadger](https://github.com/darold/pgbadger)
+    * Installation and configuration
+* Workshop :: Performance Troubleshooting Challenge
 
 
 ### Day 5
