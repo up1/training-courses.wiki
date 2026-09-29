@@ -25,7 +25,35 @@
 
 
 ### Day 2
-
+* ติดตั้งและบริหารระบบ Backup/Recovery ของ PostgreSQL ในระดับ Production ได้จริง
+* Physical Backup vs pg_dump
+* Write-Ahead Logging (WAL) Architecture
+  * WAL archiving
+  * Point-in-Time Recovery (PITR)
+* PITR Recovery Lab
+* ทำความรู้จักและใช้งาน [pgBackRest](https://pgbackrest.org/)
+  * Reliable PostgreSQL Backup & Restore
+  * Install pgBackRest
+  * pgBackRest Architecture
+  * Configure pgBackRest
+  * Configure WAL Archive ผ่าน pgBackRest
+* How PostgreSQL Architecture Impacts RPO and RTO ?
+  * Metrics to messure
+    * RPO (Recovery Point Objective)
+      * Backup frequency & replication mode
+    * RTO (Recovery Time Objective)
+      * Failover automation & recovery speed
+  * Workshop :: ซ้อมกู้คืนระบบ (DR Drill)
+* ทำความรู้จักและเข้าใจการทำงานของ VACUUM/Autovacuum
+  * Tuning by use cases and usages
+  * VACUUM vs Autovacuum
+  * Configuration and tuning
+  * Working with [pg_repack](https://github.com/reorg/pg_repack)
+    * Installation
+    * Configuration
+  * Comparison of VACUUM and pg_repack
+* ทำความรู้จักและเข้าใจเรื่อง Transaction ID(XIDs) wraparound ใน PostgreSQL
+  * Workshop แนวทางการป้องกันและ monitoring
 
 ### Day 3
 
