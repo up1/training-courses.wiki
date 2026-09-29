@@ -24,7 +24,7 @@
 * Workshop : Final Hands-on Challenge of day 1
 
 
-### Day 2
+### Day 2 : Backup, Recovery และการบำรุงรักษา
 * ติดตั้งและบริหารระบบ Backup/Recovery ของ PostgreSQL ในระดับ Production ได้จริง
 * Physical Backup vs pg_dump
 * Write-Ahead Logging (WAL) Architecture
@@ -55,8 +55,32 @@
 * ทำความรู้จักและเข้าใจเรื่อง Transaction ID(XIDs) wraparound ใน PostgreSQL
   * Workshop แนวทางการป้องกันและ monitoring
 
-### Day 3
-
+### Day 3 : Replication และ High Availability
+* ทำความรู้จักและเข้าใจเกี่ยวกับ replication techniques ใน PostgreSQL
+  * Physical (Streaming) Replication
+  * Logical Replication
+* Replication modes with use cases
+  * Synchronous
+  * Asynchronous
+* Workshop with Replication
+  * Physical (Streaming) Replication and Logical Replication
+  * Configuration
+    * File postgresql.conf and pg_hba.conf
+  * Monitor Replication Lag
+  * Manage Replication Slot
+* ทำความรู้จักและเข้าใจกับ [Patroni](https://patroni.readthedocs.io/en/latest/)
+  * A Template for PostgreSQL HA with ZooKeeper, etcd or Consul
+  * Patroni architecture with Replication
+  * Working with PostgreSQL lifecycle
+    * leader election
+    * failover
+    * switchover
+    * replication configuration
+    * cluster state
+  * Workshop with HA Cluster
+    * HAProxy
+    * Failover/Switchover แบบอัตโนมัติ
+    * ป้องกัน Split-Brain
 
 ### Day 4
 
