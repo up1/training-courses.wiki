@@ -137,4 +137,46 @@
 * Workshop :: Performance Troubleshooting Challenge
 
 
-### Day 5
+### Day 5 : Operations และ Production Troubleshooting
+* ขั้นตอนการทำ PostgreSQL Major Upgrade
+  * ใช้ [pg_upgrade](https://www.postgresql.org/docs/current/pgupgrade.html)
+  * ตรวจสอบ compatibility ก่อน upgrade
+  * ทำ rollback plan
+  * วัด downtime
+  * Workshop :: Upgrade cluster แบบ offline
+* Workshop :: ทำ Major Upgrade แบบ Downtime ต่ำ
+  * ใช้ Logical Replication
+  * สร้าง PostgreSQL รุ่นใหม่แบบ parallel
+  * Synchronize data จาก old → new
+  * ทำ cutover
+  * ตรวจสอบ data consistency
+* Troubleshoot Production PostgreSQL
+  * วิเคราะห์ Lock
+  * วิเคราะห์ Deadlock
+  * วิเคราะห์ Replication Lag
+  * แก้ปัญหา Disk Full
+  * ตรวจสอบ Corruption
+* ใช้ PostgreSQL logs และ monitoring tools
+  * สร้าง Production Runbook
+  * Incident detection
+  * Diagnosis
+  * Mitigation
+  * Recovery
+  * Validation
+  * Post-incident checklist
+* สร้าง HA PostgreSQL Cluster
+  * Backup
+  * Monitoring
+  * Streaming Replication
+  * Automatic Failover
+  * Switchover
+  * Recovery
+  * Restore
+* [Optional] Deploy PostgreSQL บน Kubernetes
+  * ทำการติดตั้ง Kubernetes Cluster
+  * เข้าใจ PostgreSQL Operator บน Kubernetes
+  * ใช้ [CloudNativePG](https://cloudnative-pg.io/)
+  * สร้าง PostgreSQL Cluster
+  * Backup/Restore
+  * Failover
+  * Monitoring
