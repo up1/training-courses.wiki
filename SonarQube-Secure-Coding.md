@@ -34,6 +34,7 @@
   * SonarScanner
   * SonarQube CLI
   * SonarQube for IDE หรือ SonarLint
+  * SonarQube Limitations
 * SonarQube Server
   * Issues
   * Security
