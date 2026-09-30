@@ -43,7 +43,7 @@
   * Scan code and secret with Sonar Scanner and SonarQube CLI
   * Review and manage issues in SonarQube Server
 
-### Workshop with Frontend (JavaScript)
+### Workshop with Frontend and Backend
 * OWASP Web and API Security
   * Code smell
   * XSS
