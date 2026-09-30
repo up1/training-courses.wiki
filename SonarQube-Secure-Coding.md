@@ -7,12 +7,22 @@
 * Secure Coding และ Shift-Left Security
   * Secure in Software Development Life Cycle
     * Secure by design
-    * Development with secure coding
+    * Development with secure coding and better code (coding standard)
     * Testing with secure test cases
-* OWASP Top 10 for Web and API
+* OWASP Top 10 for Web and API (2025)
+  * Broken Access Control
+  * Security Misconfiguration
+  * Software Supply Chain Failures
+  * Cryptographic Failures
+  * Injection
+  * Insecure Design
+  * Authentication Failures
+  * Software or Data Integrity Failures
+  * Security Logging and Alerting Failures
+  * Mishandling of Exceptional Conditions
 * SAST(Static Application Security Testing) คืออะไร
   * Static Code Analysis
-  * Scan code and secret
+  * Scan code with coding standard and secret
   * Dependency check from OWASP
     * SBOM (Software Bill of Material)
     * Dependency Tracking
@@ -26,6 +36,7 @@
   * Security
   * Quality
   * Quality Gate
+* SonarQube with OWASP
 * Workshop :: JavaScript and .NET C#
   * Source code in Version control (Git)
   * Dependency check
@@ -33,7 +44,8 @@
   * Review and manage issues in SonarQube Server
 
 ### Workshop with Frontend (JavaScript)
-* OWASP Web Security
+* OWASP Web and API Security
+  * Code smell
   * XSS
   * DOM XSS
   * Injection
@@ -47,7 +59,7 @@
   * JWT
   * CORS
   * CSRF
-* Design process of developer with SonarQube
+* Design and create process of developer with SonarQube
   * Developer
   * Write code
   * Unit Test
