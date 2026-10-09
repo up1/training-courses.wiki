@@ -69,4 +69,22 @@
   * Resource tagging and invalidating cached responses on demand
   * Caching HTTP client responses using Delegating Handlers
 
-### Day 4
+### Day 4 : Comprehensive API Testing & Quality Assurance
+* Testing strategies
+* Unit Testing Strategy
+  * Structuring tests using xUnit, FluentAssertions, and NSubstitute/Moq
+  * Testing business logic layer, domain entities, and CQRS handlers
+  * Mocking data dependencies vs. using In-Memory databases (and why In-Memory DbContext shouldn't be used for tests)
+* Integration Testing with WebApplicationFactory
+  * In-memory test server setup using Microsoft.AspNetCore.Mvc.Testing
+  * Test customization: Replacing real services with test doubles (Authentication, External Gateways)
+  * Managing database state between tests using Respawn or transaction rollback blocks
+* Real Dependency Testing with Testcontainers
+  * Spinning up real SQL Server, PostgreSQL, and Redis containers dynamically using Testcontainers for .NET
+  * Writing true integration tests against real relational engines
+* API Consumer & Contract Testing
+  * Mocking external HTTP services with WireMock.NET
+  * Validating API request/response contracts
+* Performance & Load Testing
+  * Writing automated load/stress tests using JMeter or K6
+  * Profiling memory allocation, thread contention, and execution hot paths under load
