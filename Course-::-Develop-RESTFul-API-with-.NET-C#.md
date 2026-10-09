@@ -7,6 +7,12 @@
 ## Prerequisites
 * Familiarity with C#, Object-Oriented Programming, and basic SQL concepts
 
+## Software requirements
+* .NET
+* VS Code 
+* Docker
+* Git
+
 ## Outline
 
 ### Day 1 : REST API Development, Architecture Design & Observability
