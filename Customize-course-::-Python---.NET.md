@@ -7,10 +7,6 @@
 * Postman
 
 ## Outline
-
-### Day 1 : Python Basics
-* Objective
-  * Build a strong foundation in Python programming
 * Introduction to Python: History, Features, and Installation
 * Development workflow
   * Code formatting (lint tools)
@@ -29,11 +25,6 @@
 * List comprehensive
 * Workshop
   * CLI application
-* Introduction to REST APIs: What and Why?
-* Setting up Flask/Fast API for API Development
-* Building Basic Endpoints: GET, POST, PUT, DELETE
-
-### Day 2 : Developing REST APIs with Python and Database
 * Introduction to REST APIs: What and Why?
 * Setting up Flask/Fast API for API Development
 * Building Basic Endpoints: GET, POST, PUT, DELETE
