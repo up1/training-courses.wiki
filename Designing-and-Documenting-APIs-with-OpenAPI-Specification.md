@@ -1,9 +1,9 @@
 # Designing and Documenting APIs with OpenAPI Specification
-* 2 days
+* 4 days
 
 ## Outline
 
-### Day 1: Foundations of API-First Design and OpenAPI 3.x Specification
+### Day 1: Foundations of API (REST API and Async API)
 * REST Constraints
 * REST API design best practices
   * Resource Modeling and Naming
@@ -21,6 +21,16 @@
   * Performance
   * Scalability
   * Versioning
+* Async API for messaging
+  * Basic of messaging
+    * Queues
+    * Topics
+  * Patterns
+    * Fire and forgot pattern
+    * Async Request and Reply/Response
+  * Design with use cases
+
+### Day 2: Foundations of API-First Design and OpenAPI 3.x Specification
 * Introduction to API-First & OpenAPI
   * Code-first vs. Design-first workflows
   * Why write a contract before writing code?
@@ -32,7 +42,7 @@
   * Anatomy of an OpenAPI Document
   * Request/Response Structures & Data Models
 
-### Day 2: Advanced Modeling, Governance, Mocking, and Automation
+### Day 3: Advanced Modeling, Governance, Mocking, and Automation
 * Advanced Schema Design & Security Schemes
   * Data Composition
   * Security & Authentication Modeling
@@ -46,3 +56,20 @@
     * Extracting specs from existing code frameworks (e.g., FastAPI, Springdoc, NestJS)
   * CI/CD Integration
     * Automating validation, linting, and breaking change detection in GitHub Actions / GitLab CI pipelines 
+
+### Day 4 :: Develop and Testing with REST API and OpenAPI
+* Design REST APIs
+* Develop REST APIs from requirement and OpenAPI specification
+* API Testing for REST API
+  * Design test cases
+    * HTTP Response Status
+    * Schema of HTTP Response
+  * Working with Testing tools
+    * Postman and newman
+    * Bruno and Bruno CLI
+* Workshop with AI Agent
+  * Provide inputs
+    * Create Instruction
+    * Create Agent Skills => Developer and Tester
+    * Requirements => API specification with OpenAPI, Input validation, Business flow and Database schemas
+  * Generate code with AI Agent
