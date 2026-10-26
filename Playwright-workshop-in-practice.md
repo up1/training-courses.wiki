@@ -44,10 +44,10 @@
     * Scaling test suites across multiple CI virtual machines using native sharding (--shard=1/4)
     * Managing database concurrency, data isolation, and artifact aggregation in large-scale CI environments
   * Module 9: Advanced Telemetry, Metrics & Custom Reporters
-    * Extracting execution metrics, time-to-failure tracking, and writing custom Playwright reporters.
+    * Extracting execution metrics, time-to-failure tracking, and writing custom Playwright reporters
     * Analyzing trace artifacts programmatically to surface systemic application instability
   * Module 10: Diagnosing and Eliminating Flakiness at Scale
-    * Root-cause analysis of test flakiness (network jitter, timeout configurations, race conditions).
+    * Root-cause analysis of test flakiness (network jitter, timeout configurations, race conditions)
     * Fine-tuning action timeouts, navigation thresholds, and intelligent retry strategies
 
 
