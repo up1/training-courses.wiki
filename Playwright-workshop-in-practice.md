@@ -1,11 +1,12 @@
 # Course :: Playwright workshop in practice (intermediate level)
 * 2 days
 
-* Target Audience
-  * QA Engineers and SDETs
-  * Developers
-* Prerequisites
-  * Understand basic Playwright scripts and want to scale up to maintain robust, clean, and maintainable test suites
+### Target Audience
+* QA Engineers and SDETs
+* Developers
+
+### Prerequisites
+* Understand basic Playwright scripts and want to scale up to maintain robust, clean, and maintainable test suites
 
 ### Outline 
 
@@ -29,7 +30,7 @@
 **Day 2 :: Scaling and Robust Execution**
   * Module 5: Visual Regression and Component Testing
     * Implementing robust visual comparison testing
-      * Handling dynamic elements, masking viewports, and tuning mismatch thresholds
+    * Handling dynamic elements, masking viewports, and tuning mismatch thresholds
   * Module 6: Distributed Execution, Sharding & Cloud Grids
     * Scaling test suites across multiple CI virtual machines using native sharding (--shard=1/4)
     * Managing database concurrency, data isolation, and artifact aggregation in large-scale CI environments
