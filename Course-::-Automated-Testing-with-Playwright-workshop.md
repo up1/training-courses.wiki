@@ -14,6 +14,17 @@
 
 ## Outline
 
+### Day 1
+* TODO
+  * TODO
+
+### Day 2
+* TODO
+  * TODO
+* การนำ AI มาใช้สำหรับการทดสอบ Web application ด้วย Playwright
+  * การจัดการ context
+  * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
+  * ใช้ AI ในการตรวจสอบ และ สร้าง test script
 
 # 2. Automated Testing with Playwright workshop for REST API (API testing)
 * จำนวน 2 วัน
@@ -30,3 +41,16 @@
 * VS Code
 
 ## Outline
+
+### Day 1
+* สถาปัตกรรมของ Playwright สำหรับการทดสอบ API (REST API)
+  * ทำความเข้าใจกับ APIRequestContext
+  * การปรับแต่งค่าต่าง ๆ ของ Playwright (Global configuration)
+
+### Day 2
+* TODO
+  * TODO
+* การนำ AI มาใช้สำหรับการทดสอบ API ด้วย Playwright
+  * การจัดการ context
+  * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
+  * ใช้ AI ในการตรวจสอบ และ สร้าง test script
