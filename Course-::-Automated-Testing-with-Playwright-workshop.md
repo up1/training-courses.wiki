@@ -45,7 +45,22 @@
 ### Day 1
 * สถาปัตกรรมของ Playwright สำหรับการทดสอบ API (REST API)
   * ทำความเข้าใจกับ APIRequestContext
-  * การปรับแต่งค่าต่าง ๆ ของ Playwright (Global configuration)
+  * การปรับแต่งค่าต่าง ๆ ของ Playwright
+    * Global configuration
+    * URL
+    * Header
+    * ข้อมูลตามแต่ละ environment ผ่าน variable
+* Advanced Request Handling และ CRUD Operations (Create, Read, Update and Delete)
+  * การจัดการ request ที่มีความซับซ้อน
+    * Query parameters
+    * การ upload file ต่าง ๆ
+    * การจัดการ payload ในรูปแบบของ JSON ด้วย TypeScript เพื่อเพิ่มความปลอดภัย
+  * การจัดการ workflow ของ API ( request chaining) เพื่อสร้าง dynamic workflow
+  * การจัดการเรื่องของ authentication
+    * OAuth2 token
+    * Bearer tokens
+    * API keys
+    * Cookie-based sessions
 
 ### Day 2
 * TODO
