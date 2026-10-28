@@ -15,9 +15,20 @@
 ## Outline
 
 ### Day 1
-* TODO
-  * TODO
-
+* การจัดการ Advanced Locator Strategies และ Dynamic DOMs
+  * ปัญหาการทดสอบเรื่องของ Flaky test(การทดสอบที่ไมม่เสถียร) และ Brittle test(การทดสอบที่เปราะบาง)
+  * การจัดการและเลือกใช้งาน Locator strategies ที่ดี เพื่อลดปัญหา Brittle test
+    * getByRole, getByLabel และ getByTestId
+  * การจัดการ element ที่มีความซับซ้อน ด้วย .filter() และ .has()
+  * ทำความเข้าใจการทำงานของ Auto-waiting Mechanics เพื่อลด Flaky test
+* ปรับปรุงโครงสร้างของ test script ด้วยแนวคิด POM (Page Object Model)
+  * ทำการออกแบบและวางแผนตามแนวคิด POM เพื่อช่วยให้ดูแลรักษา test script ได้ง่ายขึ้น
+  * การจัดการ test fixture
+  * การจัดการข้อมูลการทดสอบจากไฟล์ CSV และ JSON
+* การจัดการ Authentication และ Multi-Context Management
+  * การจัดการ state หรือ สถานะของการ authenticate/authorize เพื่อลดการทำงานซ้ำซ้อน
+  * การออกแบบและสร้าง workflow สำหรับการทดสอบที่ดี
+  * การจัดการ multiple-context ในการทดสอบ เช่น Admin ทำการ review/approve request ต่าง ๆ จากผู้ใช้งาน
 ### Day 2
 * TODO
   * TODO
@@ -25,6 +36,7 @@
   * การจัดการ context
   * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
   * ใช้ AI ในการตรวจสอบ และ สร้าง test script
+
 
 # 2. Automated Testing with Playwright workshop for REST API (API testing) (Optional)
 * จำนวน 2 วัน
