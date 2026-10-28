@@ -26,7 +26,7 @@
   * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
   * ใช้ AI ในการตรวจสอบ และ สร้าง test script
 
-# 2. Automated Testing with Playwright workshop for REST API (API testing)
+# 2. Automated Testing with Playwright workshop for REST API (API testing) (Optional)
 * จำนวน 2 วัน
 
 ## กลุ่มเป้าหมาย
@@ -63,9 +63,18 @@
     * Cookie-based sessions
 
 ### Day 2
-* TODO
-  * TODO
-* การนำ AI มาใช้สำหรับการทดสอบ API ด้วย Playwright
+* Advanced Response Validation และ Schema Testing
+  * การตรวจสอบผลการทำงานของ API และตรวจสอบโครงสร้าง
+    * ตรวจสอบด้วย JSON Schema ตาม API specification
+  * การตรวจสอบ Negative และ Boundary testing
+* โครงสร้างการทำงานของชุดการทดสอบ
+  * Global lifecycle เช่น globalSetup และ globalTeardown  
+  * Worker และ Test Level lifecycle เช่น beforeAll, beforeEach, afterAll และ afterEach
+  * ทำการจัดการข้อมูลของการทดสอบผ่าน lifecycle
+* การจัดการ Security และ Reporting
+  * พื้นฐานของ security validation เช่น  rate-limiting responses, header security configurations และ token expiration
+  * การจัดการและสร้างรายงานการทดสอบในรูปแบบที่ต้องการ
+* การนำ AI มาใช้สำหรับการทดสอบ API ด้วย Playwright (Optional)
   * การจัดการ context
   * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
   * ใช้ AI ในการตรวจสอบ และ สร้าง test script
