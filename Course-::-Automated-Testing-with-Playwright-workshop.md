@@ -29,14 +29,22 @@
   * การจัดการ state หรือ สถานะของการ authenticate/authorize เพื่อลดการทำงานซ้ำซ้อน
   * การออกแบบและสร้าง workflow สำหรับการทดสอบที่ดี
   * การจัดการ multiple-context ในการทดสอบ เช่น Admin ทำการ review/approve request ต่าง ๆ จากผู้ใช้งาน
+    
 ### Day 2
-* TODO
-  * TODO
+* การจัดการเรื่อง Network Interception และ Mocking
+  * รูปแบบในการดักจับหรือ intercept request ต่าง ๆ ที่ส่งออกจาก web browser เพื่อทำงานแก้ไข ผ่าน page.route()
+  * ทำการจำลองการทำงานของ network ในสถานะต่าง ๆ เพื่อใช้ในการทดสอบ เช่น ทำงานช้า และ เกิดข้อผิดพลาด เป็นต้น
+* ทำการทดสอบ Visual Regression Testing และ Component Testing
+  * ทดสอบด้วยการ screenshot หน้าจอ หรือบาง component เพื่อเปรียบเทียบผลการทำงาน
+  * การจัดการ dynamic element และ ขนาดของหน้าจอ
+  * ทำการวิเคราะห์ปัญหาของความผิดพลาดต่าง ๆ ผ่าน Playwright Trace Viewer, timeline scrubbing, step-by-step DOM snapshots และ console logs
+* การปรับแต่งค่าต่าง ๆ ของ Playwright เพื่อปรับปรุงความเร็วของการทดสอบ
+  * การจัดการ multi-browser และ multi-environment
+  * การ run แบบ parallel และ sharding
 * การนำ AI มาใช้สำหรับการทดสอบ Web application ด้วย Playwright
   * การจัดการ context
-  * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
+  * การเขียนความต้องการในรูปแบบที่เป็นมาตรฐาน
   * ใช้ AI ในการตรวจสอบ และ สร้าง test script
-
 
 # 2. Automated Testing with Playwright workshop for REST API (API testing) (Optional)
 * จำนวน 2 วัน
@@ -88,5 +96,5 @@
   * การจัดการและสร้างรายงานการทดสอบในรูปแบบที่ต้องการ
 * การนำ AI มาใช้สำหรับการทดสอบ API ด้วย Playwright (Optional)
   * การจัดการ context
-  * การเขียนความต้องการในรูปแบบที่เป้นมาตรฐาน
+  * การเขียนความต้องการในรูปแบบที่เป็นมาตรฐาน
   * ใช้ AI ในการตรวจสอบ และ สร้าง test script
