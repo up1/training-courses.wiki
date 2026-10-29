@@ -1,4 +1,5 @@
-
+# Course : AI Agent for Software Development and Tester
+* 2 days
 
 ## Outline
 * Introduction to Software Development Life Cycle (SDLC)
