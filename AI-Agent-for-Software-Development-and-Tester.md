@@ -29,7 +29,7 @@
   * Improve development process
   * Testing time vs Setup test environment + data for testing
   * Learn testing tools
-* Testing tools 
+* Testing tools (สามารถเลือกเครื่องมือเพิ่มเติมได้)
   * Web
     * Playwright
   * API
