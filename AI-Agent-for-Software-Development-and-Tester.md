@@ -29,13 +29,13 @@
   * Improve development process
   * Testing time vs Setup test environment + data for testing
   * Learn testing tools
-* Testing tools (สามารถเปลี่ยนได้)
+* Testing tools 
   * Web
     * Playwright
   * API
     * Playwright
     * Postman and Bruno
-* Workshop :: Web testing with Playwright
+* Workshop :: Web testing with Playwright (สามารถเปลี่ยนได้)
   * Create playwright project
   * Configuration
   * Run test
@@ -49,7 +49,7 @@
     * Improve element's locator strategies with `test id`
   * Better test structure with POM(Page Object Model)
   * Manage data for testing
-* Workshop :: API testing with Playwright
+* Workshop :: API testing with Playwright (สามารถเปลี่ยนได้)
   * Understanding `APIRequestContext`
     * Comparing browser-based testing vs. head-less HTTP request dispatching
   * Core HTTP Operations and Assertions
