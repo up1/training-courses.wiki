@@ -28,5 +28,7 @@ Goal :: Transform raw relational databases into fast, clean, analytical views an
 * Indexing Architecture & Query Performance Tuning
   * Internal Storage & Indexing
   * Reading Execution Plans
+  * Query Store & Diagnostics
+* Hands-On Lab: Taking a slow, multi-join reporting query from 30+ seconds down to sub-second execution
 
 ###  Part 2 :: Microsoft Power BI
