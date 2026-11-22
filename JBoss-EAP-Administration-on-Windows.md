@@ -28,14 +28,27 @@
 
 ### Day 2
 * Module 5: Subsystems Administration
-  * Datasources & JDBC Drivers. Install database drivers as JBoss modules and configure standard and XA datasources with connection pooling
-  * Logging Subsystem. Configure log levels, periodic rotating file handlers, and formatters for server.log and audit logs
-  * Web Subsystem (Undertow). Configure HTTP/HTTPS listeners, virtual hosts, thread pools, and reverse proxy integration (IIS or Apache HTTP Server)
-  * Messaging Subsystem (ActiveMQ Artemis). Set up JMS queues, topics, connection factories, and persistence stores
+  * Datasources & JDBC Drivers
+    * Install database drivers as JBoss modules and configure standard and XA datasources with connection pooling
+  * Logging Subsystem
+    * Configure log levels, periodic rotating file handlers, and formatters for server.log and audit logs
+  * Web Subsystem (Undertow)
+    * Configure HTTP/HTTPS listeners, virtual hosts, thread pools, and reverse proxy integration (IIS or Apache HTTP Server)
+  * Messaging Subsystem (ActiveMQ Artemis)
+    * Set up JMS queues, topics, connection factories, and persistence stores
 * Module 6: Security & JVM Tuning
-  * Management & Application Security. Configure Role-Based Access Control (RBAC), Elytron security domains, and password vaults for masking sensitive strings
-  * SSL/TLS Configuration. Generate Java KeyStores (keytool.exe) and secure both the Management Console and application endpoints over HTTPS
-  * JVM Tuning on Windows. Configure heap sizes (-Xms, -Xmx), Garbage Collection (G1GC), and JVM flags inside standalone.conf.bat or domain.conf.bat
+  * Management & Application Security
+    * Configure Role-Based Access Control (RBAC), 
+    * Elytron security domains
+    * Password vaults for masking sensitive strings
+  * SSL/TLS Configuration
+    * Generate Java KeyStores (keytool.exe) and secure both the Management Console and application endpoints over HTTPS
+  * JVM Tuning on Windows
+    * Configure heap sizes (-Xms, -Xmx)
+    * Garbage Collection (G1GC)
+    * JVM flags inside standalone.conf.bat or domain.conf.bat
 * Module 7: Clustering & Troubleshooting
-  * High Availability & Clustering. Configure JGroups discovery protocols and Infinispan distributed caching for session replication
-  * Diagnostics & Maintenance. Generate thread dumps and heap dumps on Windows (jcmd, jstack), troubleshoot boot errors, and apply Red Hat JBoss EAP patches (patch CLI command)
+  * High Availability & Clustering
+    * Configure JGroups discovery protocols and Infinispan distributed caching for session replication
+  * Diagnostics & Maintenance
+    * Generate thread dumps and heap dumps on Windows (jcmd, jstack), troubleshoot boot errors, and apply Red Hat JBoss EAP patches (patch CLI command)
