@@ -1,6 +1,12 @@
 # Course :: JBoss EAP Administration on Windows
 * 2 days
 
+## Softwre requirements
+* JBoss EAP https://developers.redhat.com/products/eap/download
+* JBoss WildFly https://www.wildfly.org/downloads/
+* JDK 17+ https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
+* VS Code https://code.visualstudio.com/
+
 ## Outline
 
 ### Day 1
