@@ -4,6 +4,12 @@
 
 ## 2 days
 
+## Software requirements
+* JDK 17+ https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
+* VS Code https://code.visualstudio.com/
+* IntelliJ IDEA CE https://www.jetbrains.com/idea/download/
+* NodeJS https://nodejs.org/en
+
 ## Outline
 
 ### Day 1
