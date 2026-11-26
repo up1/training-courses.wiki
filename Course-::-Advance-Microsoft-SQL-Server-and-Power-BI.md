@@ -1,5 +1,5 @@
 # Advance Microsoft SQL Server and Power BI
-* 5 days
+* 4 days
 
 
 ## Outline
@@ -25,7 +25,6 @@ Goal :: Transform raw relational databases into fast, clean, analytical views an
   * Transaction Management & Error Handling
   * SQL Server Agent & Incremental Loads
     * Scheduling jobs, MERGE statements, and Change Data Capture (CDC) concepts for daily warehouse refreshes
-**Day 3**
 * Indexing Architecture & Query Performance Tuning
   * Internal Storage & Indexing
   * Reading Execution Plans
@@ -35,19 +34,20 @@ Goal :: Transform raw relational databases into fast, clean, analytical views an
 ###  Part 2 :: Microsoft Power BI
 Goal: Connect directly to the optimized SQL Server layer to build scalable, fast, and secure enterprise semantic models
 
-**Day 4**
+**Day 3**
 * Working with Microsoft Power BI (Business Intelligence)
 * Enterprise Data Modeling & Advanced Power Query (M)
   * Dimensional Modeling
   * Storage Modes & SQL Integration
   * Query Folding & M Language
 * Hands-On Lab: Configuring Incremental Refresh on a multi-million-row SQL Server fact table with verified query folding
+
+**Day 4**
 * Advanced DAX & Evaluation Context Mastery
   * Evaluation Context Deep Dive
   * Table Manipulation & Iterators
   * Complex Time Intelligence & Patterns
   * Calculation Groups & Field Parameters
-**Day 5**
 * Performance Tuning, Security
   * DAX Studio & Performance Analyzer
   * Row-Level Security (RLS) & Object-Level Security (OLS)
