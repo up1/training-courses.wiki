@@ -16,7 +16,7 @@
     * Rules and instructions
     * Knowledge and memory management
     * Token management
-* Working with Legacy code
+* Workflow with Legacy code
   * Map and document first (read only code)
     * Trace entry points
     * Data flows
