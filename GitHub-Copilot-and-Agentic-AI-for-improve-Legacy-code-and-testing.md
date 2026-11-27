@@ -33,6 +33,40 @@
     * Validate outputs with automated tests, differential/parity checks, CI checks, and human code review
 
 ### Day 2
-
+# Working with GitHub Copilot
+  * Configuration GitHub Copilot in VS Code
+    * Agent mode
+    * Permission
+    * Model selection
+    * Tools and MCP
+    * Agent Skills
+    * Rules and instructions
+# Design and Create workflow for Legacy code (1)
+  * Create Agent and Agent Skills
+    * Analyze source code skills
+    * Development and Refactoring skills
+    * Testing skills
+      * UI test
+      * API test
+      * Integration test
+      * Unit test
+      * Properties-based and Fuzzy testing
+    * Review skills
 
 ### Day 3
+# Design and Create workflow for Legacy code (2)
+  * Focus on Looping
+    * analyst -> review -> fix
+  * Design and create quality gate with "Production Ready Checklist"
+    * Non-deterministic
+      * Review code
+      * Find bugs from defined patterns
+      * Security review with security auditor
+    * Deterministic
+      * Check structure of project
+      * Lint tool
+      * Dependency check
+      * Static code analysis
+      * Run test cases with functional requirement
+      * Develop CI/CD pipeline to verify software 
+      
