@@ -135,6 +135,7 @@ Day 2
     * CLAUDE.md
     * Knowledge management (MEMORY.md and Memory bank)
   * External tools to reduce context and token
+    * Context mode
     * Caveman
     * RTK (Rust Token Killer)
     * Headroom
