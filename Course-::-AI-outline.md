@@ -1,3 +1,24 @@
+## รายละเอียดค่าใช้จ่ายการใช้งาน AI Agent
+
+### 1. Google Antigravity
+* สามารถใช้งานฟรีได้ ผ่าน free tier ตาม [price plan](https://antigravity.google/pricing/) แต่มี limit ราย ซึ่งต้อง monitor การใช้งานตลอด
+  * จะทำการ reset การใช้งานทุก ๆ 7 วัน
+  * ใน free tier จะใช้งาน 1 model คือ Gemini 4 Hydrogen 
+* แต่ถ้าต้องการใช้งาน model อื่น ๆ และใช้งานได้มากยิ่งขึ้น ต้องสมัครซื้อ Google AI Pro plan ขึ้นไป (20$ หรือ ประมาณ 700 บาท)
+* ไม่สามารถใช้งานผ่าน API Key ได้
+
+### 2. Claude Code
+* ไม่สามารถใช้งานฟรีได้
+* ในการใช้งานสามารถใช้ได้ 2 รูปแบบ คือ
+  * ทำการสมัครสมาชิก + [price plan](https://claude.com/pricing) ตั้งแต่ pro ขึ้นไป (20$ หรือ ประมาณ 700 บาท) หรือ ซึ่งในนามบริษัทเป็น team/enterprise
+  * ใช้งานผ่าน API Key ซึ่งจะต้องทำการสมัครสมาชิกและเติมเงินไปยัง Claude code เพื่อสร้าง API key ให้ทุก ๆ คนใช้งาน
+    * จากที่ทำ workshop มานั้นจะใช้งาน 20-25 คน การเติมเงินจะอยู่ที่ประมาณวันละ 100$ หรือ ประมาณ 3,500 บาท
+
+### 3. Google Stitch
+* สามารถใช้งานได้ฟรี แต่มี credit/limit รายวัน 
+* จะทำการ reset ใหม่ทุก ๆ วันเวลา 7.00 น.
+
+
 ## Course 1 : การพัฒนาระบบงานด้วย Google AI Studio, Google Antigravity และ Google Stitch
 * 3 days
 
